@@ -1,0 +1,1277 @@
+{
+ "note": "Sample data. Built by engine.py from saved runs; no model is called by the page.",
+ "customer": "Northpane",
+ "week_label": "WEEK OF NOV 16",
+ "open_day": 2,
+ "standin": false,
+ "call": {
+  "head": "KICKOFF CALL \u00b7 MON NOV 16 \u00b7 30 MIN",
+  "lines": [
+   {
+    "id": "L01",
+    "speaker": "Strategist",
+    "words": "Hi everyone, thanks for making the time. I've got Maren, Wes and Lee so far?"
+   },
+   {
+    "id": "L02",
+    "speaker": "Maren",
+    "words": "That's us for now. Tomas from web is joining late, he's in the middle of a release."
+   },
+   {
+    "id": "L03",
+    "speaker": "Strategist",
+    "words": "No problem. Today's really about getting you live. Tools, sign-off, rules, and what the first agent does."
+   },
+   {
+    "id": "L04",
+    "speaker": "Maren",
+    "words": "Sounds good. Um, I've got a hard stop at the half hour, so."
+   },
+   {
+    "id": "L05",
+    "speaker": "Strategist",
+    "words": "Got it, I'll keep us moving. Let's start with the website. Where does the blog live today?"
+   },
+   {
+    "id": "L06",
+    "speaker": "Lee",
+    "words": "The blog's on WordPress. Has been since before I got here."
+   },
+   {
+    "id": "L07",
+    "speaker": "Maren",
+    "words": "I think that's right? Tomas would know for sure. He's been doing a lot on the site."
+   },
+   {
+    "id": "L08",
+    "speaker": "Strategist",
+    "words": "Okay, we'll check with him when he's on. Where do your leads and deals live?"
+   },
+   {
+    "id": "L09",
+    "speaker": "Lee",
+    "words": "HubSpot. Leads, deals, pretty much everything sales touches."
+   },
+   {
+    "id": "L10",
+    "speaker": "Lee",
+    "words": "And marketing email goes out of HubSpot too. The newsletter, webinar invites, that kind of thing."
+   },
+   {
+    "id": "L11",
+    "speaker": "Strategist",
+    "words": "Great. And sales calls, are those recorded anywhere?"
+   },
+   {
+    "id": "L12",
+    "speaker": "Wes",
+    "words": "Yeah, Gong. Sales records basically every demo in Gong."
+   },
+   {
+    "id": "L13",
+    "speaker": "Strategist",
+    "words": "Good, that's usually where the best buyer questions are. What do you use for search data?"
+   },
+   {
+    "id": "L14",
+    "speaker": "Wes",
+    "words": "Oh, and the reps tag Roadwise in Gong now. If that helps."
+   },
+   {
+    "id": "L15",
+    "speaker": "Lee",
+    "words": "For search it's Google Search Console. I look at it most Mondays. I mean, when I remember."
+   },
+   {
+    "id": "L16",
+    "speaker": "Lee",
+    "words": "We had a Semrush seat for a while. Let it lapse in the spring, budget thing."
+   },
+   {
+    "id": "L17",
+    "speaker": "Strategist",
+    "words": "Okay. And Wes, you mentioned Roadwise. Is that who comes up most in deals?"
+   },
+   {
+    "id": "L18",
+    "speaker": "Maren",
+    "words": "Roadwise. It's always Roadwise."
+   },
+   {
+    "id": "L19",
+    "speaker": "Maren",
+    "words": "About a third of our deals mention Roadwise at some point. Sometimes they're the ones we're replacing."
+   },
+   {
+    "id": "L20",
+    "speaker": "Wes",
+    "words": "And they're louder than us. They've got a comparison page against, like, everyone."
+   },
+   {
+    "id": "L21",
+    "speaker": "Strategist",
+    "words": "Is there a battlecard or anything like that we could load?"
+   },
+   {
+    "id": "L22",
+    "speaker": "Wes",
+    "words": "There's a battlecard. It's about two years old, though."
+   },
+   {
+    "id": "L23",
+    "speaker": "Wes",
+    "words": "Roadwise has shipped a ton since then. Half of it's probably wrong now."
+   },
+   {
+    "id": "L24",
+    "speaker": "Strategist",
+    "words": "Okay, so we'd use it carefully and flag it as out of date."
+   },
+   {
+    "id": "L25",
+    "speaker": "Wes",
+    "words": "Right. And, um, anything we say about competitors goes through me. Every line."
+   },
+   {
+    "id": "L26",
+    "speaker": "Wes",
+    "words": "Sales got us in hot water last year, saying stuff about Roadwise we couldn't back up."
+   },
+   {
+    "id": "L27",
+    "speaker": "Strategist",
+    "words": "Makes sense. So Wes signs off on competitor claims."
+   },
+   {
+    "id": "L28",
+    "speaker": "Maren",
+    "words": "Yes. Wes on anything competitive."
+   },
+   {
+    "id": "L29",
+    "speaker": "Wes",
+    "words": "Oh, and Roadwise says \"bank-grade security\" all over their site. No idea what it means."
+   },
+   {
+    "id": "L30",
+    "speaker": "Maren",
+    "words": "Buyers do ask about it, though. Every time."
+   },
+   {
+    "id": "L31",
+    "speaker": "Strategist",
+    "words": "Noted. What about your own product material? Docs, help articles?"
+   },
+   {
+    "id": "L32",
+    "speaker": "Lee",
+    "words": "The help center's on Intercom. Those docs are current, support updates them every release."
+   },
+   {
+    "id": "L33",
+    "speaker": "Strategist",
+    "words": "Great, that's a good source. Any style guide or brand guide?"
+   },
+   {
+    "id": "L34",
+    "speaker": "Lee",
+    "words": "There's a brand deck from the rebrand, somewhere. I don't think anyone's opened it since."
+   },
+   {
+    "id": "L35",
+    "speaker": "Maren",
+    "words": "Nobody reads it. I wouldn't load it, it's mostly logos and colors."
+   },
+   {
+    "id": "L36",
+    "speaker": "Strategist",
+    "words": "Fair enough. Then let's get the rules straight from you. What do we have to get right?"
+   },
+   {
+    "id": "L37",
+    "speaker": "Wes",
+    "words": "Okay, so, our buyers run shops. It's technicians. \"Mechanics\" reads like a corner garage to them."
+   },
+   {
+    "id": "L38",
+    "speaker": "Maren",
+    "words": "And it's Northpane, one word, small p. People write NorthPane all the time. Never that."
+   },
+   {
+    "id": "L39",
+    "speaker": "Lee",
+    "words": "Totally different thing, but we're SOC 2 certified. I'd want that on every page."
+   },
+   {
+    "id": "L40",
+    "speaker": "Strategist",
+    "words": "Good to know. Anything like that, we'll mark as a claim to check before it publishes."
+   },
+   {
+    "id": "L41",
+    "speaker": "Wes",
+    "words": "Related, um. Don't say we're DOT approved. That's not a thing for software."
+   },
+   {
+    "id": "L42",
+    "speaker": "Maren",
+    "words": "Right, please. That one's a hard no."
+   },
+   {
+    "id": "L43",
+    "speaker": "Strategist",
+    "words": "Clear. Anything on tone or voice?"
+   },
+   {
+    "id": "L44",
+    "speaker": "Maren",
+    "words": "Honestly, just make it good. I'll know it when I see it."
+   },
+   {
+    "id": "L45",
+    "speaker": "Tomas",
+    "words": "Hey, sorry, sorry. The release went sideways. What'd I miss?"
+   },
+   {
+    "id": "L46",
+    "speaker": "Maren",
+    "words": "Perfect timing. Lee said the blog's on WordPress, is that right?"
+   },
+   {
+    "id": "L47",
+    "speaker": "Tomas",
+    "words": "Oh, no. We moved off WordPress in August. The site's our own build now."
+   },
+   {
+    "id": "L48",
+    "speaker": "Tomas",
+    "words": "Engineering owns it. Blog, product pages, all of it."
+   },
+   {
+    "id": "L49",
+    "speaker": "Lee",
+    "words": "Huh. Okay, I still have the old login bookmarked."
+   },
+   {
+    "id": "L50",
+    "speaker": "Maren",
+    "words": "Wait, August? I thought that was next year."
+   },
+   {
+    "id": "L51",
+    "speaker": "Tomas",
+    "words": "No, it went out in August. There was an email. Lee, I'll send you the new one."
+   },
+   {
+    "id": "L52",
+    "speaker": "Strategist",
+    "words": "Good to know. So, for us to publish pages, what would we need from you?"
+   },
+   {
+    "id": "L53",
+    "speaker": "Tomas",
+    "words": "Access to the publishing side of our build. That's me, or someone on my team."
+   },
+   {
+    "id": "L54",
+    "speaker": "Tomas",
+    "words": "But not before Wednesday. This release is eating my whole week."
+   },
+   {
+    "id": "L55",
+    "speaker": "Strategist",
+    "words": "Okay. Let's come back to that when we get to dates."
+   },
+   {
+    "id": "L56",
+    "speaker": "Strategist",
+    "words": "So, the first agent. My suggestion would be new articles, on topics your site doesn't cover yet."
+   },
+   {
+    "id": "L57",
+    "speaker": "Maren",
+    "words": "Hm. I'd almost rather fix what we have. There's years of old posts that are just stale."
+   },
+   {
+    "id": "L58",
+    "speaker": "Lee",
+    "words": "Some of them still say we integrate with stuff we dropped."
+   },
+   {
+    "id": "L59",
+    "speaker": "Strategist",
+    "words": "Refreshing old posts is a solid first job. Want to start there?"
+   },
+   {
+    "id": "L60",
+    "speaker": "Maren",
+    "words": "Maybe. Actually, no, wait."
+   },
+   {
+    "id": "L61",
+    "speaker": "Maren",
+    "words": "What really costs us is the comparison stuff. Buyers keep asking how we stack up against Roadwise."
+   },
+   {
+    "id": "L62",
+    "speaker": "Maren",
+    "words": "So comparison pages. Let's start there. The old posts can wait."
+   },
+   {
+    "id": "L63",
+    "speaker": "Wes",
+    "words": "Yes, please. Sales gets that question on almost every call."
+   },
+   {
+    "id": "L64",
+    "speaker": "Strategist",
+    "words": "Great. So comparison pages that answer what buyers ask on calls. What comes up most?"
+   },
+   {
+    "id": "L65",
+    "speaker": "Wes",
+    "words": "Um, how long setup takes. Whether it works with their telematics. Security, because of the Roadwise thing."
+   },
+   {
+    "id": "L66",
+    "speaker": "Maren",
+    "words": "And parts inventory. Roadwise pushes their parts module hard."
+   },
+   {
+    "id": "L67",
+    "speaker": "Strategist",
+    "words": "That's a good first list. I'll pull the rest from Gong."
+   },
+   {
+    "id": "L68",
+    "speaker": "Lee",
+    "words": "I can get you into Gong today, by the way. That one's easy."
+   },
+   {
+    "id": "L69",
+    "speaker": "Wes",
+    "words": "And again, anything with Roadwise in it comes to me before it goes anywhere."
+   },
+   {
+    "id": "L70",
+    "speaker": "Strategist",
+    "words": "Got it. So, sign-off more generally. Who gives the final yes before a page goes live on the site?"
+   },
+   {
+    "id": "L71",
+    "speaker": "Maren",
+    "words": "That was Ellis. He ran content, but he left in October."
+   },
+   {
+    "id": "L72",
+    "speaker": "Lee",
+    "words": "Yeah, and since then stuff mostly just sits in drafts."
+   },
+   {
+    "id": "L73",
+    "speaker": "Maren",
+    "words": "I can't read every page, honestly. I'll find someone."
+   },
+   {
+    "id": "L74",
+    "speaker": "Strategist",
+    "words": "Okay. I'll flag that as open for now."
+   },
+   {
+    "id": "L75",
+    "speaker": "Wes",
+    "words": "Competitor stuff is still me, whoever ends up with the rest."
+   },
+   {
+    "id": "L76",
+    "speaker": "Strategist",
+    "words": "Good. Let's talk about the report. What do you want to see in it every couple of weeks?"
+   },
+   {
+    "id": "L77",
+    "speaker": "Maren",
+    "words": "Traffic going up. I want to see traffic to the site climbing."
+   },
+   {
+    "id": "L78",
+    "speaker": "Maren",
+    "words": "Our CEO asks me every month why Roadwise shows up in search and we don't."
+   },
+   {
+    "id": "L79",
+    "speaker": "Strategist",
+    "words": "Makes sense. Want leads and deals in there too? We can pull those from HubSpot."
+   },
+   {
+    "id": "L80",
+    "speaker": "Maren",
+    "words": "Sure, put leads and deals in. But traffic's the number I'll actually look at."
+   },
+   {
+    "id": "L81",
+    "speaker": "Strategist",
+    "words": "Okay. Dates. When do you want the first page live? I was thinking end of next week."
+   },
+   {
+    "id": "L82",
+    "speaker": "Maren",
+    "words": "Sooner. Can we do this Thursday?"
+   },
+   {
+    "id": "L83",
+    "speaker": "Strategist",
+    "words": "This Thursday, the 19th? It depends on Tomas getting us in on Wednesday."
+   },
+   {
+    "id": "L84",
+    "speaker": "Tomas",
+    "words": "I'll try. If the release slips again, though, that slips too."
+   },
+   {
+    "id": "L85",
+    "speaker": "Maren",
+    "words": "Let's aim for Thursday anyway. First comparison page live Thursday."
+   },
+   {
+    "id": "L86",
+    "speaker": "Wes",
+    "words": "Good, because I'm out the whole week after. Thanksgiving week, I'm gone."
+   },
+   {
+    "id": "L87",
+    "speaker": "Wes",
+    "words": "So anything about Roadwise after Thursday waits till I'm back on the 30th."
+   },
+   {
+    "id": "L88",
+    "speaker": "Strategist",
+    "words": "Got it. Then we'll get you the first draft early."
+   },
+   {
+    "id": "L89",
+    "speaker": "Wes",
+    "words": "Wednesday, ideally. Send it the minute there is one."
+   },
+   {
+    "id": "L90",
+    "speaker": "Strategist",
+    "words": "Noted. Any other dates I should know about?"
+   },
+   {
+    "id": "L91",
+    "speaker": "Maren",
+    "words": "The trade show in March is our big push. But I'm not waiting till March for this."
+   },
+   {
+    "id": "L92",
+    "speaker": "Strategist",
+    "words": "Okay, quick play-back so we're aligned."
+   },
+   {
+    "id": "L93",
+    "speaker": "Strategist",
+    "words": "First agent does comparison pages, first one live Thursday. Wes signs off anything about Roadwise."
+   },
+   {
+    "id": "L94",
+    "speaker": "Strategist",
+    "words": "Report shows traffic first, with leads and deals underneath. And final sign-off is still open."
+   },
+   {
+    "id": "L95",
+    "speaker": "Maren",
+    "words": "Yep. I'll try to have a name for you on sign-off by, um, Wednesday?"
+   },
+   {
+    "id": "L96",
+    "speaker": "Lee",
+    "words": "What do you need from me before Thursday?"
+   },
+   {
+    "id": "L97",
+    "speaker": "Strategist",
+    "words": "HubSpot, Search Console and Gong access, and a link to the Intercom help center."
+   },
+   {
+    "id": "L98",
+    "speaker": "Lee",
+    "words": "I can do all that today."
+   },
+   {
+    "id": "L99",
+    "speaker": "Tomas",
+    "words": "And the site login comes from me. Wednesday. Just don't hold me to the morning."
+   },
+   {
+    "id": "L100",
+    "speaker": "Wes",
+    "words": "I'll send the battlecard anyway. Take it with a grain of salt."
+   },
+   {
+    "id": "L101",
+    "speaker": "Maren",
+    "words": "And Theo, can you send that play-back in writing? I'll lose track otherwise."
+   },
+   {
+    "id": "L102",
+    "speaker": "Strategist",
+    "words": "Will do, today. Thanks, everyone, this was really helpful."
+   },
+   {
+    "id": "L103",
+    "speaker": "Maren",
+    "words": "Thanks, Theo. Okay, I'm jumping to my next thing."
+   }
+  ]
+ },
+ "days": [
+  {
+   "date": "2026-11-16",
+   "label": "MON",
+   "band": "3 days to live.",
+   "attention": "02"
+  },
+  {
+   "date": "2026-11-17",
+   "label": "TUE",
+   "band": "2 days to live.",
+   "attention": "03"
+  },
+  {
+   "date": "2026-11-18",
+   "label": "WED",
+   "band": "2 days to live. Moved to Friday.",
+   "attention": "03"
+  },
+  {
+   "date": "2026-11-19",
+   "label": "THU",
+   "band": "1 day to live.",
+   "attention": "07"
+  },
+  {
+   "date": "2026-11-20",
+   "label": "FRI",
+   "band": "Live Friday. Planned for Thursday.",
+   "attention": null
+  }
+ ],
+ "steps": [
+  {
+   "n": "01",
+   "name": "KICKOFF READ",
+   "platform": [],
+   "by_day": {
+    "2026-11-16": {
+     "status": "DONE MON",
+     "done": true,
+     "lines": [],
+     "proof": [],
+     "day_line": "Read Mon 11:05\u00a0am.",
+     "problem": "15 setup items settled. 3 left open.",
+     "maybe_lines": [],
+     "ref_line": null,
+     "ref": null
+    },
+    "2026-11-17": {
+     "status": "DONE MON",
+     "done": true,
+     "lines": [],
+     "proof": [],
+     "day_line": "Read Mon 11:05\u00a0am.",
+     "problem": "15 setup items settled. 3 left open.",
+     "maybe_lines": [],
+     "ref_line": null,
+     "ref": null
+    },
+    "2026-11-18": {
+     "status": "DONE MON",
+     "done": true,
+     "lines": [],
+     "proof": [],
+     "day_line": "Read Mon 11:05\u00a0am.",
+     "problem": "15 setup items settled. 3 left open.",
+     "maybe_lines": [],
+     "ref_line": null,
+     "ref": null
+    },
+    "2026-11-19": {
+     "status": "DONE MON",
+     "done": true,
+     "lines": [],
+     "proof": [],
+     "day_line": "Read Mon 11:05\u00a0am.",
+     "problem": "15 setup items settled. 3 left open.",
+     "maybe_lines": [],
+     "ref_line": null,
+     "ref": null
+    },
+    "2026-11-20": {
+     "status": "DONE MON",
+     "done": true,
+     "lines": [],
+     "proof": [],
+     "day_line": "Read Mon 11:05\u00a0am.",
+     "problem": "15 setup items settled. 3 left open.",
+     "maybe_lines": [],
+     "ref_line": null,
+     "ref": null
+    }
+   }
+  },
+  {
+   "n": "02",
+   "name": "CONNECTIONS",
+   "platform": [
+    "Self publishing",
+    "HubSpot",
+    "Gong",
+    "Google Search Console"
+   ],
+   "by_day": {
+    "2026-11-16": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L47",
+      "L48"
+     ],
+     "proof": [],
+     "day_line": "HubSpot, Gong and Search Console connected Mon 4\u00a0pm. Listener due Wed from Tomas.",
+     "problem": "Pages publish to their own site, not the old CMS.",
+     "read_state": "The AI read left the site question open.",
+     "maybe_lines": [],
+     "ref_line": "L47",
+     "ref": "Line 47 \u00b7 Tomas, Web Engineer"
+    },
+    "2026-11-17": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L47",
+      "L48"
+     ],
+     "proof": [],
+     "day_line": "HubSpot, Gong and Search Console connected Mon 4\u00a0pm. Listener due Wed.",
+     "problem": "Pages publish to their own site, not the old CMS.",
+     "read_state": "The AI read left the site question open.",
+     "maybe_lines": [],
+     "ref_line": "L47",
+     "ref": "Line 47 \u00b7 Tomas, Web Engineer"
+    },
+    "2026-11-18": {
+     "status": "DONE WED",
+     "done": true,
+     "lines": [
+      "L47",
+      "L48"
+     ],
+     "proof": [],
+     "day_line": "Tomas set up and tested the listener Wed 10:30\u00a0am.",
+     "problem": "Pages publish to their own site, not the old CMS.",
+     "read_state": "The AI read left the site question open.",
+     "maybe_lines": [],
+     "ref_line": "L47",
+     "ref": "Line 47 \u00b7 Tomas, Web Engineer"
+    },
+    "2026-11-19": {
+     "status": "DONE WED",
+     "done": true,
+     "lines": [
+      "L47",
+      "L48"
+     ],
+     "proof": [],
+     "day_line": "Tomas set up and tested the listener Wed 10:30\u00a0am.",
+     "problem": "Pages publish to their own site, not the old CMS.",
+     "read_state": "The AI read left the site question open.",
+     "maybe_lines": [],
+     "ref_line": "L47",
+     "ref": "Line 47 \u00b7 Tomas, Web Engineer"
+    },
+    "2026-11-20": {
+     "status": "DONE WED",
+     "done": true,
+     "lines": [
+      "L47",
+      "L48"
+     ],
+     "proof": [],
+     "day_line": "Tomas set up and tested the listener Wed 10:30\u00a0am.",
+     "problem": "Pages publish to their own site, not the old CMS.",
+     "read_state": "The AI read left the site question open.",
+     "maybe_lines": [],
+     "ref_line": "L47",
+     "ref": "Line 47 \u00b7 Tomas, Web Engineer"
+    }
+   }
+  },
+  {
+   "n": "03",
+   "name": "APPROVER",
+   "platform": [
+    "Slack"
+   ],
+   "by_day": {
+    "2026-11-16": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L71"
+     ],
+     "proof": [],
+     "day_line": "Asked Mon for a name by Wed noon.",
+     "problem": "No approver named. The last one left in October.",
+     "maybe_lines": [],
+     "ref_line": "L71",
+     "ref": "Line 71 \u00b7 Maren, CMO"
+    },
+    "2026-11-17": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L71"
+     ],
+     "proof": [],
+     "day_line": "Asked Mon for a name by Wed noon.",
+     "problem": "No approver named. The last one left in October.",
+     "maybe_lines": [],
+     "ref_line": "L71",
+     "ref": "Line 71 \u00b7 Maren, CMO"
+    },
+    "2026-11-18": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L71"
+     ],
+     "proof": [],
+     "day_line": "Asked Mon for a name by Wed noon. None yet. First draft ready Wed 3\u00a0pm.",
+     "problem": "No approver named. The last one left in October.",
+     "maybe_lines": [],
+     "ref_line": "L71",
+     "ref": "Line 71 \u00b7 Maren, CMO"
+    },
+    "2026-11-19": {
+     "status": "DONE THU",
+     "done": true,
+     "lines": [
+      "L71"
+     ],
+     "proof": [],
+     "day_line": "Renee named Thu 9:40\u00a0am.",
+     "problem": "No approver named on the call.",
+     "maybe_lines": [],
+     "ref_line": "L71",
+     "ref": "Line 71 \u00b7 Maren, CMO"
+    },
+    "2026-11-20": {
+     "status": "DONE THU",
+     "done": true,
+     "lines": [
+      "L71"
+     ],
+     "proof": [],
+     "day_line": "Renee named Thu 9:40\u00a0am.",
+     "problem": "No approver named on the call.",
+     "maybe_lines": [],
+     "ref_line": "L71",
+     "ref": "Line 71 \u00b7 Maren, CMO"
+    }
+   }
+  },
+  {
+   "n": "04",
+   "name": "CONTEXT",
+   "platform": [
+    "Context Hub",
+    "Recipes",
+    "Reviewer role"
+   ],
+   "by_day": {
+    "2026-11-16": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L22"
+     ],
+     "proof": [
+      {
+       "text": "Wes signs off competitor claims.",
+       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "miss": true
+      },
+      {
+       "head": "Rules, in their words"
+      },
+      {
+       "quote": "\u201cOkay, so, our buyers run shops. It's technicians. \u2018Mechanics\u2019 reads like a corner garage to them.\u201d",
+       "n": "37"
+      },
+      {
+       "quote": "\u201cAnd it's Northpane, one word, small p. People write NorthPane all the time. Never that.\u201d",
+       "n": "38"
+      },
+      {
+       "quote": "\u201cRelated, um. Don't say we're DOT approved. That's not a thing for software.\u201d",
+       "n": "41"
+      },
+      {
+       "text": "The security claim, line 39, went to legal.",
+       "tag": ""
+      }
+     ],
+     "day_line": "Due Wed noon.",
+     "problem": "The battlecard is out of date.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L22",
+     "ref": "Line 22 \u00b7 Wes, Product Marketing Lead"
+    },
+    "2026-11-17": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L22"
+     ],
+     "proof": [
+      {
+       "text": "Wes signs off competitor claims.",
+       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "miss": true
+      },
+      {
+       "head": "Rules, in their words"
+      },
+      {
+       "quote": "\u201cOkay, so, our buyers run shops. It's technicians. \u2018Mechanics\u2019 reads like a corner garage to them.\u201d",
+       "n": "37"
+      },
+      {
+       "quote": "\u201cAnd it's Northpane, one word, small p. People write NorthPane all the time. Never that.\u201d",
+       "n": "38"
+      },
+      {
+       "quote": "\u201cRelated, um. Don't say we're DOT approved. That's not a thing for software.\u201d",
+       "n": "41"
+      },
+      {
+       "text": "The security claim, line 39, went to legal.",
+       "tag": ""
+      }
+     ],
+     "day_line": "Due Wed noon.",
+     "problem": "The battlecard is out of date.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L22",
+     "ref": "Line 22 \u00b7 Wes, Product Marketing Lead"
+    },
+    "2026-11-18": {
+     "status": "DONE WED",
+     "done": true,
+     "lines": [
+      "L22"
+     ],
+     "proof": [
+      {
+       "text": "Wes signs off competitor claims.",
+       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "miss": true
+      },
+      {
+       "head": "Rules, in their words"
+      },
+      {
+       "quote": "\u201cOkay, so, our buyers run shops. It's technicians. \u2018Mechanics\u2019 reads like a corner garage to them.\u201d",
+       "n": "37"
+      },
+      {
+       "quote": "\u201cAnd it's Northpane, one word, small p. People write NorthPane all the time. Never that.\u201d",
+       "n": "38"
+      },
+      {
+       "quote": "\u201cRelated, um. Don't say we're DOT approved. That's not a thing for software.\u201d",
+       "n": "41"
+      },
+      {
+       "text": "The security claim, line 39, went to legal.",
+       "tag": ""
+      }
+     ],
+     "day_line": "Wes signed off fresh facts Wed 11\u00a0am, and checked the draft's Roadwise lines at 4:40\u00a0pm.",
+     "problem": "The battlecard is out of date.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L22",
+     "ref": "Line 22 \u00b7 Wes, Product Marketing Lead"
+    },
+    "2026-11-19": {
+     "status": "DONE WED",
+     "done": true,
+     "lines": [
+      "L22"
+     ],
+     "proof": [
+      {
+       "text": "Wes signs off competitor claims.",
+       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "miss": true
+      },
+      {
+       "head": "Rules, in their words"
+      },
+      {
+       "quote": "\u201cOkay, so, our buyers run shops. It's technicians. \u2018Mechanics\u2019 reads like a corner garage to them.\u201d",
+       "n": "37"
+      },
+      {
+       "quote": "\u201cAnd it's Northpane, one word, small p. People write NorthPane all the time. Never that.\u201d",
+       "n": "38"
+      },
+      {
+       "quote": "\u201cRelated, um. Don't say we're DOT approved. That's not a thing for software.\u201d",
+       "n": "41"
+      },
+      {
+       "text": "The security claim, line 39, went to legal.",
+       "tag": ""
+      }
+     ],
+     "day_line": "Legal cleared the security claim Thu 3\u00a0pm, for later pages.",
+     "problem": "The battlecard is out of date.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L22",
+     "ref": "Line 22 \u00b7 Wes, Product Marketing Lead"
+    },
+    "2026-11-20": {
+     "status": "DONE WED",
+     "done": true,
+     "lines": [
+      "L22"
+     ],
+     "proof": [
+      {
+       "text": "Wes signs off competitor claims.",
+       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "miss": true
+      },
+      {
+       "head": "Rules, in their words"
+      },
+      {
+       "quote": "\u201cOkay, so, our buyers run shops. It's technicians. \u2018Mechanics\u2019 reads like a corner garage to them.\u201d",
+       "n": "37"
+      },
+      {
+       "quote": "\u201cAnd it's Northpane, one word, small p. People write NorthPane all the time. Never that.\u201d",
+       "n": "38"
+      },
+      {
+       "quote": "\u201cRelated, um. Don't say we're DOT approved. That's not a thing for software.\u201d",
+       "n": "41"
+      },
+      {
+       "text": "The security claim, line 39, went to legal.",
+       "tag": ""
+      }
+     ],
+     "day_line": "Legal cleared the security claim Thu 3\u00a0pm, for later pages.",
+     "problem": "The battlecard is out of date.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L22",
+     "ref": "Line 22 \u00b7 Wes, Product Marketing Lead"
+    }
+   }
+  },
+  {
+   "n": "05",
+   "name": "FIRST AGENT",
+   "platform": [
+    "Sales-Call FAQ Agent"
+   ],
+   "by_day": {
+    "2026-11-16": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L62"
+     ],
+     "proof": [],
+     "day_line": "Picked on the call, over new articles and old posts. Open deals checked Tue.",
+     "problem": "First agent: comparison pages.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L62",
+     "ref": "Line 62 \u00b7 Maren, CMO"
+    },
+    "2026-11-17": {
+     "status": "DONE TUE",
+     "done": true,
+     "lines": [
+      "L62"
+     ],
+     "proof": [
+      {
+       "text": "6 of 19 open deals list Roadwise.",
+       "tag": "CRM"
+      }
+     ],
+     "day_line": "Picked on the call, over new articles and old posts.",
+     "problem": "First agent: comparison pages.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L62",
+     "ref": "Line 62 \u00b7 Maren, CMO"
+    },
+    "2026-11-18": {
+     "status": "DONE TUE",
+     "done": true,
+     "lines": [
+      "L62"
+     ],
+     "proof": [
+      {
+       "text": "6 of 19 open deals list Roadwise.",
+       "tag": "CRM"
+      }
+     ],
+     "day_line": "Picked on the call, over new articles and old posts.",
+     "problem": "First agent: comparison pages.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L62",
+     "ref": "Line 62 \u00b7 Maren, CMO"
+    },
+    "2026-11-19": {
+     "status": "DONE TUE",
+     "done": true,
+     "lines": [
+      "L62"
+     ],
+     "proof": [
+      {
+       "text": "6 of 19 open deals list Roadwise.",
+       "tag": "CRM"
+      }
+     ],
+     "day_line": "Picked on the call, over new articles and old posts.",
+     "problem": "First agent: comparison pages.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L62",
+     "ref": "Line 62 \u00b7 Maren, CMO"
+    },
+    "2026-11-20": {
+     "status": "DONE TUE",
+     "done": true,
+     "lines": [
+      "L62"
+     ],
+     "proof": [
+      {
+       "text": "6 of 19 open deals list Roadwise.",
+       "tag": "CRM"
+      }
+     ],
+     "day_line": "Picked on the call, over new articles and old posts.",
+     "problem": "First agent: comparison pages.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L62",
+     "ref": "Line 62 \u00b7 Maren, CMO"
+    }
+   }
+  },
+  {
+   "n": "06",
+   "name": "REPORT",
+   "platform": [
+    "Custom Reports"
+   ],
+   "by_day": {
+    "2026-11-16": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L80"
+     ],
+     "proof": [],
+     "day_line": "Due Thu.",
+     "problem": "They asked for traffic. The report adds leads and deals.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L80",
+     "ref": "Line 80 \u00b7 Maren, CMO"
+    },
+    "2026-11-17": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L80"
+     ],
+     "proof": [],
+     "day_line": "Due Thu.",
+     "problem": "They asked for traffic. The report adds leads and deals.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L80",
+     "ref": "Line 80 \u00b7 Maren, CMO"
+    },
+    "2026-11-18": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L80"
+     ],
+     "proof": [],
+     "day_line": "Due Thu.",
+     "problem": "They asked for traffic. The report adds leads and deals.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L80",
+     "ref": "Line 80 \u00b7 Maren, CMO"
+    },
+    "2026-11-19": {
+     "status": "DONE THU",
+     "done": true,
+     "lines": [
+      "L80"
+     ],
+     "proof": [],
+     "day_line": "Set up Thu 4\u00a0pm. Starts Mon Nov 23.",
+     "problem": "They asked for traffic. The report adds leads and deals.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L80",
+     "ref": "Line 80 \u00b7 Maren, CMO"
+    },
+    "2026-11-20": {
+     "status": "DONE THU",
+     "done": true,
+     "lines": [
+      "L80"
+     ],
+     "proof": [],
+     "day_line": "Set up Thu 4\u00a0pm. Starts Mon Nov 23.",
+     "problem": "They asked for traffic. The report adds leads and deals.",
+     "read_state": null,
+     "maybe_lines": [],
+     "ref_line": "L80",
+     "ref": "Line 80 \u00b7 Maren, CMO"
+    }
+   }
+  },
+  {
+   "n": "07",
+   "name": "LIVE",
+   "platform": [
+    "Self publishing"
+   ],
+   "by_day": {
+    "2026-11-16": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L82"
+     ],
+     "proof": [],
+     "day_line": "Needs the listener, the rules and an approver.",
+     "read_state": "The AI read left the live date open.",
+     "problem": "Planned for Thu.",
+     "maybe_lines": [],
+     "ref_line": "L82",
+     "ref": "Line 82 \u00b7 Maren, CMO"
+    },
+    "2026-11-17": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L82"
+     ],
+     "proof": [],
+     "day_line": "Needs the listener, the rules and an approver.",
+     "read_state": "The AI read left the live date open.",
+     "problem": "Planned for Thu.",
+     "maybe_lines": [],
+     "ref_line": "L82",
+     "ref": "Line 82 \u00b7 Maren, CMO"
+    },
+    "2026-11-18": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L82"
+     ],
+     "proof": [],
+     "day_line": "First draft ready Wed 3\u00a0pm. Wes checked it. Waiting on an approver.",
+     "read_state": "The AI read left the live date open.",
+     "problem": "Moved to Fri. Planned for Thu.",
+     "maybe_lines": [],
+     "ref_line": "L82",
+     "ref": "Line 82 \u00b7 Maren, CMO"
+    },
+    "2026-11-19": {
+     "status": "",
+     "done": false,
+     "lines": [
+      "L82"
+     ],
+     "proof": [],
+     "day_line": "Live moves to Fri.",
+     "read_state": "The AI read left the live date open.",
+     "problem": "In review with Renee, the new approver, since 10\u00a0am.",
+     "maybe_lines": [],
+     "ref_line": "L82",
+     "ref": "Line 82 \u00b7 Maren, CMO"
+    },
+    "2026-11-20": {
+     "status": "DONE FRI",
+     "done": true,
+     "lines": [
+      "L82"
+     ],
+     "proof": [
+      {
+       "text": "page.approved, signature and time checked",
+       "tag": "ACCEPTED 11:20"
+      },
+      {
+       "text": "/compare/northpane-vs-roadwise",
+       "tag": "LIVE 11:21",
+       "code": true
+      },
+      {
+       "payload": "{\n \"id\": \"evt_0001\",\n \"type\": \"page.approved\",\n \"page\": {\n  \"id\": \"pg_0001\",\n  \"path\": \"/compare/northpane-vs-roadwise\",\n  \"approved_by\": \"Renee\",\n  \"approved_at\": \"2026-11-20T11:20:00-05:00\"\n },\n \"fetch\": \"/platform/pages/pg_0001\"\n}\n"
+      }
+     ],
+     "day_line": "",
+     "read_state": "The AI read left the live date open.",
+     "problem": "One day lost, waiting for an approver.",
+     "notes": [
+      "If no approver is named, ask the person who signed to approve the first draft.",
+      "Get competitor sign-off before the reviewer's time off.",
+      "Ask the engineer who owns the site where it is built.",
+      "Ask when each source was last updated."
+     ],
+     "maybe_lines": [],
+     "ref_line": "L82",
+     "ref": null
+    }
+   }
+  }
+ ],
+ "score": {
+  "line": "The AI read found 147 of 177 setup items in 10 sample calls, and made up 12.",
+  "link": "https://github.com/Duckky153/week-one#how-it-was-tested"
+ },
+ "week": {
+  "planned_live_day": 6,
+  "actual_live_day": 7,
+  "causes": [
+   "approver"
+  ]
+ }
+}

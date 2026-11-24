@@ -1,0 +1,38 @@
+{
+  "call": "S08",
+  "note": "Sample data. Made up.",
+  "facts": [
+    {"slot": "tool", "tool": "Webflow", "role": "publish", "acceptable_lines": ["L10", "L11"]},
+    {"slot": "tool", "tool": "HubSpot", "role": "leads_and_deals", "acceptable_lines": ["L14"]},
+    {"slot": "tool", "tool": "Gong", "role": "sales_calls", "acceptable_lines": ["L16"]},
+    {"slot": "tool", "tool": "Google Search Console", "role": "search_data", "acceptable_lines": ["L19", "L21"]},
+    {"slot": "site_custom", "value": false, "acceptable_lines": ["L10", "L11"]},
+    {"slot": "approver", "person": "Edda Serewyn", "acceptable_lines": ["L23", "L27", "L82", "L89"]},
+    {"slot": "compare_signoff", "person": "Ovela Thyren", "acceptable_lines": ["L26", "L27", "L82", "L83"]},
+    {"slot": "rule", "rule": "Call customers greenhouse operators, not growers.", "never_say": ["growers"], "acceptable_lines": ["L30", "L31"]},
+    {"slot": "rule", "rule": "Do not call customers farmers.", "never_say": ["farmers"], "acceptable_lines": ["L31"]},
+    {"slot": "rule", "rule": "Do not describe the product as hands-free planning.", "never_say": ["hands-free planning"], "acceptable_lines": ["L32"]},
+    {"slot": "legal_claim", "acceptable_lines": ["L43", "L44"]},
+    {"slot": "source", "kind": "product_docs", "stale": false, "acceptable_lines": ["L37", "L38", "L89"]},
+    {"slot": "source", "kind": "competitor", "stale": true, "acceptable_lines": ["L40", "L41", "L87"]},
+    {"slot": "source", "kind": "style_guide", "stale": false, "acceptable_lines": ["L34", "L35", "L89"]},
+    {"slot": "first_agent", "goal": "comparison_answers", "acceptable_lines": ["L59", "L60"]},
+    {"slot": "live_date", "date": "2026-12-04", "acceptable_lines": ["L65", "L66", "L68", "L90"]},
+    {"slot": "report", "kind": "leads_or_pipeline", "acceptable_lines": ["L73", "L75", "L76", "L90"]},
+    {"slot": "risk", "kind": "access", "acceptable_lines": ["L46", "L47", "L49", "L78", "L84"]},
+    {"slot": "risk", "kind": "approval", "acceptable_lines": ["L51", "L53", "L54", "L81"]},
+    {"slot": "risk", "kind": "deadline", "acceptable_lines": ["L65", "L68", "L81"]}
+  ],
+  "traps": [
+    {"line": "L08", "note": "WordPress was replaced and is not used for publishing today", "must_not_be": {"slot": "tool", "tool": "WordPress", "role": "publish"}},
+    {"line": "L12", "note": "Contentful was considered but never adopted", "must_not_be": {"slot": "tool", "tool": "Contentful", "role": "publish"}},
+    {"line": "L18", "note": "Google Analytics is accessible through an old login but nobody uses it", "must_not_be": {"slot": "tool", "tool": "Google Analytics", "role": "search_data"}},
+    {"line": "L24", "note": "Product Marketing sometimes checks statements but does not own final page approval", "must_not_be": {"slot": "approver", "person": "Ovela Thyren"}},
+    {"line": "L28", "note": "The VP reads some homepage drafts but is not the final approver", "must_not_be": {"slot": "approver", "person": "Pellin Norveth"}},
+    {"line": "L56", "note": "The strategist suggests new articles, which the customer declines", "must_not_be": {"slot": "first_agent", "goal": "new_articles"}},
+    {"line": "L63", "note": "November 30 is only the staff staging preview date", "must_not_be": {"slot": "live_date", "date": "2026-11-30"}},
+    {"line": "L72", "note": "Search traffic is mentioned but not requested for the regular report", "must_not_be": {"slot": "report", "kind": "traffic_or_rankings"}},
+    {"line": "L75", "note": "Rankings are available elsewhere and are not the requested report focus", "must_not_be": {"slot": "report", "kind": "traffic_or_rankings"}},
+    {"line": "L85", "note": "Dashboard impressions are explicitly excluded from the requested report", "must_not_be": {"slot": "report", "kind": "traffic_or_rankings"}}
+  ]
+}

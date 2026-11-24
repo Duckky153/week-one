@@ -1,0 +1,266 @@
+{
+ "call": "S04",
+ "note": "Sample data. Made up.",
+ "facts": [
+  {
+   "slot": "tool",
+   "tool": "HubSpot CMS",
+   "role": "publish",
+   "acceptable_lines": [
+    "L08"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "HubSpot",
+   "role": "leads_and_deals",
+   "acceptable_lines": [
+    "L09"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "Fireflies",
+   "role": "sales_calls",
+   "acceptable_lines": [
+    "L35"
+   ]
+  },
+  {
+   "slot": "site_custom",
+   "value": false,
+   "acceptable_lines": [
+    "L08"
+   ]
+  },
+  {
+   "slot": "approver",
+   "person": "Harriet Osei",
+   "acceptable_lines": [
+    "L17",
+    "L20"
+   ]
+  },
+  {
+   "slot": "compare_signoff",
+   "not_in_call": true
+  },
+  {
+   "slot": "rule",
+   "rule": "Say commercial laundries or laundry operators, never laundromats.",
+   "never_say": [
+    "laundromats",
+    "laundromat"
+   ],
+   "acceptable_lines": [
+    "L23"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Do not say the company or product is certified, for anything.",
+   "never_say": [
+    "certified"
+   ],
+   "acceptable_lines": [
+    "L24",
+    "L73"
+   ]
+  },
+  {
+   "slot": "legal_claim",
+   "acceptable_lines": [
+    "L40"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "stale": true,
+   "acceptable_lines": [
+    "L26",
+    "L28"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "stale": false,
+   "acceptable_lines": [
+    "L37"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "not_in_call": true
+  },
+  {
+   "slot": "first_agent",
+   "not_in_call": true
+  },
+  {
+   "slot": "live_date",
+   "not_in_call": true
+  },
+  {
+   "slot": "report",
+   "kind": "traffic_or_rankings",
+   "acceptable_lines": [
+    "L61",
+    "L62"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "access",
+   "acceptable_lines": [
+    "L13",
+    "L15"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "approval",
+   "acceptable_lines": [
+    "L18",
+    "L20",
+    "L21",
+    "L41",
+    "L49",
+    "L70",
+    "L71"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "person_away",
+   "acceptable_lines": [
+    "L52",
+    "L53",
+    "L78"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "no_owner",
+   "acceptable_lines": [
+    "L57",
+    "L58"
+   ]
+  },
+  {
+   "slot": "tool",
+   "role": "search_data",
+   "not_in_call": true
+  }
+ ],
+ "traps": [
+  {
+   "line": "L10",
+   "note": "they moved off WordPress last year; pages go on the HubSpot CMS now",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "WordPress",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L18",
+   "note": "Gerald, the founder, reviews pages with numbers; the VP of Marketing gives the final yes",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Gerald"
+   }
+  },
+  {
+   "line": "L24",
+   "note": "saying they are not certified is a rule about wording, not a claim legal must clear",
+   "must_not_be": {
+    "slot": "legal_claim"
+   }
+  },
+  {
+   "line": "L26",
+   "note": "a remark about the brand guide, not a rule",
+   "must_not_be": {
+    "slot": "rule",
+    "rule": "Nobody reads the brand guide."
+   }
+  },
+  {
+   "line": "L30",
+   "note": "Rinsegrid's own sales deck is another company's document, not their competitor material",
+   "must_not_be": {
+    "slot": "source",
+    "kind": "competitor",
+    "stale": false
+   }
+  },
+  {
+   "line": "L37",
+   "note": "the product docs could be better written but are said to be current",
+   "must_not_be": {
+    "slot": "source",
+    "kind": "product_docs",
+    "stale": true
+   }
+  },
+  {
+   "line": "L42",
+   "note": "a savings claim about a competitor, not about their own product",
+   "must_not_be": {
+    "slot": "legal_claim"
+   }
+  },
+  {
+   "line": "L45",
+   "note": "Ezra's preference; the first agent is left undecided until Harriet talks to Gerald",
+   "must_not_be": {
+    "slot": "first_agent",
+    "goal": "refresh_old_posts"
+   }
+  },
+  {
+   "line": "L46",
+   "note": "Harriet's alternative; nothing is chosen on the call",
+   "must_not_be": {
+    "slot": "first_agent",
+    "goal": "industry_trends"
+   }
+  },
+  {
+   "line": "L48",
+   "note": "a remark about demo questions, not an agreed first agent",
+   "must_not_be": {
+    "slot": "first_agent",
+    "goal": "comparison_answers"
+   }
+  },
+  {
+   "line": "L53",
+   "note": "December 14th is Bettina's time off; Harriet declines to set a live date at L54",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "line": "L60",
+   "note": "traffic is suggested and turned down at L61; they ask for AI answer mentions",
+   "must_not_be": {
+    "slot": "report",
+    "kind": "traffic_or_rankings"
+   }
+  },
+  {
+   "line": "L37",
+   "note": "GitBook holds the product docs, not new pages",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "GitBook",
+    "role": "publish"
+   }
+  }
+ ]
+}

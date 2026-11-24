@@ -1,0 +1,161 @@
+{
+  "call": "S06",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L09",
+      "tool": "HubSpot CMS",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L10",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L12",
+      "tool": "Webflow",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L15",
+      "tool": "Google Search Console",
+      "role": "search_data"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L12",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L90",
+      "person": "Carla Mendieta"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L40",
+      "rule": "It's Bidcairn, one word, capital B, lowercase c.",
+      "never_say": [],
+      "evidence": [
+        "L40"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L72",
+      "rule": "General contractors, spelled out.",
+      "never_say": [],
+      "evidence": [
+        "L72"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L30",
+      "evidence": [
+        "L30"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "product_docs"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L37",
+      "kind": "competitor",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L45",
+      "kind": "style_guide",
+      "stale": false
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L90",
+      "goal": "refresh_old_posts"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L90",
+      "date": "2026-12-15"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L90",
+      "kind": "traffic_or_rankings"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L02",
+      "kind": "deadline",
+      "evidence": [
+        "L02"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L20",
+      "kind": "access",
+      "evidence": [
+        "L20"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L59",
+      "kind": "person_away",
+      "evidence": [
+        "L59"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L60",
+      "kind": "person_away",
+      "evidence": [
+        "L60"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L85",
+      "kind": "access",
+      "evidence": [
+        "L85"
+      ]
+    }
+  ]
+}

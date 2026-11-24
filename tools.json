@@ -1,0 +1,1214 @@
+{
+ "source": "the platform's public integrations page, saved 2026-11-24",
+ "tools": [
+  {
+   "name": "Google Search Console",
+   "description": "Measure and track site traffic.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google Analytics",
+   "description": "Measure and track site visitors.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google Ads",
+   "description": "View and manage Google Ads campaigns.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "PostHog",
+   "description": "Track conversion attribution from product analytics.",
+   "roles": [],
+   "never_in_sample": true
+  },
+  {
+   "name": "Cloudflare",
+   "description": "Report AI agent traffic hitting your site.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Vercel",
+   "description": "Collect live AI agent traffic from Vercel request logs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Kinsta",
+   "description": "Report AI agent traffic from Kinsta access logs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "CloudFront",
+   "description": "Collect live AI agent traffic from AWS CloudFront access logs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Azure Front Door",
+   "description": "Report AI agent traffic from Azure Front Door access logs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Server logs",
+   "description": "Send request logs from any server to track AI agent traffic.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Mixpanel",
+   "description": "Let agents query events, funnels and retention.",
+   "roles": [],
+   "never_in_sample": true
+  },
+  {
+   "name": "Amplitude",
+   "description": "Measure and track site visitors.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": true
+  },
+  {
+   "name": "Bing Webmaster Tools",
+   "description": "Let agents read Bing search performance, keywords and crawl issues.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google BigQuery",
+   "description": "Let agents browse datasets and read tables from your warehouse.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Segment",
+   "description": "Sync customer events and traits from Segment.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Microsoft Clarity",
+   "description": "See how visitors scroll and click on your pages.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Hotjar",
+   "description": "See how visitors scroll and click on your pages.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Looker Studio",
+   "description": "Send search and AI visibility data to your reports.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "PostHog (MCP)",
+   "description": "Let your agent query analytics and run SQL over your PostHog data.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Semrush",
+   "description": "Use your own Semrush keyword, SERP and competitor data.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Ahrefs",
+   "description": "Use your own Ahrefs keyword and backlink data.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Moz",
+   "description": "Use your own Moz domain authority and keyword data.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "SE Ranking",
+   "description": "Use your own SE Ranking keyword and SERP data.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "SpyFu",
+   "description": "Use your own SpyFu competitor keyword and ad data.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Similarweb",
+   "description": "Use your own Similarweb traffic and market share data.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Majestic",
+   "description": "Use your own Majestic backlink and trust flow data.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "DataForSEO",
+   "description": "Use your own DataForSEO account for rankings and search volumes.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Serpstat",
+   "description": "Use your own Serpstat keyword and competitor data.",
+   "roles": [
+    "search_data"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "BrightEdge",
+   "description": "Use your own BrightEdge enterprise SEO research data.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Conductor",
+   "description": "Use your own Conductor organic research and insights.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "seoClarity",
+   "description": "Use your own seoClarity rankings and research data.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Botify",
+   "description": "Use your own Botify crawl and log file data.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Meta Ads",
+   "description": "Report on Facebook and Instagram ad performance.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "LinkedIn Ads",
+   "description": "Report on LinkedIn campaign performance.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Microsoft Ads",
+   "description": "Report on Bing search ad performance.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "TikTok Ads",
+   "description": "Let agents report on TikTok campaign performance.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Reddit Ads",
+   "description": "Let agents report on Reddit campaign performance.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Pinterest Ads",
+   "description": "Let agents report on Pinterest campaign performance.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google Merchant Center",
+   "description": "Keep product feeds ready for Shopping and AI results.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Webflow",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Framer",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Ghost",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Sanity",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Strapi",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "WordPress",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Storyblok",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Payload CMS",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Contentful",
+   "description": "Let agents read entries and draft content in your Contentful space.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Wix",
+   "description": "Publish content to your Wix blog.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Shopify",
+   "description": "Publish content to your Shopify blog.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Squarespace",
+   "description": "Publish content to your Squarespace blog.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "HubSpot CMS",
+   "description": "Publish content to your HubSpot blog.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "BigCommerce",
+   "description": "Publish content to your BigCommerce blog.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Adobe Commerce",
+   "description": "Optimize product and category pages in your Adobe Commerce (Magento) store.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "WooCommerce",
+   "description": "Optimize product and category pages in your store.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Drupal",
+   "description": "Publish content to your Drupal site.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Contentstack",
+   "description": "Publish content to your Contentstack CMS.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Prismic",
+   "description": "Publish content to your Prismic CMS.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Adobe Experience Manager",
+   "description": "Publish content to your AEM Sites pages.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Sitecore",
+   "description": "Publish content to your Sitecore site.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Optimizely CMS",
+   "description": "Publish content to your Optimizely CMS.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Kentico",
+   "description": "Publish content to your Kentico site.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Umbraco",
+   "description": "Publish content to your Umbraco site.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Brightspot",
+   "description": "Publish content to your Brightspot CMS.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Medium",
+   "description": "Republish posts to Medium with a canonical link.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Substack",
+   "description": "Turn posts into Substack drafts.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Hashnode",
+   "description": "Let agents republish posts to Hashnode with a canonical link.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "DEV Community",
+   "description": "Let agents republish posts to DEV with a canonical link.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "LinkedIn Articles",
+   "description": "Republish posts as LinkedIn articles.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Self publishing",
+   "description": "Publish and update content directly from Maintouch.",
+   "roles": [
+    "publish"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "LinkedIn",
+   "description": "Let agents post to your profile or company page and read engagement.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "X",
+   "description": "Share posts and threads to X.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Facebook",
+   "description": "Let agents read page insights and post to your Facebook page.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Instagram",
+   "description": "Let agents track engagement and publish posts on Instagram.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "YouTube",
+   "description": "Let agents read video analytics and optimize titles and descriptions.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "TikTok",
+   "description": "Share videos and track engagement on TikTok.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Pinterest",
+   "description": "Let agents create pins and track keyword trends.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Reddit",
+   "description": "Let agents research subreddit discussions about your space.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Buffer",
+   "description": "Queue social posts for review in Buffer.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Hootsuite",
+   "description": "Queue social posts for review in Hootsuite.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Later",
+   "description": "Queue social posts for review in Later.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Threads",
+   "description": "Share posts to Threads.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Bluesky",
+   "description": "Share posts to Bluesky.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Quora",
+   "description": "Research the questions people ask about your space.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Mailchimp",
+   "description": "Let agents read campaign reports and draft newsletter campaigns.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Klaviyo",
+   "description": "Let agents read flows and campaign results and draft campaigns.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "ActiveCampaign",
+   "description": "Sync contacts and automations from ActiveCampaign.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Kit",
+   "description": "Let agents read broadcast stats and subscriber growth.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "beehiiv",
+   "description": "Let agents read posts and subscribers and draft newsletter posts.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Brevo",
+   "description": "Let agents read campaign stats and draft email templates.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "MailerLite",
+   "description": "Let agents read subscribers and campaigns and draft new ones.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Constant Contact",
+   "description": "Draft email campaigns from your content.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Customer.io",
+   "description": "Let agents read campaigns, segments, people and message results.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Iterable",
+   "description": "Sync customer segments and campaigns from Iterable.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Braze",
+   "description": "Sync customer segments and campaigns from Braze.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "HubSpot Marketing Email",
+   "description": "Draft HubSpot marketing emails from your content.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Marketo",
+   "description": "Draft email programs and sync leads from Marketo.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Salesforce Account Engagement",
+   "description": "Draft email campaigns and sync prospects from Pardot.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google Business Profile",
+   "description": "Track reviews and keep your listings up to date.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Yelp",
+   "description": "Let agents search businesses and read reviews on Yelp.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "G2",
+   "description": "Let your agent read G2 reviews, buyer intent and competitor research.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Trustpilot",
+   "description": "Track reviews and ratings from Trustpilot.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Capterra",
+   "description": "Track reviews and ratings from Capterra.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Yext",
+   "description": "Keep your business listings consistent everywhere.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "BrightLocal",
+   "description": "Track local rankings, citations and reviews.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Birdeye",
+   "description": "Track reviews and listings from Birdeye.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Apple Business Connect",
+   "description": "Keep your Apple Maps listing up to date.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Bing Places",
+   "description": "Keep your Bing Maps listing up to date.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Notion",
+   "description": "Search, read and edit pages and docs in your workspace.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "ReadMe",
+   "description": "Let agents read and update your ReadMe docs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Fern",
+   "description": "Let agents read and update your Fern docs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Mintlify",
+   "description": "Let agents read and update your Mintlify docs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "GitBook",
+   "description": "Let agents read and update your GitBook docs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Confluence",
+   "description": "Let agents search, read and write pages in your spaces.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google Docs",
+   "description": "Let agents read and write your docs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google Drive",
+   "description": "Let agents find, read and save files.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google Sheets",
+   "description": "Let agents read and update your sheets.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Airtable",
+   "description": "Let agents read and update records in your bases.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Figma",
+   "description": "Let agents read design files and leave comments.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Coda",
+   "description": "Let agents read docs and update tables.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Canva",
+   "description": "Let agents browse, create and export your designs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Dropbox",
+   "description": "Let agents find, read and save files.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Box",
+   "description": "Let agents find, read and save files.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Typeform",
+   "description": "Let agents read forms and responses.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "SurveyMonkey",
+   "description": "Pull survey responses into your context.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Pylon",
+   "description": "Search issues, accounts, and contacts from your support workspace.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Intercom",
+   "description": "Let agents search conversations, contacts and help articles.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Zendesk",
+   "description": "Let agents search tickets, customers and help center articles.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Freshdesk",
+   "description": "Sync support tickets and customer conversations from Freshdesk.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Help Scout",
+   "description": "Sync conversations and customer data from Help Scout.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Gorgias",
+   "description": "Let agents search e-commerce support tickets and customers.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Crisp",
+   "description": "Sync live chat conversations and contacts from Crisp.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Zoho Desk",
+   "description": "Let agents search tickets, threads and contacts in Zoho Desk.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Re:amaze",
+   "description": "Sync support conversations and tickets from Re:amaze.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Plain",
+   "description": "Let agents search support threads and leave internal notes.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Gleap",
+   "description": "Sync in-app feedback and bug reports from Gleap.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Canny",
+   "description": "Let agents read feature requests and add posts and comments.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "ServiceNow",
+   "description": "Sync service desk tickets and cases from ServiceNow.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Dialpad",
+   "description": "Let agents analyze call records and transcripts from Dialpad.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Spoki",
+   "description": "Let agents read WhatsApp contacts, campaigns and tickets.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "RepairShopr",
+   "description": "Sync repair tickets and customer data from RepairShopr.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Hacker News",
+   "description": "Let agents search stories and discussions.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Brandwatch",
+   "description": "Monitor brand mentions and social conversations from Brandwatch.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Sprinklr",
+   "description": "Monitor social conversations and brand mentions from Sprinklr.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Meltwater",
+   "description": "Monitor media coverage and brand mentions from Meltwater.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Talkwalker",
+   "description": "Monitor brand mentions and social conversations from Talkwalker.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Sprout Social",
+   "description": "Monitor social engagement and brand mentions from Sprout Social.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Brand24",
+   "description": "Monitor brand mentions across the web from Brand24.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Mention",
+   "description": "Monitor brand and keyword mentions from Mention.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Linear",
+   "description": "Track product updates.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Jira",
+   "description": "Let agents search, create and update issues.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Trello",
+   "description": "Let agents read boards and manage cards.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "ClickUp",
+   "description": "Let agents search, create and update tasks and docs.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "monday.com",
+   "description": "Let agents read boards and create and update items.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Asana",
+   "description": "Let agents search, create and update tasks.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Miro",
+   "description": "Let agents read boards and add sticky notes and cards.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Fathom",
+   "description": "Analyze meeting recordings and notes.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Fireflies",
+   "description": "Analyze customer call recordings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Read AI",
+   "description": "Analyze customer call recordings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Gong",
+   "description": "Analyze customer call recordings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Grain",
+   "description": "Analyze customer call recordings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Attention",
+   "description": "Analyze Attention call recordings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "tl;dv",
+   "description": "Analyze meeting and webinar recordings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Google Meet",
+   "description": "Analyze transcripts from your Google Meet calls.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Granola",
+   "description": "Analyze customer call recordings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Attio (Meeting Recorder)",
+   "description": "Analyze call recordings from Attio meetings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Circleback",
+   "description": "Analyze customer call recordings.",
+   "roles": [
+    "sales_calls"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "HubSpot",
+   "description": "Track lead attribution and Google Ads conversions from HubSpot.",
+   "roles": [
+    "leads_and_deals"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "HubSpot (MCP)",
+   "description": "Let your agent search contacts, deals, and properties from HubSpot.",
+   "roles": [
+    "leads_and_deals"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Salesforce",
+   "description": "Track Google Ads conversions, and let agents query leads, opportunities and reports.",
+   "roles": [
+    "leads_and_deals"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Attio (Lead Tracking)",
+   "description": "Track lead attribution and Google Ads conversions from Attio.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Attio (MCP)",
+   "description": "Let your agent search records and run reports from your Attio workspace.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Pipedrive",
+   "description": "Track Google Ads conversions, and let agents read deals and leads and add leads, notes and activities.",
+   "roles": [
+    "leads_and_deals"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Close",
+   "description": "Track Google Ads conversions, and let agents read opportunities and activities and add leads and tasks.",
+   "roles": [
+    "leads_and_deals"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "Zoho",
+   "description": "Track Google Ads conversions, and let agents search CRM records and add leads, deals and notes.",
+   "roles": [
+    "leads_and_deals"
+   ],
+   "never_in_sample": false
+  },
+  {
+   "name": "HighLevel",
+   "description": "Track Google Ads conversions, and let agents search contacts and opportunities and add contacts, opportunities, notes and tasks.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Clay",
+   "description": "Let agents find the people behind a company or a cited page and get their work emails.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Apollo",
+   "description": "Let agents find prospects, get their work emails and add them to your Apollo sequences.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Slack (MCP)",
+   "description": "Search and read messages, channels, and threads across your Slack workspace.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Slack",
+   "description": "Use Maintouch from Slack: updates, approvals and agent messages in your channel.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Microsoft Teams",
+   "description": "Let agents read channels and meeting transcripts and post to channels.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Email (sending)",
+   "description": "Let your agents send email to your teammates.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Email (receiving)",
+   "description": "Give your workspace a private inbox for your product update emails.",
+   "roles": [],
+   "never_in_sample": false
+  },
+  {
+   "name": "Custom MCP Servers",
+   "description": "Connect your own remote MCP server so your agent can call its tools.",
+   "roles": [],
+   "never_in_sample": false
+  }
+ ],
+ "note": "Roles are this build's own mapping from each description. never_in_sample marks names that are the platform's demo brands; sample calls never use them."
+}

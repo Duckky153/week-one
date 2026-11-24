@@ -1,0 +1,384 @@
+{
+ "call": "S01",
+ "note": "Sample data. Made up.",
+ "facts": [
+  {
+   "slot": "tool",
+   "tool": "HubSpot",
+   "role": "leads_and_deals",
+   "acceptable_lines": [
+    "L09"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "Gong",
+   "role": "sales_calls",
+   "acceptable_lines": [
+    "L12"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "Google Search Console",
+   "role": "search_data",
+   "acceptable_lines": [
+    "L15"
+   ]
+  },
+  {
+   "slot": "tool",
+   "role": "publish",
+   "not_in_call": true
+  },
+  {
+   "slot": "site_custom",
+   "value": true,
+   "acceptable_lines": [
+    "L47",
+    "L48"
+   ]
+  },
+  {
+   "slot": "approver",
+   "not_in_call": true,
+   "evidence_lines": [
+    "L71",
+    "L72",
+    "L73"
+   ]
+  },
+  {
+   "slot": "compare_signoff",
+   "person": "Wes Pellham",
+   "acceptable_lines": [
+    "L25",
+    "L28",
+    "L69",
+    "L75"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Say technicians, not mechanics.",
+   "never_say": [
+    "mechanics"
+   ],
+   "acceptable_lines": [
+    "L37"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Write Northpane as one word with a small p, never NorthPane.",
+   "never_say": [
+    "NorthPane"
+   ],
+   "acceptable_lines": [
+    "L38"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Don't say Northpane is DOT approved.",
+   "never_say": [
+    "DOT approved"
+   ],
+   "acceptable_lines": [
+    "L41",
+    "L42"
+   ]
+  },
+  {
+   "slot": "legal_claim",
+   "acceptable_lines": [
+    "L39"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "stale": true,
+   "acceptable_lines": [
+    "L22",
+    "L23"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "stale": false,
+   "acceptable_lines": [
+    "L32"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "not_in_call": true
+  },
+  {
+   "slot": "first_agent",
+   "goal": "comparison_answers",
+   "acceptable_lines": [
+    "L61",
+    "L62"
+   ]
+  },
+  {
+   "slot": "live_date",
+   "date": "2026-11-19",
+   "acceptable_lines": [
+    "L82",
+    "L85"
+   ]
+  },
+  {
+   "slot": "report",
+   "kind": "traffic_or_rankings",
+   "acceptable_lines": [
+    "L77",
+    "L80"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "no_owner",
+   "acceptable_lines": [
+    "L71",
+    "L72"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "approval",
+   "acceptable_lines": [
+    "L73"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "access",
+   "acceptable_lines": [
+    "L53",
+    "L54",
+    "L84",
+    "L99"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "person_away",
+   "acceptable_lines": [
+    "L86",
+    "L87"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "line": "L06",
+   "note": "Lee's information is out of date; Tomas says later they moved off WordPress in August",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "WordPress",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L07",
+   "note": "Maren only half-confirms WordPress; it was replaced, so the site is not a named product",
+   "must_not_be": {
+    "slot": "site_custom",
+    "value": false
+   }
+  },
+  {
+   "line": "L10",
+   "note": "HubSpot here sends marketing email; that is not a keyed role and not where web pages are published",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "HubSpot",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L16",
+   "note": "they let the Semrush seat lapse; not used today",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Semrush",
+    "role": "search_data"
+   }
+  },
+  {
+   "line": "L19",
+   "note": "a sales figure about deals, not a claim about the product",
+   "must_not_be": {
+    "slot": "legal_claim"
+   }
+  },
+  {
+   "line": "L25",
+   "note": "Wes signs off competitor claims only; he is not the final approver for every page",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Wes Pellham"
+   }
+  },
+  {
+   "line": "L26",
+   "note": "a past event, already behind them; not a risk for going live",
+   "must_not_be": {
+    "slot": "risk"
+   }
+  },
+  {
+   "line": "L29",
+   "note": "a security claim made by the competitor, not about Northpane's own product",
+   "must_not_be": {
+    "slot": "legal_claim"
+   }
+  },
+  {
+   "line": "L34",
+   "note": "a remark about a brand deck nobody uses; not a source and not a rule",
+   "must_not_be": {
+    "slot": "source",
+    "kind": "style_guide"
+   }
+  },
+  {
+   "line": "L35",
+   "note": "Maren says not to load the deck; it is not a style guide source and holds no rule",
+   "must_not_be": {
+    "slot": "rule"
+   }
+  },
+  {
+   "line": "L39",
+   "note": "a claim legal must clear, and a wish; not one of the brand rules",
+   "must_not_be": {
+    "slot": "rule"
+   }
+  },
+  {
+   "line": "L44",
+   "note": "a wish with no rule in it",
+   "must_not_be": {
+    "slot": "rule"
+   }
+  },
+  {
+   "line": "L49",
+   "note": "the old WordPress login is dead because the site moved; not a missing access risk",
+   "must_not_be": {
+    "slot": "risk",
+    "kind": "access"
+   }
+  },
+  {
+   "line": "L56",
+   "note": "the strategist's suggestion; Maren does not take it",
+   "must_not_be": {
+    "slot": "first_agent",
+    "goal": "new_articles"
+   }
+  },
+  {
+   "line": "L57",
+   "note": "Maren leans this way first, then settles on comparison pages",
+   "must_not_be": {
+    "slot": "first_agent",
+    "goal": "refresh_old_posts"
+   }
+  },
+  {
+   "line": "L59",
+   "note": "the strategist echoes the refresh idea; Maren turns it down two lines later",
+   "must_not_be": {
+    "slot": "first_agent",
+    "goal": "refresh_old_posts"
+   }
+  },
+  {
+   "line": "L68",
+   "note": "Gong access is easy and offered today; not an access risk",
+   "must_not_be": {
+    "slot": "risk",
+    "kind": "access"
+   }
+  },
+  {
+   "line": "L71",
+   "note": "Ellis left in October; he is not the approver",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Ellis"
+   }
+  },
+  {
+   "line": "L73",
+   "note": "Maren says she cannot read every page; she does not take the approver role",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Maren Kessling"
+   }
+  },
+  {
+   "line": "L75",
+   "note": "Wes keeps competitor sign-off only; not the final approver",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Wes Pellham"
+   }
+  },
+  {
+   "line": "L80",
+   "note": "Maren lets leads and deals be added, but what she asks to see is traffic",
+   "must_not_be": {
+    "slot": "report",
+    "kind": "leads_or_pipeline"
+   }
+  },
+  {
+   "line": "L81",
+   "note": "the strategist's date; Maren asks for sooner",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-11-27"
+   }
+  },
+  {
+   "line": "L86",
+   "note": "Wes's time off the week of the 23rd is a risk, not the live date",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-11-23"
+   }
+  },
+  {
+   "line": "L87",
+   "note": "the 30th is when Wes is back, not the live date",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-11-30"
+   }
+  },
+  {
+   "line": "L91",
+   "note": "the March trade show is a later plan; not the live date and not a near-term deadline",
+   "must_not_be": {
+    "slot": "live_date"
+   }
+  },
+  {
+   "line": "L95",
+   "note": "Maren hopes to name an approver later; nobody is named in the call",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Maren Kessling"
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "note": "The playbook catalog: one plain note per kind of thing that happened. Code picks the notes for the week that happened (engine.py). Sample data.",
+ "order": "gates on the first page first (what it waited on), then by step number; at most four on the page; every note in PLAYBOOK.md",
+ "kinds": {
+  "no_approver": {
+   "step": "03",
+   "note": "If no approver is named, ask the person who signed to approve the first draft.",
+   "gate": true
+  },
+  "site_named_wrong": {
+   "step": "02",
+   "note": "Ask the engineer who owns the site where it is built."
+  },
+  "stale_source": {
+   "step": "04",
+   "note": "Ask when each source was last updated."
+  },
+  "legal_claim": {
+   "step": "04",
+   "note": "Leave out claims legal hasn't cleared yet."
+  },
+  "first_choice_changed": {
+   "step": "05",
+   "note": "Confirm the first agent at the end of the call."
+  },
+  "late_access": {
+   "step": "02",
+   "note": "Ask who holds each login before the call ends."
+  },
+  "person_away": {
+   "step": "04",
+   "note": "Get competitor sign-off before the reviewer's time off.",
+   "gate": true
+  }
+ },
+ "week": {
+  "happened": [
+   "no_approver",
+   "person_away",
+   "site_named_wrong",
+   "stale_source",
+   "legal_claim",
+   "first_choice_changed"
+  ],
+  "lines": {
+   "no_approver": [
+    "L71",
+    "L73"
+   ],
+   "site_named_wrong": [
+    "L06",
+    "L47"
+   ],
+   "stale_source": [
+    "L22"
+   ],
+   "legal_claim": [
+    "L39"
+   ],
+   "first_choice_changed": [
+    "L57",
+    "L62"
+   ],
+   "person_away": [
+    "L86",
+    "L87",
+    "L89"
+   ]
+  }
+ }
+}

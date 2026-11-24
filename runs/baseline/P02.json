@@ -1,0 +1,181 @@
+{
+  "call": "P02",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L24",
+      "tool": "Sanity",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L29",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L24",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L86",
+      "person": "Bettina Lowry"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L51",
+      "person": "Tobias Wren"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L12",
+      "rule": "One word, lowercase r.",
+      "never_say": [],
+      "evidence": [
+        "L12"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L14",
+      "rule": "We don't guarantee anything.",
+      "never_say": [
+        "guarantee"
+      ],
+      "evidence": [
+        "L14"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L87",
+      "rule": "Crumbroute, one word.",
+      "never_say": [],
+      "evidence": [
+        "L87"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L88",
+      "rule": "Lowercase r.",
+      "never_say": [],
+      "evidence": [
+        "L88"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "product_docs"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L45",
+      "kind": "competitor",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L37",
+      "kind": "style_guide",
+      "stale": false
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L91",
+      "goal": "new_articles"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L91",
+      "date": "2026-12-04"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L91",
+      "kind": "other"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L04",
+      "kind": "deadline",
+      "evidence": [
+        "L04"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L27",
+      "kind": "access",
+      "evidence": [
+        "L27"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L37",
+      "kind": "other",
+      "evidence": [
+        "L37"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L64",
+      "kind": "person_away",
+      "evidence": [
+        "L64"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L68",
+      "kind": "person_away",
+      "evidence": [
+        "L68"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L79",
+      "kind": "approval",
+      "evidence": [
+        "L79"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L93",
+      "kind": "person_away",
+      "evidence": [
+        "L93"
+      ]
+    }
+  ]
+}

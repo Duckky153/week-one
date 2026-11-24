@@ -1,0 +1,16 @@
+{
+ "note": "Fixed before any run. The writer's settings, so a draft can be repeated.",
+ "writer": {
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+  "runner": "Ollama 0.32.0",
+  "host": "http://127.0.0.1:11434",
+  "prompt": "prompts/rule-v1.md",
+  "temperature": 0,
+  "seed": 7,
+  "num_predict": 60,
+  "num_ctx": 4096
+ },
+ "reader": {"service": "TypeSafe", "model": "jev-1.14.0", "questions": "questions.json"},
+ "cap_dollars": 0.50
+}

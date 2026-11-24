@@ -1,0 +1,245 @@
+{
+ "version": "wk-q2.2",
+ "note": "The fixed questions the AI read answers, written before any call. Picks and yes-or-no probabilities only; it writes nothing. Bars: a yes-or-no counts at or above 'yes' (the less favourable of two reads); 'no' is at or below; between is Confirm. A pick counts when both reads pick the same option at or above 'pick'.",
+ "read": {
+  "approver_said": {
+   "type": "noul",
+   "yes": 0.7,
+   "q": "Does `call` say which person on the customer's team owns content and gives the final yes before it is published? A reviewer outside that team, such as legal or a founder who checks some pages, does not count. If the call changes who it is, what was said last counts."
+  },
+  "approver_in_list": {
+   "type": "noul",
+   "yes": 0.7,
+   "q": "Is the person who gives that final yes one of `people`?"
+  },
+  "approver_who": {
+   "type": "pick",
+   "options": "people",
+   "pick": 0.8,
+   "q": "Who on the customer's team gives the final yes before content is published, as the call last settles it?"
+  },
+  "approver_line": {
+   "type": "pick",
+   "options": "lines",
+   "pick": 0.6,
+   "q": "Which line of `call` settles who gives the final yes before content is published? If it changes during the call, pick the line where it is last settled."
+  },
+  "first_said": {
+   "type": "noul",
+   "yes": 0.7,
+   "q": "Does the customer agree, on `call`, what the first agent should do? A suggestion the customer turns down or puts off does not count."
+  },
+  "first_goal": {
+   "type": "pick",
+   "options": "goals",
+   "pick": 0.7,
+   "q": "What does the customer agree the first agent should do?"
+  },
+  "first_line": {
+   "type": "pick",
+   "options": "lines",
+   "pick": 0.6,
+   "q": "Which line of `call` settles what the first agent will do? If the customer changes their mind, pick the line where it is last settled."
+  },
+  "date_said": {
+   "type": "noul",
+   "yes": 0.7,
+   "q": "Does the customer give, on `call`, a date they want the first page live by? Dates of time off, audits, past events or other plans do not count."
+  },
+  "date_in_list": {
+   "type": "noul",
+   "yes": 0.7,
+   "q": "Is the date the customer wants the first page live by one of the phrases listed in `dates`?"
+  },
+  "date_which": {
+   "type": "pick",
+   "options": "dates",
+   "pick": 0.7,
+   "q": "Which of `dates` is the date the customer wants the first page live by?"
+  },
+  "report_said": {
+   "type": "noul",
+   "yes": 0.7,
+   "q": "Does the customer say, on `call`, what they want the regular report to show them? A number mentioned in passing that they do not ask to see does not count."
+  },
+  "report_kind": {
+   "type": "pick",
+   "options": "report_kinds",
+   "pick": 0.7,
+   "q": "What does the customer ask the regular report to show, as the call last settles it?"
+  },
+  "report_line": {
+   "type": "pick",
+   "options": "lines",
+   "pick": 0.6,
+   "q": "Which line of `call` says what the customer wants the report to show? If it changes, pick the line where it is last settled."
+  },
+  "compare_said": {
+   "type": "noul",
+   "yes": 0.7,
+   "q": "Does `call` say who must sign off on what the content says about a competitor? A reviewer who checks every page does not count."
+  },
+  "compare_who": {
+   "type": "pick",
+   "options": "people",
+   "pick": 0.8,
+   "q": "Who must sign off on what the content says about competitors, as the call last settles it?"
+  },
+  "compare_line": {
+   "type": "pick",
+   "options": "lines",
+   "pick": 0.6,
+   "q": "Which line of `call` settles who signs off on competitor claims?"
+  },
+  "site_custom": {
+   "type": "noul",
+   "yes": 0.8,
+   "no": 0.3,
+   "q": "Does `call` say the customer's website, where new pages will go, is a custom or in-house build rather than a named site-building product? A product they used before and replaced does not count. If it changes during the call, what was said last counts."
+  },
+  "site_custom_line": {
+   "type": "pick",
+   "options": "site_lines",
+   "pick": 0.6,
+   "q": "Which line of `call` best shows where the customer's site is built today?"
+  },
+  "src": {
+   "kinds": {
+    "product_docs": "product docs or help-center articles",
+    "competitor": "battlecard or other material about competitors",
+    "style_guide": "style guide or brand guide"
+   },
+   "said": {
+    "type": "noul",
+    "yes": 0.7,
+    "q": "Does `call` name the customer's own {kind} that the content should draw on? Another company's document, or one only planned, does not count."
+   },
+   "line": {
+    "type": "pick",
+    "options": "lines",
+    "pick": 0.6,
+    "q": "Which line of `call` names the customer's {kind}?"
+   },
+   "stale": {
+    "type": "noul",
+    "yes": 0.7,
+    "no": 0.3,
+    "q": "Does `call` say that the customer's {kind} is out of date or no longer right? Saying it could be better does not count."
+   }
+  },
+  "tool": {
+   "type": "noul",
+   "yes": 0.8,
+   "no": 0.3,
+   "q": "Does `call` say the customer {role} {tool} today? A tool they used before and dropped, one they are only considering, or one used by another company does not count.",
+   "roles": {
+    "publish": "publishes new pages on their website with",
+    "leads_and_deals": "keeps leads and deals in",
+    "sales_calls": "records sales calls in",
+    "search_data": "reads search or site data in"
+   }
+  },
+  "tool_line": {
+   "type": "pick",
+   "options": "tool_lines",
+   "pick": 0.6,
+   "q": "Which line of `call` best shows that the customer {role} {tool} today?"
+  },
+  "per_line": {
+   "rule": {
+    "type": "noul",
+    "yes": 0.8,
+    "maybe": 0.4,
+    "q": "Does line {L} of `call` state a rule for how the customer's content must be written: a word or name to use or avoid, how to spell a name, the tone, a claim not to make, or a place where something must not appear? A wish with no rule in it, or a remark about a document, is not a rule."
+   },
+   "risk": {
+    "type": "noul",
+    "yes": 0.75,
+    "maybe": 0.4,
+    "q": "Does line {L} of `call` say something that could slow or block going live in the next few weeks: access that is missing or slow, an extra reviewer or a slow approval, a person who will be away, nobody owning something, or a date to meet? A problem the call says is already solved, or a change planned for much later, does not count. Answer yes only for the line where a problem is first said; a line that repeats, explains or reacts to a problem said in an earlier line does not count. A date counts as a risk only where the line says what is at stake if it is missed or what else depends on it; saying the live date itself is not a risk."
+   },
+   "legal": {
+    "type": "noul",
+    "yes": 0.86,
+    "maybe": 0.7,
+    "q": "Does line {L} of `call` state a claim about the customer's own product that legal or compliance would need to clear before it is published: security, privacy, a certification or audit, or a measured result? A claim about a competitor, a wish, or a rule about wording does not count."
+   }
+  }
+ },
+ "settle": {
+  "changed": {
+   "type": "noul",
+   "drop": 0.5,
+   "q": "Does a later line of `call` change, narrow or take back the rule stated in line {L}?"
+  },
+  "merge_rules": {
+   "type": "noul",
+   "yes": 0.8,
+   "q": "Do line {A} and line {B} of `call` state the same rule?"
+  },
+  "merge_risks": {
+   "type": "noul",
+   "yes": 0.8,
+   "q": "Do line {A} and line {B} of `call` describe the same delay?",
+   "note": "Since wk-q2.1: two risk lines the read says describe the same delay merge whatever their kind; the group keeps the earlier line's kind."
+  },
+  "kind": {
+   "type": "pick",
+   "options": "risk_kinds",
+   "pick": 0.6,
+   "q": "What kind of delay does line {L} of `call` describe?"
+  }
+ },
+ "check": {
+  "grounded": {
+   "type": "noul",
+   "yes": 0.85,
+   "q": "Does `rules.{R}` say only what line {L} of `lines` says, read with the lines just before it? Rewording is fine. A place, a time, a condition, a reason, a person or a word that the line does not say is not."
+  }
+ },
+ "options": {
+  "goals": {
+   "comparison_answers": "answer the questions buyers ask on sales calls, on comparison or FAQ pages",
+   "refresh_old_posts": "update old posts and pages that are out of date",
+   "industry_trends": "follow news in their industry and draft content on it",
+   "earn_mentions": "get the company mentioned or linked on other sites",
+   "new_articles": "write new articles on topics the site does not cover",
+   "fix_site_errors": "fix technical problems that stop pages being found"
+  },
+  "report_kinds": {
+   "traffic_or_rankings": "site traffic, search rankings or visibility",
+   "leads_or_pipeline": "leads, deals or pipeline",
+   "other": "something else"
+  },
+  "risk_kinds": {
+   "access": "a login or access that is missing or slow",
+   "approval": "an extra reviewer or a slow approval",
+   "person_away": "someone who will be away",
+   "no_owner": "nobody owns something",
+   "deadline": "a date to meet",
+   "other": "another kind of delay"
+  }
+ },
+ "site_phrases": [
+  "custom",
+  "in-house",
+  "in house",
+  "our own site",
+  "our developers",
+  "our devs",
+  "engineering",
+  "built it ourselves",
+  "built ourselves",
+  "homegrown",
+  "home-grown",
+  "headless",
+  "next.js",
+  "nextjs",
+  "react",
+  "gatsby",
+  "hugo",
+  "astro",
+  "our own build",
+  "own code"
+ ]
+}

@@ -1,0 +1,101 @@
+# Sample data. Made up.
+# call: S10
+# company: Ruvathic (berth-planning software for independent marina operators)
+# date: 2026-11-19
+# attendees:
+#   Iven | Strategist |
+#   Rethan Veyl | Ruvathic | VP of Marketing
+#   Ilyra Quarn | Ruvathic | Content Lead
+#   Dovren Sileth | Ruvathic | Web Operations Manager
+#   Mirev Oslen | Ruvathic | Product Marketing Lead
+
+L01| Iven (Strategist): Hey, thanks for making time. Did everyone get the same calendar link?
+L02| Ilyra Quarn (Ruvathic, Content Lead): Yep, although Dovren joined from the hallway. He's here now.
+L03| Iven (Strategist): Great. I'll keep us loose; mostly want to understand the first site work and what could slow it.
+L04| Rethan Veyl (Ruvathic, VP of Marketing): Ruvathic sells berth-planning software to independent marina operators; we're trying to explain it without a long demo.
+L05| Iven (Strategist): Your intake mentioned Webflow; does that still publish the site?
+L06| Dovren Sileth (Ruvathic, Web Operations Manager): Yes, new pages go live from our Webflow site today.
+L07| Rethan Veyl (Ruvathic, VP of Marketing): We had WordPress before; old posts stayed there, but we moved new pages off it last year.
+L08| Dovren Sileth (Ruvathic, Web Operations Manager): Framer is in a sandbox for a possible redesign; nobody publishes from it.
+L09| Iven (Strategist): Okay. Is the current Webflow connection ready for us to inspect?
+L10| Dovren Sileth (Ruvathic, Web Operations Manager): Not yet; our former contractor still controls the admin, and the editor invite is outstanding.
+L11| Iven (Strategist): Do you have a date for the invite?
+L12| Dovren Sileth (Ruvathic, Web Operations Manager): They said by Friday, but we haven't got it; without access, setup waits.
+L13| Iven (Strategist): What are you using today for organic search information?
+L14| Ilyra Quarn (Ruvathic, Content Lead): Google Search Console; I check query and page performance there every week.
+L15| Dovren Sileth (Ruvathic, Web Operations Manager): And Google Analytics for visits on the site; that's active too.
+L16| Rethan Veyl (Ruvathic, VP of Marketing): Ahrefs used to be in our report, but we cancelled it two years ago.
+L17| Iven (Strategist): Got it. Where do leads and deals live today?
+L18| Rethan Veyl (Ruvathic, VP of Marketing): HubSpot, for both; our team works the lead and opportunity stages there.
+L19| Iven (Strategist): And do you record sales conversations anywhere?
+L20| Ilyra Quarn (Ruvathic, Content Lead): Fathom records the calls we use for review; it's current.
+L21| Rethan Veyl (Ruvathic, VP of Marketing): We watched a Gong demo at a marina event, but we don't have an account.
+L22| Iven (Strategist): Who gives the final content yes before a new page gets published?
+L23| Rethan Veyl (Ruvathic, VP of Marketing): In the old flow I was the last stop on the homepage; maybe I'm still the approver?
+L24| Ilyra Quarn (Ruvathic, Content Lead): No, I own content now, and every new page waits for my final yes before Dovren publishes.
+L25| Rethan Veyl (Ruvathic, VP of Marketing): Right, I give notes on some homepages, but I don't give that final yes.
+L26| Ilyra Quarn (Ruvathic, Content Lead): One wrinkle, I'll be out Monday and Tuesday next week; anything in my queue waits until Wednesday.
+L27| Iven (Strategist): Does someone else take over final approval while you're away?
+L28| Ilyra Quarn (Ruvathic, Content Lead): No, no backup on those days. I should have said that up front.
+L29| Iven (Strategist): And who signs off claims that compare you with another provider?
+L30| Rethan Veyl (Ruvathic, VP of Marketing): Mirev checks every page before launch, I think, though I'm mixing things up.
+L31| Mirev Oslen (Ruvathic, Product Marketing Lead): I read homepage copy if asked, but comparisons are what I'm actually responsible for.
+L32| Ilyra Quarn (Ruvathic, Content Lead): Right, only competitor comparisons need Mirev's signoff; he can block those claims.
+L33| Mirev Oslen (Ruvathic, Product Marketing Lead): Yes, give me a few workdays for comparison pages; if I'm tied up, it can sit.
+L34| Iven (Strategist): Okay. Ilyra owns page approval, and Mirev only clears competitor comparisons?
+L35| Ilyra Quarn (Ruvathic, Content Lead): Yes, that's the split.
+L36| Iven (Strategist): What language should the team keep in mind?
+L37| Ilyra Quarn (Ruvathic, Content Lead): Our Dock Voice Manual dates from 2022 and is out of date.
+L38| Rethan Veyl (Ruvathic, VP of Marketing): It still calls the product a booking engine; that phrase never felt right anyway.
+L39| Ilyra Quarn (Ruvathic, Content Lead): Don't call it a booking engine; call it a berth-planning system.
+L40| Dovren Sileth (Ruvathic, Web Operations Manager): And spell harbor without a u; that's how our U.S. customers expect it.
+L41| Ilyra Quarn (Ruvathic, Content Lead): Yes, don't promise guaranteed occupancy in public copy.
+L42| Iven (Strategist): Any source docs you want the first work to draw from?
+L43| Rethan Veyl (Ruvathic, VP of Marketing): Our Dock Allocation Field Guide has a 2025 revision; it's current and should ground feature descriptions.
+L44| Ilyra Quarn (Ruvathic, Content Lead): Our Dockside Comparison Notes are a battlecard, but the 2023 copy is stale.
+L45| Mirev Oslen (Ruvathic, Product Marketing Lead): The competitor changed its onboarding screens last spring; those notes still show the old flow.
+L46| Ilyra Quarn (Ruvathic, Content Lead): Right, don't trust those screenshots until I update them.
+L47| Iven (Strategist): And the Dock Voice Manual is definitely your own style guide?
+L48| Ilyra Quarn (Ruvathic, Content Lead): Yes, ours, and still out of date; maybe no one noticed because it was in that shared folder.
+L49| Iven (Strategist): Any measured product result or certification claim that legal has to clear first?
+L50| Rethan Veyl (Ruvathic, VP of Marketing): Our product study says marinas kept 98% of reserved berths occupied; legal needs raw logs before publication.
+L51| Ilyra Quarn (Ruvathic, Content Lead): They have not cleared that result, so keep the number out until they do.
+L52| Iven (Strategist): For the first agent, would refreshing old posts help?
+L53| Dovren Sileth (Ruvathic, Web Operations Manager): We have posts from 2021, and I haven't touched them; there are gaps there.
+L54| Ilyra Quarn (Ruvathic, Content Lead): Maybe later, but not first; sales hears the same buyer questions and needs answers on comparison and FAQ pages.
+L55| Rethan Veyl (Ruvathic, VP of Marketing): Yes, start with those buyer questions, not general industry updates.
+L56| Iven (Strategist): So the first agent answers questions from sales calls on comparison or FAQ pages?
+L57| Ilyra Quarn (Ruvathic, Content Lead): Exactly, comparison answers first, with a short FAQ section.
+L58| Iven (Strategist): What's the first page deadline, roughly?
+L59| Rethan Veyl (Ruvathic, VP of Marketing): The board review is January 14; I'd love something ready before then.
+L60| Ilyra Quarn (Ruvathic, Content Lead): Wait, the first page must be live by Thursday, December 3; that's the date I can staff for.
+L61| Rethan Veyl (Ruvathic, VP of Marketing): Right, December 3, not the board meeting.
+L62| Dovren Sileth (Ruvathic, Web Operations Manager): If the Webflow invite isn't here by Friday, connection setup could slip past the third.
+L63| Iven (Strategist): What should the regular report show?
+L64| Rethan Veyl (Ruvathic, VP of Marketing): Last month's slide said organic visits rose eighteen percent, just a number someone copied over.
+L65| Rethan Veyl (Ruvathic, VP of Marketing): I didn't ask for visitor counts or rankings to show up every week.
+L66| Ilyra Quarn (Ruvathic, Content Lead): I want it to show inbound accounts turning into qualified leads and moving through pipeline stages.
+L67| Rethan Veyl (Ruvathic, VP of Marketing): Show demo booked and sales accepted; pipeline movement is the useful part.
+L68| Iven (Strategist): Weekly cadence, then?
+L69| Rethan Veyl (Ruvathic, VP of Marketing): Weekly is fine; HubSpot stage data refreshes Mondays.
+L70| Iven (Strategist): Search Console for query trends and Analytics for visits, with HubSpot for the pipeline read?
+L71| Dovren Sileth (Ruvathic, Web Operations Manager): Yes, those are all active. The export can wait until the CMS invite is fixed.
+L72| Iven (Strategist): Understood. Is Fathom useful as context for the agent's questions?
+L73| Ilyra Quarn (Ruvathic, Content Lead): Yes, but only call notes where sales asks recurring buyer questions; not every conversation.
+L74| Mirev Oslen (Ruvathic, Product Marketing Lead): Especially the questions about integrations, because the old comparison notes are off.
+L75| Ilyra Quarn (Ruvathic, Content Lead): Good point. The 2025 Field Guide is the current place for product details.
+L76| Rethan Veyl (Ruvathic, VP of Marketing): I had thought all copy went through me, but I was remembering that homepage queue.
+L77| Ilyra Quarn (Ruvathic, Content Lead): For any page, the content yes is still mine; for competitor comparisons, Mirev signs the claims.
+L78| Mirev Oslen (Ruvathic, Product Marketing Lead): Correct, and give me a few business days on those. I'm not always immediate.
+L79| Iven (Strategist): What can you stage before the invite arrives?
+L80| Dovren Sileth (Ruvathic, Web Operations Manager): No work in Webflow without access. Contractor promised transfer Friday; we don't know the admin recovery email.
+L81| Rethan Veyl (Ruvathic, VP of Marketing): It sounds silly, but we lost a week to the former vendor last time.
+L82| Iven (Strategist): Once you have access, Dovren handles the connection and Ilyra can review a draft?
+L83| Dovren Sileth (Ruvathic, Web Operations Manager): Yes, I handle the connection as soon as the invite comes through.
+L84| Ilyra Quarn (Ruvathic, Content Lead): And I can review async; except those days away, I don't need a meeting for every page.
+L85| Rethan Veyl (Ruvathic, VP of Marketing): Wait, should we try one page or all comparison pages by the third?
+L86| Ilyra Quarn (Ruvathic, Content Lead): One question page by the third. Leave the rest for after we see how the first moves.
+L87| Iven (Strategist): Still the comparison answers agent for that one page?
+L88| Ilyra Quarn (Ruvathic, Content Lead): Yes, it should answer one recurring buyer question, then we can add more.
+L89| Iven (Strategist): And weekly pipeline stages are the regular report?
+L90| Rethan Veyl (Ruvathic, VP of Marketing): Yes, lead qualification through sales acceptance. That is the view we want.

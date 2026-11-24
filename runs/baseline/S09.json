@@ -1,0 +1,242 @@
+{
+  "call": "S09",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L09",
+      "tool": "Wix",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L15",
+      "tool": "Salesforce",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L18",
+      "tool": "Google Search Console",
+      "role": "search_data"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L13",
+      "value": true
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L73",
+      "person": "Ressa Elmund"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L55",
+      "person": "Valea Torren"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L28",
+      "rule": "I don't clear competitor claims.",
+      "never_say": [],
+      "evidence": [
+        "L28"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L30",
+      "rule": "Our Notion \"Batch Planning Handbook\" is current, and writers should use it for feature details.",
+      "never_say": [],
+      "evidence": [
+        "L30"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L32",
+      "rule": "Don't use it for content.",
+      "never_say": [
+        "content"
+      ],
+      "evidence": [
+        "L32"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L42",
+      "rule": "We serve franchise operators too, and the word itself isn't forbidden across the site.",
+      "never_say": [
+        "franchise"
+      ],
+      "evidence": [
+        "L41",
+        "L42"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L45",
+      "rule": "Don't call the product \"game-changing\".",
+      "never_say": [
+        "game-changing"
+      ],
+      "evidence": [
+        "L45"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L46",
+      "rule": "Never promise a \"guaranteed savings\" outcome.",
+      "never_say": [
+        "guaranteed savings"
+      ],
+      "evidence": [
+        "L46"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L46",
+      "rule": "We don't guarantee it.",
+      "never_say": [],
+      "evidence": [
+        "L46"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L70",
+      "rule": "I can't promise the day.",
+      "never_say": [],
+      "evidence": [
+        "L70"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L82",
+      "rule": "The label remains: don't call independently owned groups franchises.",
+      "never_say": [],
+      "evidence": [
+        "L43",
+        "L82"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L81",
+      "evidence": [
+        "L81"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "product_docs"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L32",
+      "kind": "competitor",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "style_guide"
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L81",
+      "goal": "comparison_answers"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L64",
+      "date": "2026-12-01"
+    },
+    {
+      "slot": "report",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L16",
+      "kind": "access",
+      "evidence": [
+        "L16"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L35",
+      "kind": "person_away",
+      "evidence": [
+        "L35"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L55",
+      "kind": "approval",
+      "evidence": [
+        "L55"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L63",
+      "kind": "deadline",
+      "evidence": [
+        "L63"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L68",
+      "kind": "person_away",
+      "evidence": [
+        "L68"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L72",
+      "kind": "person_away",
+      "evidence": [
+        "L72",
+        "L73"
+      ]
+    }
+  ]
+}

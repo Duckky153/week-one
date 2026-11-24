@@ -1,0 +1,16 @@
+{
+ "L36": {
+  "view": "BRAND: Plinthpass\nCONTEXT:\nOdile: Slowly, if I'm honest. I'm out at museums three days a week. Give me a week on those.\nBen: Fair, we'll plan for it. Brand rules, then. Anything we should always or never do?\nRULE LINE:\nThe museums are partner museums. Always. Never clients. They really don't like being called clients.",
+  "text": "Use the term \"partner museums\" \u2014 never \"clients\".",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L38": {
+  "view": "BRAND: Plinthpass\nCONTEXT:\nKwame: The museums are partner museums. Always. Never clients. They really don't like being called clients.\nTamsin: That's the big one, yeah.\nRULE LINE:\nAnd please never say we're PCI certified. Our payment processor is. We're not, and someone wrote that once. Our lawyer was not happy.",
+  "text": "Avoid saying we\u2019re PCI certified. Our processor is. We\u2019re not.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

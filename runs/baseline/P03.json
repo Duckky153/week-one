@@ -1,0 +1,106 @@
+{
+  "call": "P03",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L09",
+      "tool": "Salesforce",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L14",
+      "tool": "Fathom",
+      "role": "sales_calls"
+    },
+    {
+      "slot": "site_custom",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L67",
+      "person": "Ezra Pellicano"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L36",
+      "kind": "product_docs",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "competitor"
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "style_guide"
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L57",
+      "goal": "refresh_old_posts"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L59",
+      "date": "2026-12-10"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L75",
+      "kind": "traffic_or_rankings"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L10",
+      "kind": "access",
+      "evidence": [
+        "L10"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L12",
+      "kind": "access",
+      "evidence": [
+        "L12"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L53",
+      "kind": "no_owner",
+      "evidence": [
+        "L53"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L61",
+      "kind": "person_away",
+      "evidence": [
+        "L61"
+      ]
+    }
+  ]
+}

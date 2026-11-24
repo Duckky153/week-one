@@ -1,0 +1,145 @@
+{
+  "call": "S07",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L15",
+      "tool": "Framer",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L19",
+      "tool": "Pipedrive",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L86",
+      "tool": "Gong",
+      "role": "sales_calls"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L15",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L88",
+      "person": "Tamsin Okeke"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L38",
+      "rule": "Please never say we're PCI certified.",
+      "never_say": [],
+      "evidence": [
+        "L38"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L43",
+      "kind": "product_docs",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "competitor"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L41",
+      "kind": "style_guide",
+      "stale": true
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L58",
+      "goal": "new_articles"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L60",
+      "date": "2026-11-26"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L67",
+      "kind": "traffic_or_rankings"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L13",
+      "kind": "access",
+      "evidence": [
+        "L13"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L17",
+      "kind": "person_away",
+      "evidence": [
+        "L17"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L31",
+      "kind": "approval",
+      "evidence": [
+        "L31"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L34",
+      "kind": "person_away",
+      "evidence": [
+        "L34"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L40",
+      "kind": "other",
+      "evidence": [
+        "L40"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L47",
+      "kind": "deadline",
+      "evidence": [
+        "L47"
+      ]
+    }
+  ]
+}

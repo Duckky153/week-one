@@ -1,0 +1,39 @@
+{
+  "call": "S06",
+  "note": "Sample data. Made up.",
+  "facts": [
+    {"slot": "tool", "tool": "HubSpot CMS", "role": "publish", "acceptable_lines": ["L09", "L12"]},
+    {"slot": "tool", "tool": "HubSpot", "role": "leads_and_deals", "acceptable_lines": ["L10"]},
+    {"slot": "tool", "tool": "Google Search Console", "role": "search_data", "acceptable_lines": ["L15", "L18"]},
+    {"slot": "site_custom", "value": false, "acceptable_lines": ["L09", "L12"]},
+    {"slot": "approver", "person": "Carla Mendieta", "acceptable_lines": ["L23", "L24"]},
+    {"slot": "compare_signoff", "not_in_call": true},
+    {"slot": "rule", "rule": "Spell the company name Bidcairn, one word with a capital B and lowercase c, never Bid Cairn.", "never_say": ["Bid Cairn"], "acceptable_lines": ["L40"]},
+    {"slot": "rule", "rule": "Write general contractors in full, never GCs.", "never_say": ["GCs"], "acceptable_lines": ["L41", "L72"]},
+    {"slot": "rule", "rule": "Do not use construction puns.", "never_say": ["laying the foundation", "building blocks of success"], "acceptable_lines": ["L48", "L91"]},
+    {"slot": "legal_claim", "acceptable_lines": ["L30", "L31"]},
+    {"slot": "source", "kind": "product_docs", "not_in_call": true},
+    {"slot": "source", "kind": "competitor", "stale": false, "acceptable_lines": ["L37"]},
+    {"slot": "source", "kind": "style_guide", "stale": false, "acceptable_lines": ["L45"]},
+    {"slot": "first_agent", "goal": "refresh_old_posts", "acceptable_lines": ["L55"]},
+    {"slot": "live_date", "date": "2026-12-15", "acceptable_lines": ["L58"]},
+    {"slot": "report", "kind": "traffic_or_rankings", "acceptable_lines": ["L64", "L65", "L90"]},
+    {"slot": "risk", "kind": "access", "acceptable_lines": ["L20"]},
+    {"slot": "risk", "kind": "approval", "acceptable_lines": ["L27", "L28", "L32"]},
+    {"slot": "risk", "kind": "person_away", "acceptable_lines": ["L59"]},
+    {"slot": "risk", "kind": "deadline", "acceptable_lines": ["L60"]},
+    {"slot": "risk", "kind": "no_owner", "acceptable_lines": ["L68", "L69"]}
+  ],
+  "traps": [
+    {"line": "L12", "note": "a possible move to Webflow is only talk, after a rebrand late next year", "must_not_be": {"slot": "tool", "tool": "Webflow", "role": "publish"}},
+    {"line": "L13", "note": "a change planned for late next year, not a risk for going live", "must_not_be": {"slot": "risk", "kind": "other"}},
+    {"line": "L16", "note": "Deshawn is corrected at L17 and L18: they cancelled Semrush last year", "must_not_be": {"slot": "tool", "tool": "Semrush", "role": "search_data"}},
+    {"line": "L28", "note": "outside counsel reviews security pages only; he is a risk, not the approver", "must_not_be": {"slot": "approver", "person": "Raymond"}},
+    {"line": "L34", "note": "a certification claim about a competitor, not their own product", "must_not_be": {"slot": "legal_claim"}},
+    {"line": "L35", "note": "a measured-result claim about a competitor, not their own product", "must_not_be": {"slot": "legal_claim"}},
+    {"line": "L47", "note": "a wish with no rule in it", "must_not_be": {"slot": "rule", "rule": "Make the content good."}},
+    {"line": "L53", "note": "Deshawn's new-articles idea is put off by Carla at L54", "must_not_be": {"slot": "first_agent", "goal": "new_articles"}},
+    {"line": "L60", "note": "an internal draft deadline, not the live date", "must_not_be": {"slot": "live_date", "date": "2026-12-04"}},
+    {"line": "L62", "note": "leads are offered and mentioned in passing; Carla turns them down for rankings and traffic", "must_not_be": {"slot": "report", "kind": "leads_or_pipeline"}}
+  ]
+}

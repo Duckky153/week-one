@@ -1,0 +1,168 @@
+{
+  "call": "S01",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L09",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L12",
+      "tool": "Gong",
+      "role": "sales_calls"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L15",
+      "tool": "Google Search Console",
+      "role": "search_data"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L47",
+      "value": true
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L95",
+      "person": "Maren Kessling"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L28",
+      "person": "Wes Pellham"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L29",
+      "rule": "Roadwise says \"bank-grade security\" all over their site.",
+      "never_say": [],
+      "evidence": [
+        "L29"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L38",
+      "rule": "It's Northpane, one word, small p.",
+      "never_say": [],
+      "evidence": [
+        "L38"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L41",
+      "rule": "Don't say we're DOT approved.",
+      "never_say": [],
+      "evidence": [
+        "L41"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L39",
+      "evidence": [
+        "L39"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L32",
+      "kind": "product_docs",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L23",
+      "kind": "competitor",
+      "stale": true
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L34",
+      "kind": "style_guide",
+      "stale": false
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L85",
+      "goal": "comparison_answers"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L85",
+      "date": "2026-11-19"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L80",
+      "kind": "traffic_or_rankings"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L04",
+      "kind": "deadline",
+      "evidence": [
+        "L04"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L25",
+      "kind": "approval",
+      "evidence": [
+        "L25"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L34",
+      "kind": "other",
+      "evidence": [
+        "L34"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L77",
+      "kind": "approval",
+      "evidence": [
+        "L77"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L86",
+      "kind": "person_away",
+      "evidence": [
+        "L86"
+      ]
+    }
+  ]
+}

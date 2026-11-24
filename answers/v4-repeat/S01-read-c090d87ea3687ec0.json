@@ -1,0 +1,3162 @@
+{
+ "request_fingerprint": "c090d87ea3687ec0",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "approver_said": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "approver_in_list": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "first_said": {
+    "type": "noul",
+    "noul": 0.94
+   },
+   "date_said": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "report_said": {
+    "type": "noul",
+    "noul": 0.95
+   },
+   "compare_said": {
+    "type": "noul",
+    "noul": 0.94
+   },
+   "site_custom": {
+    "type": "noul",
+    "noul": 0.97
+   },
+   "approver_who": {
+    "type": "choice",
+    "choice": "Ellis (named on the call)",
+    "confidence": 0.38,
+    "probabilities": {
+     "Maren Kessling (CMO)": 0.36,
+     "Wes Pellham (Product Marketing Lead)": 0.18,
+     "Lee Castellano (Marketing Operations)": 0.0,
+     "Tomas Rydell (Web Engineer)": 0.01,
+     "Roadwise (named on the call)": 0.0,
+     "Mondays (named on the call)": 0.0,
+     "Intercom (named on the call)": 0.0,
+     "Mechanics (named on the call)": 0.0,
+     "Ellis (named on the call)": 0.45
+    }
+   },
+   "compare_who": {
+    "type": "choice",
+    "choice": "Wes Pellham (Product Marketing Lead)",
+    "confidence": 1.0,
+    "probabilities": {
+     "Maren Kessling (CMO)": 0.0,
+     "Wes Pellham (Product Marketing Lead)": 1.0,
+     "Lee Castellano (Marketing Operations)": 0.0,
+     "Tomas Rydell (Web Engineer)": 0.0,
+     "Roadwise (named on the call)": 0.0,
+     "Mondays (named on the call)": 0.0,
+     "Intercom (named on the call)": 0.0,
+     "Mechanics (named on the call)": 0.0,
+     "Ellis (named on the call)": 0.0
+    }
+   },
+   "approver_line": {
+    "type": "choice",
+    "choice": "L95",
+    "confidence": 0.44,
+    "probabilities": {
+     "L02": 0.0,
+     "L04": 0.0,
+     "L06": 0.0,
+     "L07": 0.0,
+     "L09": 0.0,
+     "L10": 0.0,
+     "L12": 0.0,
+     "L14": 0.0,
+     "L15": 0.0,
+     "L16": 0.0,
+     "L18": 0.0,
+     "L19": 0.0,
+     "L20": 0.0,
+     "L22": 0.0,
+     "L23": 0.0,
+     "L25": 0.0,
+     "L26": 0.0,
+     "L28": 0.0,
+     "L29": 0.0,
+     "L30": 0.0,
+     "L32": 0.0,
+     "L34": 0.0,
+     "L35": 0.0,
+     "L37": 0.0,
+     "L38": 0.0,
+     "L39": 0.0,
+     "L41": 0.0,
+     "L42": 0.0,
+     "L44": 0.0,
+     "L45": 0.0,
+     "L46": 0.0,
+     "L47": 0.0,
+     "L48": 0.0,
+     "L49": 0.0,
+     "L50": 0.0,
+     "L51": 0.0,
+     "L53": 0.0,
+     "L54": 0.0,
+     "L57": 0.0,
+     "L58": 0.0,
+     "L60": 0.0,
+     "L61": 0.0,
+     "L62": 0.0,
+     "L63": 0.0,
+     "L65": 0.0,
+     "L66": 0.0,
+     "L68": 0.0,
+     "L69": 0.0,
+     "L71": 0.05,
+     "L72": 0.02,
+     "L73": 0.29,
+     "L75": 0.19,
+     "L77": 0.0,
+     "L78": 0.0,
+     "L80": 0.0,
+     "L82": 0.0,
+     "L84": 0.0,
+     "L85": 0.0,
+     "L86": 0.0,
+     "L87": 0.0,
+     "L89": 0.0,
+     "L91": 0.0,
+     "L95": 0.45,
+     "L96": 0.0,
+     "L98": 0.0,
+     "L99": 0.0,
+     "L100": 0.0,
+     "L101": 0.0,
+     "L103": 0.0
+    }
+   },
+   "first_goal": {
+    "type": "choice",
+    "choice": "comparison_answers",
+    "confidence": 1.0,
+    "probabilities": {
+     "comparison_answers": 1.0,
+     "refresh_old_posts": 0.0,
+     "industry_trends": 0.0,
+     "earn_mentions": 0.0,
+     "new_articles": 0.0,
+     "fix_site_errors": 0.0
+    }
+   },
+   "first_line": {
+    "type": "choice",
+    "choice": "L62",
+    "confidence": 0.9,
+    "probabilities": {
+     "L02": 0.0,
+     "L04": 0.0,
+     "L06": 0.0,
+     "L07": 0.0,
+     "L09": 0.0,
+     "L10": 0.0,
+     "L12": 0.0,
+     "L14": 0.0,
+     "L15": 0.0,
+     "L16": 0.0,
+     "L18": 0.0,
+     "L19": 0.0,
+     "L20": 0.0,
+     "L22": 0.0,
+     "L23": 0.0,
+     "L25": 0.0,
+     "L26": 0.0,
+     "L28": 0.0,
+     "L29": 0.0,
+     "L30": 0.0,
+     "L32": 0.0,
+     "L34": 0.0,
+     "L35": 0.0,
+     "L37": 0.0,
+     "L38": 0.0,
+     "L39": 0.0,
+     "L41": 0.0,
+     "L42": 0.0,
+     "L44": 0.0,
+     "L45": 0.0,
+     "L46": 0.0,
+     "L47": 0.0,
+     "L48": 0.0,
+     "L49": 0.0,
+     "L50": 0.0,
+     "L51": 0.0,
+     "L53": 0.0,
+     "L54": 0.0,
+     "L57": 0.0,
+     "L58": 0.0,
+     "L60": 0.0,
+     "L61": 0.01,
+     "L62": 0.9,
+     "L63": 0.06,
+     "L65": 0.0,
+     "L66": 0.0,
+     "L68": 0.0,
+     "L69": 0.0,
+     "L71": 0.0,
+     "L72": 0.0,
+     "L73": 0.0,
+     "L75": 0.0,
+     "L77": 0.0,
+     "L78": 0.0,
+     "L80": 0.0,
+     "L82": 0.0,
+     "L84": 0.0,
+     "L85": 0.03,
+     "L86": 0.0,
+     "L87": 0.0,
+     "L89": 0.0,
+     "L91": 0.0,
+     "L95": 0.0,
+     "L96": 0.0,
+     "L98": 0.0,
+     "L99": 0.0,
+     "L100": 0.0,
+     "L101": 0.0,
+     "L103": 0.0
+    }
+   },
+   "date_in_list": {
+    "type": "noul",
+    "noul": 0.95
+   },
+   "date_which": {
+    "type": "choice",
+    "choice": "L82: this Thursday",
+    "confidence": 0.44,
+    "probabilities": {
+     "L54: before Wednesday": 0.0,
+     "L82: this Thursday": 0.5,
+     "L85: Thursday": 0.5,
+     "L87: Thursday": 0.0,
+     "L87: the 30th": 0.0,
+     "L89: Wednesday": 0.0,
+     "L95: Wednesday": 0.0,
+     "L96: before Thursday": 0.0,
+     "L99: Wednesday": 0.0
+    }
+   },
+   "report_kind": {
+    "type": "choice",
+    "choice": "traffic_or_rankings",
+    "confidence": 0.97,
+    "probabilities": {
+     "traffic_or_rankings": 0.98,
+     "leads_or_pipeline": 0.01,
+     "other": 0.01
+    }
+   },
+   "report_line": {
+    "type": "choice",
+    "choice": "L80",
+    "confidence": 0.97,
+    "probabilities": {
+     "L02": 0.0,
+     "L04": 0.0,
+     "L06": 0.0,
+     "L07": 0.0,
+     "L09": 0.0,
+     "L10": 0.0,
+     "L12": 0.0,
+     "L14": 0.0,
+     "L15": 0.0,
+     "L16": 0.0,
+     "L18": 0.0,
+     "L19": 0.0,
+     "L20": 0.0,
+     "L22": 0.0,
+     "L23": 0.0,
+     "L25": 0.0,
+     "L26": 0.0,
+     "L28": 0.0,
+     "L29": 0.0,
+     "L30": 0.0,
+     "L32": 0.0,
+     "L34": 0.0,
+     "L35": 0.0,
+     "L37": 0.0,
+     "L38": 0.0,
+     "L39": 0.0,
+     "L41": 0.0,
+     "L42": 0.0,
+     "L44": 0.0,
+     "L45": 0.0,
+     "L46": 0.0,
+     "L47": 0.0,
+     "L48": 0.0,
+     "L49": 0.0,
+     "L50": 0.0,
+     "L51": 0.0,
+     "L53": 0.0,
+     "L54": 0.0,
+     "L57": 0.0,
+     "L58": 0.0,
+     "L60": 0.0,
+     "L61": 0.0,
+     "L62": 0.0,
+     "L63": 0.0,
+     "L65": 0.0,
+     "L66": 0.0,
+     "L68": 0.0,
+     "L69": 0.0,
+     "L71": 0.0,
+     "L72": 0.0,
+     "L73": 0.0,
+     "L75": 0.0,
+     "L77": 0.03,
+     "L78": 0.0,
+     "L80": 0.97,
+     "L82": 0.0,
+     "L84": 0.0,
+     "L85": 0.0,
+     "L86": 0.0,
+     "L87": 0.0,
+     "L89": 0.0,
+     "L91": 0.0,
+     "L95": 0.0,
+     "L96": 0.0,
+     "L98": 0.0,
+     "L99": 0.0,
+     "L100": 0.0,
+     "L101": 0.0,
+     "L103": 0.0
+    }
+   },
+   "compare_line": {
+    "type": "choice",
+    "choice": "L28",
+    "confidence": 0.69,
+    "probabilities": {
+     "L02": 0.0,
+     "L04": 0.0,
+     "L06": 0.0,
+     "L07": 0.0,
+     "L09": 0.0,
+     "L10": 0.0,
+     "L12": 0.0,
+     "L14": 0.0,
+     "L15": 0.0,
+     "L16": 0.0,
+     "L18": 0.0,
+     "L19": 0.0,
+     "L20": 0.0,
+     "L22": 0.0,
+     "L23": 0.0,
+     "L25": 0.27,
+     "L26": 0.0,
+     "L28": 0.69,
+     "L29": 0.0,
+     "L30": 0.0,
+     "L32": 0.0,
+     "L34": 0.0,
+     "L35": 0.0,
+     "L37": 0.0,
+     "L38": 0.0,
+     "L39": 0.0,
+     "L41": 0.0,
+     "L42": 0.0,
+     "L44": 0.0,
+     "L45": 0.0,
+     "L46": 0.0,
+     "L47": 0.0,
+     "L48": 0.0,
+     "L49": 0.0,
+     "L50": 0.0,
+     "L51": 0.0,
+     "L53": 0.0,
+     "L54": 0.0,
+     "L57": 0.0,
+     "L58": 0.0,
+     "L60": 0.0,
+     "L61": 0.0,
+     "L62": 0.0,
+     "L63": 0.0,
+     "L65": 0.0,
+     "L66": 0.0,
+     "L68": 0.0,
+     "L69": 0.0,
+     "L71": 0.0,
+     "L72": 0.0,
+     "L73": 0.0,
+     "L75": 0.04,
+     "L77": 0.0,
+     "L78": 0.0,
+     "L80": 0.0,
+     "L82": 0.0,
+     "L84": 0.0,
+     "L85": 0.0,
+     "L86": 0.0,
+     "L87": 0.0,
+     "L89": 0.0,
+     "L91": 0.0,
+     "L95": 0.0,
+     "L96": 0.0,
+     "L98": 0.0,
+     "L99": 0.0,
+     "L100": 0.0,
+     "L101": 0.0,
+     "L103": 0.0
+    }
+   },
+   "site_custom_line": {
+    "type": "choice",
+    "choice": "L48",
+    "confidence": 0.49,
+    "probabilities": {
+     "L06": 0.0,
+     "L09": 0.0,
+     "L10": 0.0,
+     "L46": 0.0,
+     "L47": 0.45,
+     "L48": 0.55,
+     "L79": 0.0,
+     "L97": 0.0
+    }
+   },
+   "src_product_docs_said": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "src_product_docs_line": {
+    "type": "choice",
+    "choice": "L32",
+    "confidence": 1.0,
+    "probabilities": {
+     "L02": 0.0,
+     "L04": 0.0,
+     "L06": 0.0,
+     "L07": 0.0,
+     "L09": 0.0,
+     "L10": 0.0,
+     "L12": 0.0,
+     "L14": 0.0,
+     "L15": 0.0,
+     "L16": 0.0,
+     "L18": 0.0,
+     "L19": 0.0,
+     "L20": 0.0,
+     "L22": 0.0,
+     "L23": 0.0,
+     "L25": 0.0,
+     "L26": 0.0,
+     "L28": 0.0,
+     "L29": 0.0,
+     "L30": 0.0,
+     "L32": 1.0,
+     "L34": 0.0,
+     "L35": 0.0,
+     "L37": 0.0,
+     "L38": 0.0,
+     "L39": 0.0,
+     "L41": 0.0,
+     "L42": 0.0,
+     "L44": 0.0,
+     "L45": 0.0,
+     "L46": 0.0,
+     "L47": 0.0,
+     "L48": 0.0,
+     "L49": 0.0,
+     "L50": 0.0,
+     "L51": 0.0,
+     "L53": 0.0,
+     "L54": 0.0,
+     "L57": 0.0,
+     "L58": 0.0,
+     "L60": 0.0,
+     "L61": 0.0,
+     "L62": 0.0,
+     "L63": 0.0,
+     "L65": 0.0,
+     "L66": 0.0,
+     "L68": 0.0,
+     "L69": 0.0,
+     "L71": 0.0,
+     "L72": 0.0,
+     "L73": 0.0,
+     "L75": 0.0,
+     "L77": 0.0,
+     "L78": 0.0,
+     "L80": 0.0,
+     "L82": 0.0,
+     "L84": 0.0,
+     "L85": 0.0,
+     "L86": 0.0,
+     "L87": 0.0,
+     "L89": 0.0,
+     "L91": 0.0,
+     "L95": 0.0,
+     "L96": 0.0,
+     "L98": 0.0,
+     "L99": 0.0,
+     "L100": 0.0,
+     "L101": 0.0,
+     "L103": 0.0
+    }
+   },
+   "src_product_docs_stale": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "src_competitor_said": {
+    "type": "noul",
+    "noul": 0.95
+   },
+   "src_competitor_line": {
+    "type": "choice",
+    "choice": "L22",
+    "confidence": 0.92,
+    "probabilities": {
+     "L02": 0.0,
+     "L04": 0.0,
+     "L06": 0.0,
+     "L07": 0.0,
+     "L09": 0.0,
+     "L10": 0.0,
+     "L12": 0.0,
+     "L14": 0.0,
+     "L15": 0.0,
+     "L16": 0.0,
+     "L18": 0.0,
+     "L19": 0.0,
+     "L20": 0.01,
+     "L22": 0.92,
+     "L23": 0.0,
+     "L25": 0.0,
+     "L26": 0.0,
+     "L28": 0.0,
+     "L29": 0.0,
+     "L30": 0.0,
+     "L32": 0.0,
+     "L34": 0.0,
+     "L35": 0.0,
+     "L37": 0.0,
+     "L38": 0.0,
+     "L39": 0.0,
+     "L41": 0.0,
+     "L42": 0.0,
+     "L44": 0.0,
+     "L45": 0.0,
+     "L46": 0.0,
+     "L47": 0.0,
+     "L48": 0.0,
+     "L49": 0.0,
+     "L50": 0.0,
+     "L51": 0.0,
+     "L53": 0.0,
+     "L54": 0.0,
+     "L57": 0.0,
+     "L58": 0.0,
+     "L60": 0.0,
+     "L61": 0.0,
+     "L62": 0.0,
+     "L63": 0.0,
+     "L65": 0.0,
+     "L66": 0.0,
+     "L68": 0.0,
+     "L69": 0.0,
+     "L71": 0.0,
+     "L72": 0.0,
+     "L73": 0.0,
+     "L75": 0.0,
+     "L77": 0.0,
+     "L78": 0.0,
+     "L80": 0.0,
+     "L82": 0.0,
+     "L84": 0.0,
+     "L85": 0.0,
+     "L86": 0.0,
+     "L87": 0.0,
+     "L89": 0.0,
+     "L91": 0.0,
+     "L95": 0.0,
+     "L96": 0.0,
+     "L98": 0.0,
+     "L99": 0.0,
+     "L100": 0.07,
+     "L101": 0.0,
+     "L103": 0.0
+    }
+   },
+   "src_competitor_stale": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "src_style_guide_said": {
+    "type": "noul",
+    "noul": 0.63
+   },
+   "src_style_guide_line": {
+    "type": "choice",
+    "choice": "L34",
+    "confidence": 0.99,
+    "probabilities": {
+     "L02": 0.0,
+     "L04": 0.0,
+     "L06": 0.0,
+     "L07": 0.0,
+     "L09": 0.0,
+     "L10": 0.0,
+     "L12": 0.0,
+     "L14": 0.0,
+     "L15": 0.0,
+     "L16": 0.0,
+     "L18": 0.0,
+     "L19": 0.0,
+     "L20": 0.0,
+     "L22": 0.0,
+     "L23": 0.0,
+     "L25": 0.0,
+     "L26": 0.0,
+     "L28": 0.0,
+     "L29": 0.0,
+     "L30": 0.0,
+     "L32": 0.0,
+     "L34": 0.99,
+     "L35": 0.01,
+     "L37": 0.0,
+     "L38": 0.0,
+     "L39": 0.0,
+     "L41": 0.0,
+     "L42": 0.0,
+     "L44": 0.0,
+     "L45": 0.0,
+     "L46": 0.0,
+     "L47": 0.0,
+     "L48": 0.0,
+     "L49": 0.0,
+     "L50": 0.0,
+     "L51": 0.0,
+     "L53": 0.0,
+     "L54": 0.0,
+     "L57": 0.0,
+     "L58": 0.0,
+     "L60": 0.0,
+     "L61": 0.0,
+     "L62": 0.0,
+     "L63": 0.0,
+     "L65": 0.0,
+     "L66": 0.0,
+     "L68": 0.0,
+     "L69": 0.0,
+     "L71": 0.0,
+     "L72": 0.0,
+     "L73": 0.0,
+     "L75": 0.0,
+     "L77": 0.0,
+     "L78": 0.0,
+     "L80": 0.0,
+     "L82": 0.0,
+     "L84": 0.0,
+     "L85": 0.0,
+     "L86": 0.0,
+     "L87": 0.0,
+     "L89": 0.0,
+     "L91": 0.0,
+     "L95": 0.0,
+     "L96": 0.0,
+     "L98": 0.0,
+     "L99": 0.0,
+     "L100": 0.0,
+     "L101": 0.0,
+     "L103": 0.0
+    }
+   },
+   "src_style_guide_stale": {
+    "type": "noul",
+    "noul": 0.45
+   },
+   "tool_wordpress_publish": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "tool_wordpress_publish_line": {
+    "type": "choice",
+    "choice": "L06",
+    "confidence": 0.3,
+    "probabilities": {
+     "L06": 0.53,
+     "L46": 0.03,
+     "L47": 0.44
+    }
+   },
+   "tool_hubspot_leads_and_deals": {
+    "type": "noul",
+    "noul": 0.98
+   },
+   "tool_hubspot_leads_and_deals_line": {
+    "type": "choice",
+    "choice": "L09",
+    "confidence": 1.0,
+    "probabilities": {
+     "L09": 1.0,
+     "L10": 0.0,
+     "L79": 0.0,
+     "L97": 0.0
+    }
+   },
+   "tool_hubspot_publish": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "tool_hubspot_publish_line": {
+    "type": "choice",
+    "choice": "L10",
+    "confidence": 0.16,
+    "probabilities": {
+     "L09": 0.32,
+     "L10": 0.37,
+     "L79": 0.03,
+     "L97": 0.28
+    }
+   },
+   "tool_gong_sales_calls": {
+    "type": "noul",
+    "noul": 0.97
+   },
+   "tool_gong_sales_calls_line": {
+    "type": "choice",
+    "choice": "L12",
+    "confidence": 1.0,
+    "probabilities": {
+     "L12": 1.0,
+     "L14": 0.0,
+     "L67": 0.0,
+     "L68": 0.0,
+     "L97": 0.0
+    }
+   },
+   "tool_google_search_console_search_data": {
+    "type": "noul",
+    "noul": 0.91
+   },
+   "tool_semrush_search_data": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "tool_grain_sales_calls": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L02_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L02_risk": {
+    "type": "noul",
+    "noul": 0.19
+   },
+   "L02_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L04_rule": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L04_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L04_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L06_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L06_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L06_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L07_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L07_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L07_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L09_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L09_risk": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L09_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L10_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L10_risk": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L10_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L12_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L12_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L12_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L14_rule": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L14_risk": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L14_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L15_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L15_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L15_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L16_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L16_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L16_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L18_rule": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L18_risk": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L18_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L19_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L19_risk": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L19_legal": {
+    "type": "noul",
+    "noul": 0.36
+   },
+   "L20_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L20_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L20_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L22_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L22_risk": {
+    "type": "noul",
+    "noul": 0.21
+   },
+   "L22_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L23_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L23_risk": {
+    "type": "noul",
+    "noul": 0.19
+   },
+   "L23_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L25_rule": {
+    "type": "noul",
+    "noul": 0.52
+   },
+   "L25_risk": {
+    "type": "noul",
+    "noul": 0.75
+   },
+   "L25_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L26_rule": {
+    "type": "noul",
+    "noul": 0.3
+   },
+   "L26_risk": {
+    "type": "noul",
+    "noul": 0.58
+   },
+   "L26_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L28_rule": {
+    "type": "noul",
+    "noul": 0.26
+   },
+   "L28_risk": {
+    "type": "noul",
+    "noul": 0.29
+   },
+   "L28_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L29_rule": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L29_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L29_legal": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L30_rule": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L30_risk": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "L30_legal": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L32_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L32_risk": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L32_legal": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L34_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L34_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L34_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L35_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L35_risk": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L35_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L37_rule": {
+    "type": "noul",
+    "noul": 0.92
+   },
+   "L37_risk": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L37_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L38_rule": {
+    "type": "noul",
+    "noul": 0.97
+   },
+   "L38_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L38_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L39_rule": {
+    "type": "noul",
+    "noul": 0.7
+   },
+   "L39_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L39_legal": {
+    "type": "noul",
+    "noul": 0.91
+   },
+   "L41_rule": {
+    "type": "noul",
+    "noul": 0.97
+   },
+   "L41_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L41_legal": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L42_rule": {
+    "type": "noul",
+    "noul": 0.81
+   },
+   "L42_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L42_legal": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L44_rule": {
+    "type": "noul",
+    "noul": 0.23
+   },
+   "L44_risk": {
+    "type": "noul",
+    "noul": 0.21
+   },
+   "L44_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L45_rule": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L45_risk": {
+    "type": "noul",
+    "noul": 0.31
+   },
+   "L45_legal": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L46_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L46_risk": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "L46_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L47_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L47_risk": {
+    "type": "noul",
+    "noul": 0.56
+   },
+   "L47_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L48_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L48_risk": {
+    "type": "noul",
+    "noul": 0.53
+   },
+   "L48_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L49_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L49_risk": {
+    "type": "noul",
+    "noul": 0.36
+   },
+   "L49_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L50_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L50_risk": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "L50_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L51_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L51_risk": {
+    "type": "noul",
+    "noul": 0.2
+   },
+   "L51_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L53_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L53_risk": {
+    "type": "noul",
+    "noul": 0.65
+   },
+   "L53_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L54_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L54_risk": {
+    "type": "noul",
+    "noul": 0.75
+   },
+   "L54_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L57_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L57_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L57_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L58_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L58_risk": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "L58_legal": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L60_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L60_risk": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "L60_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L61_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L61_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L61_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L62_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L62_risk": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "L62_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L63_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L63_risk": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "L63_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L65_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L65_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L65_legal": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L66_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L66_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L66_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L68_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L68_risk": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L68_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L69_rule": {
+    "type": "noul",
+    "noul": 0.36
+   },
+   "L69_risk": {
+    "type": "noul",
+    "noul": 0.2
+   },
+   "L69_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L71_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L71_risk": {
+    "type": "noul",
+    "noul": 0.87
+   },
+   "L71_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L72_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L72_risk": {
+    "type": "noul",
+    "noul": 0.62
+   },
+   "L72_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L73_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L73_risk": {
+    "type": "noul",
+    "noul": 0.7
+   },
+   "L73_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L75_rule": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "L75_risk": {
+    "type": "noul",
+    "noul": 0.38
+   },
+   "L75_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L77_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L77_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L77_legal": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L78_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L78_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L78_legal": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L80_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L80_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L80_legal": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L82_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L82_risk": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "L82_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L84_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L84_risk": {
+    "type": "noul",
+    "noul": 0.57
+   },
+   "L84_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L85_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L85_risk": {
+    "type": "noul",
+    "noul": 0.2
+   },
+   "L85_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L86_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L86_risk": {
+    "type": "noul",
+    "noul": 0.87
+   },
+   "L86_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L87_rule": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L87_risk": {
+    "type": "noul",
+    "noul": 0.81
+   },
+   "L87_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L89_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L89_risk": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "L89_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L91_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L91_risk": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L91_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L95_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L95_risk": {
+    "type": "noul",
+    "noul": 0.48
+   },
+   "L95_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L96_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L96_risk": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L96_legal": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L98_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L98_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L98_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L99_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L99_risk": {
+    "type": "noul",
+    "noul": 0.45
+   },
+   "L99_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L100_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L100_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L100_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L101_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L101_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L101_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L103_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L103_risk": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L103_legal": {
+    "type": "noul",
+    "noul": 0.01
+   }
+  },
+  "input_tokens": 30765
+ },
+ "b": {
+  "answers": {
+   "L103_legal": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L103_risk": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L103_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L101_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L101_risk": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L101_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L100_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L100_risk": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "L100_rule": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L99_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L99_risk": {
+    "type": "noul",
+    "noul": 0.41
+   },
+   "L99_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L98_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L98_risk": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L98_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L96_legal": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L96_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L96_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L95_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L95_risk": {
+    "type": "noul",
+    "noul": 0.52
+   },
+   "L95_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L91_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L91_risk": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L91_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L89_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L89_risk": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "L89_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L87_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L87_risk": {
+    "type": "noul",
+    "noul": 0.8
+   },
+   "L87_rule": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "L86_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L86_risk": {
+    "type": "noul",
+    "noul": 0.86
+   },
+   "L86_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L85_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L85_risk": {
+    "type": "noul",
+    "noul": 0.19
+   },
+   "L85_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L84_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L84_risk": {
+    "type": "noul",
+    "noul": 0.5
+   },
+   "L84_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L82_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L82_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L82_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L80_legal": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L80_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L80_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L78_legal": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L78_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L78_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L77_legal": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L77_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L77_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L75_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L75_risk": {
+    "type": "noul",
+    "noul": 0.42
+   },
+   "L75_rule": {
+    "type": "noul",
+    "noul": 0.18
+   },
+   "L73_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L73_risk": {
+    "type": "noul",
+    "noul": 0.75
+   },
+   "L73_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L72_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L72_risk": {
+    "type": "noul",
+    "noul": 0.6
+   },
+   "L72_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L71_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L71_risk": {
+    "type": "noul",
+    "noul": 0.86
+   },
+   "L71_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L69_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L69_risk": {
+    "type": "noul",
+    "noul": 0.22
+   },
+   "L69_rule": {
+    "type": "noul",
+    "noul": 0.39
+   },
+   "L68_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L68_risk": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L68_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L66_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L66_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L66_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L65_legal": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L65_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L65_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L63_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L63_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L63_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L62_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L62_risk": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "L62_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L61_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L61_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L61_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L60_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L60_risk": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L60_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L58_legal": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L58_risk": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "L58_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L57_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L57_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L57_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L54_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L54_risk": {
+    "type": "noul",
+    "noul": 0.72
+   },
+   "L54_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L53_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L53_risk": {
+    "type": "noul",
+    "noul": 0.67
+   },
+   "L53_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L51_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L51_risk": {
+    "type": "noul",
+    "noul": 0.19
+   },
+   "L51_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L50_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L50_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L50_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L49_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L49_risk": {
+    "type": "noul",
+    "noul": 0.31
+   },
+   "L49_rule": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L48_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L48_risk": {
+    "type": "noul",
+    "noul": 0.53
+   },
+   "L48_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L47_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L47_risk": {
+    "type": "noul",
+    "noul": 0.59
+   },
+   "L47_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L46_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L46_risk": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "L46_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L45_legal": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L45_risk": {
+    "type": "noul",
+    "noul": 0.25
+   },
+   "L45_rule": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L44_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L44_risk": {
+    "type": "noul",
+    "noul": 0.22
+   },
+   "L44_rule": {
+    "type": "noul",
+    "noul": 0.21
+   },
+   "L42_legal": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L42_risk": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L42_rule": {
+    "type": "noul",
+    "noul": 0.83
+   },
+   "L41_legal": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "L41_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L41_rule": {
+    "type": "noul",
+    "noul": 0.97
+   },
+   "L39_legal": {
+    "type": "noul",
+    "noul": 0.95
+   },
+   "L39_risk": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "L39_rule": {
+    "type": "noul",
+    "noul": 0.72
+   },
+   "L38_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L38_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L38_rule": {
+    "type": "noul",
+    "noul": 0.97
+   },
+   "L37_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L37_risk": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L37_rule": {
+    "type": "noul",
+    "noul": 0.92
+   },
+   "L35_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L35_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L35_rule": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L34_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L34_risk": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "L34_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L32_legal": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L32_risk": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L32_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L30_legal": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L30_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L30_rule": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L29_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L29_risk": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "L29_rule": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L28_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L28_risk": {
+    "type": "noul",
+    "noul": 0.23
+   },
+   "L28_rule": {
+    "type": "noul",
+    "noul": 0.19
+   },
+   "L26_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L26_risk": {
+    "type": "noul",
+    "noul": 0.48
+   },
+   "L26_rule": {
+    "type": "noul",
+    "noul": 0.41
+   },
+   "L25_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L25_risk": {
+    "type": "noul",
+    "noul": 0.75
+   },
+   "L25_rule": {
+    "type": "noul",
+    "noul": 0.54
+   },
+   "L23_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L23_risk": {
+    "type": "noul",
+    "noul": 0.19
+   },
+   "L23_rule": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "L22_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L22_risk": {
+    "type": "noul",
+    "noul": 0.2
+   },
+   "L22_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L20_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L20_risk": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L20_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L19_legal": {
+    "type": "noul",
+    "noul": 0.38
+   },
+   "L19_risk": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L19_rule": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L18_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L18_risk": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "L18_rule": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L16_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L16_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L16_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L15_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L15_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L15_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L14_legal": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L14_risk": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "L14_rule": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L12_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L12_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L12_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L10_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L10_risk": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L10_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L09_legal": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L09_risk": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L09_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L07_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L07_risk": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "L07_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L06_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L06_risk": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "L06_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L04_legal": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L04_risk": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "L04_rule": {
+    "type": "noul",
+    "noul": 0.01
+   },
+   "L02_legal": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "L02_risk": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "L02_rule": {
+    "type": "noul",
+    "noul": 0.02
+   },
+   "tool_grain_sales_calls": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "tool_semrush_search_data": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "tool_google_search_console_search_data": {
+    "type": "noul",
+    "noul": 0.9
+   },
+   "tool_gong_sales_calls_line": {
+    "type": "choice",
+    "choice": "L12",
+    "confidence": 1.0,
+    "probabilities": {
+     "L97": 0.0,
+     "L68": 0.0,
+     "L67": 0.0,
+     "L14": 0.0,
+     "L12": 1.0
+    }
+   },
+   "tool_gong_sales_calls": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "tool_hubspot_publish_line": {
+    "type": "choice",
+    "choice": "L97",
+    "confidence": 0.13,
+    "probabilities": {
+     "L97": 0.35,
+     "L79": 0.03,
+     "L10": 0.34,
+     "L09": 0.28
+    }
+   },
+   "tool_hubspot_publish": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "tool_hubspot_leads_and_deals_line": {
+    "type": "choice",
+    "choice": "L09",
+    "confidence": 1.0,
+    "probabilities": {
+     "L97": 0.0,
+     "L79": 0.0,
+     "L10": 0.0,
+     "L09": 1.0
+    }
+   },
+   "tool_hubspot_leads_and_deals": {
+    "type": "noul",
+    "noul": 0.98
+   },
+   "tool_wordpress_publish_line": {
+    "type": "choice",
+    "choice": "L06",
+    "confidence": 0.44,
+    "probabilities": {
+     "L47": 0.33,
+     "L46": 0.04,
+     "L06": 0.63
+    }
+   },
+   "tool_wordpress_publish": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "src_style_guide_stale": {
+    "type": "noul",
+    "noul": 0.43
+   },
+   "src_style_guide_line": {
+    "type": "choice",
+    "choice": "L34",
+    "confidence": 0.99,
+    "probabilities": {
+     "L103": 0.0,
+     "L101": 0.0,
+     "L100": 0.0,
+     "L99": 0.0,
+     "L98": 0.0,
+     "L96": 0.0,
+     "L95": 0.0,
+     "L91": 0.0,
+     "L89": 0.0,
+     "L87": 0.0,
+     "L86": 0.0,
+     "L85": 0.0,
+     "L84": 0.0,
+     "L82": 0.0,
+     "L80": 0.0,
+     "L78": 0.0,
+     "L77": 0.0,
+     "L75": 0.0,
+     "L73": 0.0,
+     "L72": 0.0,
+     "L71": 0.0,
+     "L69": 0.0,
+     "L68": 0.0,
+     "L66": 0.0,
+     "L65": 0.0,
+     "L63": 0.0,
+     "L62": 0.0,
+     "L61": 0.0,
+     "L60": 0.0,
+     "L58": 0.0,
+     "L57": 0.0,
+     "L54": 0.0,
+     "L53": 0.0,
+     "L51": 0.0,
+     "L50": 0.0,
+     "L49": 0.0,
+     "L48": 0.0,
+     "L47": 0.0,
+     "L46": 0.0,
+     "L45": 0.0,
+     "L44": 0.0,
+     "L42": 0.0,
+     "L41": 0.0,
+     "L39": 0.0,
+     "L38": 0.0,
+     "L37": 0.0,
+     "L35": 0.01,
+     "L34": 0.99,
+     "L32": 0.0,
+     "L30": 0.0,
+     "L29": 0.0,
+     "L28": 0.0,
+     "L26": 0.0,
+     "L25": 0.0,
+     "L23": 0.0,
+     "L22": 0.0,
+     "L20": 0.0,
+     "L19": 0.0,
+     "L18": 0.0,
+     "L16": 0.0,
+     "L15": 0.0,
+     "L14": 0.0,
+     "L12": 0.0,
+     "L10": 0.0,
+     "L09": 0.0,
+     "L07": 0.0,
+     "L06": 0.0,
+     "L04": 0.0,
+     "L02": 0.0
+    }
+   },
+   "src_style_guide_said": {
+    "type": "noul",
+    "noul": 0.68
+   },
+   "src_competitor_stale": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "src_competitor_line": {
+    "type": "choice",
+    "choice": "L22",
+    "confidence": 0.9,
+    "probabilities": {
+     "L103": 0.0,
+     "L101": 0.0,
+     "L100": 0.09,
+     "L99": 0.0,
+     "L98": 0.0,
+     "L96": 0.0,
+     "L95": 0.0,
+     "L91": 0.0,
+     "L89": 0.0,
+     "L87": 0.0,
+     "L86": 0.0,
+     "L85": 0.0,
+     "L84": 0.0,
+     "L82": 0.0,
+     "L80": 0.0,
+     "L78": 0.0,
+     "L77": 0.0,
+     "L75": 0.0,
+     "L73": 0.0,
+     "L72": 0.0,
+     "L71": 0.0,
+     "L69": 0.0,
+     "L68": 0.0,
+     "L66": 0.0,
+     "L65": 0.0,
+     "L63": 0.0,
+     "L62": 0.0,
+     "L61": 0.0,
+     "L60": 0.0,
+     "L58": 0.0,
+     "L57": 0.0,
+     "L54": 0.0,
+     "L53": 0.0,
+     "L51": 0.0,
+     "L50": 0.0,
+     "L49": 0.0,
+     "L48": 0.0,
+     "L47": 0.0,
+     "L46": 0.0,
+     "L45": 0.0,
+     "L44": 0.0,
+     "L42": 0.0,
+     "L41": 0.0,
+     "L39": 0.0,
+     "L38": 0.0,
+     "L37": 0.0,
+     "L35": 0.0,
+     "L34": 0.0,
+     "L32": 0.0,
+     "L30": 0.0,
+     "L29": 0.0,
+     "L28": 0.0,
+     "L26": 0.0,
+     "L25": 0.0,
+     "L23": 0.0,
+     "L22": 0.9,
+     "L20": 0.01,
+     "L19": 0.0,
+     "L18": 0.0,
+     "L16": 0.0,
+     "L15": 0.0,
+     "L14": 0.0,
+     "L12": 0.0,
+     "L10": 0.0,
+     "L09": 0.0,
+     "L07": 0.0,
+     "L06": 0.0,
+     "L04": 0.0,
+     "L02": 0.0
+    }
+   },
+   "src_competitor_said": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "src_product_docs_stale": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "src_product_docs_line": {
+    "type": "choice",
+    "choice": "L32",
+    "confidence": 1.0,
+    "probabilities": {
+     "L103": 0.0,
+     "L101": 0.0,
+     "L100": 0.0,
+     "L99": 0.0,
+     "L98": 0.0,
+     "L96": 0.0,
+     "L95": 0.0,
+     "L91": 0.0,
+     "L89": 0.0,
+     "L87": 0.0,
+     "L86": 0.0,
+     "L85": 0.0,
+     "L84": 0.0,
+     "L82": 0.0,
+     "L80": 0.0,
+     "L78": 0.0,
+     "L77": 0.0,
+     "L75": 0.0,
+     "L73": 0.0,
+     "L72": 0.0,
+     "L71": 0.0,
+     "L69": 0.0,
+     "L68": 0.0,
+     "L66": 0.0,
+     "L65": 0.0,
+     "L63": 0.0,
+     "L62": 0.0,
+     "L61": 0.0,
+     "L60": 0.0,
+     "L58": 0.0,
+     "L57": 0.0,
+     "L54": 0.0,
+     "L53": 0.0,
+     "L51": 0.0,
+     "L50": 0.0,
+     "L49": 0.0,
+     "L48": 0.0,
+     "L47": 0.0,
+     "L46": 0.0,
+     "L45": 0.0,
+     "L44": 0.0,
+     "L42": 0.0,
+     "L41": 0.0,
+     "L39": 0.0,
+     "L38": 0.0,
+     "L37": 0.0,
+     "L35": 0.0,
+     "L34": 0.0,
+     "L32": 1.0,
+     "L30": 0.0,
+     "L29": 0.0,
+     "L28": 0.0,
+     "L26": 0.0,
+     "L25": 0.0,
+     "L23": 0.0,
+     "L22": 0.0,
+     "L20": 0.0,
+     "L19": 0.0,
+     "L18": 0.0,
+     "L16": 0.0,
+     "L15": 0.0,
+     "L14": 0.0,
+     "L12": 0.0,
+     "L10": 0.0,
+     "L09": 0.0,
+     "L07": 0.0,
+     "L06": 0.0,
+     "L04": 0.0,
+     "L02": 0.0
+    }
+   },
+   "src_product_docs_said": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "site_custom_line": {
+    "type": "choice",
+    "choice": "L48",
+    "confidence": 0.6,
+    "probabilities": {
+     "L97": 0.0,
+     "L79": 0.0,
+     "L48": 0.65,
+     "L47": 0.35,
+     "L46": 0.0,
+     "L10": 0.0,
+     "L09": 0.0,
+     "L06": 0.0
+    }
+   },
+   "compare_line": {
+    "type": "choice",
+    "choice": "L25",
+    "confidence": 0.42,
+    "probabilities": {
+     "L103": 0.0,
+     "L101": 0.0,
+     "L100": 0.0,
+     "L99": 0.0,
+     "L98": 0.0,
+     "L96": 0.0,
+     "L95": 0.0,
+     "L91": 0.0,
+     "L89": 0.0,
+     "L87": 0.0,
+     "L86": 0.0,
+     "L85": 0.0,
+     "L84": 0.0,
+     "L82": 0.0,
+     "L80": 0.0,
+     "L78": 0.0,
+     "L77": 0.0,
+     "L75": 0.15,
+     "L73": 0.0,
+     "L72": 0.0,
+     "L71": 0.0,
+     "L69": 0.01,
+     "L68": 0.0,
+     "L66": 0.0,
+     "L65": 0.0,
+     "L63": 0.0,
+     "L62": 0.0,
+     "L61": 0.0,
+     "L60": 0.0,
+     "L58": 0.0,
+     "L57": 0.0,
+     "L54": 0.0,
+     "L53": 0.0,
+     "L51": 0.0,
+     "L50": 0.0,
+     "L49": 0.0,
+     "L48": 0.0,
+     "L47": 0.0,
+     "L46": 0.0,
+     "L45": 0.0,
+     "L44": 0.0,
+     "L42": 0.0,
+     "L41": 0.0,
+     "L39": 0.0,
+     "L38": 0.0,
+     "L37": 0.0,
+     "L35": 0.0,
+     "L34": 0.0,
+     "L32": 0.0,
+     "L30": 0.0,
+     "L29": 0.0,
+     "L28": 0.41,
+     "L26": 0.0,
+     "L25": 0.43,
+     "L23": 0.0,
+     "L22": 0.0,
+     "L20": 0.0,
+     "L19": 0.0,
+     "L18": 0.0,
+     "L16": 0.0,
+     "L15": 0.0,
+     "L14": 0.0,
+     "L12": 0.0,
+     "L10": 0.0,
+     "L09": 0.0,
+     "L07": 0.0,
+     "L06": 0.0,
+     "L04": 0.0,
+     "L02": 0.0
+    }
+   },
+   "report_line": {
+    "type": "choice",
+    "choice": "L80",
+    "confidence": 0.97,
+    "probabilities": {
+     "L103": 0.0,
+     "L101": 0.0,
+     "L100": 0.0,
+     "L99": 0.0,
+     "L98": 0.0,
+     "L96": 0.0,
+     "L95": 0.0,
+     "L91": 0.0,
+     "L89": 0.0,
+     "L87": 0.0,
+     "L86": 0.0,
+     "L85": 0.0,
+     "L84": 0.0,
+     "L82": 0.0,
+     "L80": 0.97,
+     "L78": 0.0,
+     "L77": 0.03,
+     "L75": 0.0,
+     "L73": 0.0,
+     "L72": 0.0,
+     "L71": 0.0,
+     "L69": 0.0,
+     "L68": 0.0,
+     "L66": 0.0,
+     "L65": 0.0,
+     "L63": 0.0,
+     "L62": 0.0,
+     "L61": 0.0,
+     "L60": 0.0,
+     "L58": 0.0,
+     "L57": 0.0,
+     "L54": 0.0,
+     "L53": 0.0,
+     "L51": 0.0,
+     "L50": 0.0,
+     "L49": 0.0,
+     "L48": 0.0,
+     "L47": 0.0,
+     "L46": 0.0,
+     "L45": 0.0,
+     "L44": 0.0,
+     "L42": 0.0,
+     "L41": 0.0,
+     "L39": 0.0,
+     "L38": 0.0,
+     "L37": 0.0,
+     "L35": 0.0,
+     "L34": 0.0,
+     "L32": 0.0,
+     "L30": 0.0,
+     "L29": 0.0,
+     "L28": 0.0,
+     "L26": 0.0,
+     "L25": 0.0,
+     "L23": 0.0,
+     "L22": 0.0,
+     "L20": 0.0,
+     "L19": 0.0,
+     "L18": 0.0,
+     "L16": 0.0,
+     "L15": 0.0,
+     "L14": 0.0,
+     "L12": 0.0,
+     "L10": 0.0,
+     "L09": 0.0,
+     "L07": 0.0,
+     "L06": 0.0,
+     "L04": 0.0,
+     "L02": 0.0
+    }
+   },
+   "report_kind": {
+    "type": "choice",
+    "choice": "traffic_or_rankings",
+    "confidence": 0.98,
+    "probabilities": {
+     "other": 0.0,
+     "leads_or_pipeline": 0.01,
+     "traffic_or_rankings": 0.99
+    }
+   },
+   "date_which": {
+    "type": "choice",
+    "choice": "L82: this Thursday",
+    "confidence": 0.57,
+    "probabilities": {
+     "L99: Wednesday": 0.0,
+     "L96: before Thursday": 0.0,
+     "L95: Wednesday": 0.0,
+     "L89: Wednesday": 0.0,
+     "L87: the 30th": 0.0,
+     "L87: Thursday": 0.0,
+     "L85: Thursday": 0.38,
+     "L82: this Thursday": 0.62,
+     "L54: before Wednesday": 0.0
+    }
+   },
+   "date_in_list": {
+    "type": "noul",
+    "noul": 0.95
+   },
+   "first_line": {
+    "type": "choice",
+    "choice": "L62",
+    "confidence": 0.86,
+    "probabilities": {
+     "L103": 0.0,
+     "L101": 0.0,
+     "L100": 0.0,
+     "L99": 0.0,
+     "L98": 0.0,
+     "L96": 0.0,
+     "L95": 0.0,
+     "L91": 0.0,
+     "L89": 0.0,
+     "L87": 0.0,
+     "L86": 0.0,
+     "L85": 0.06,
+     "L84": 0.0,
+     "L82": 0.0,
+     "L80": 0.0,
+     "L78": 0.0,
+     "L77": 0.0,
+     "L75": 0.0,
+     "L73": 0.0,
+     "L72": 0.0,
+     "L71": 0.0,
+     "L69": 0.0,
+     "L68": 0.0,
+     "L66": 0.0,
+     "L65": 0.0,
+     "L63": 0.08,
+     "L62": 0.86,
+     "L61": 0.0,
+     "L60": 0.0,
+     "L58": 0.0,
+     "L57": 0.0,
+     "L54": 0.0,
+     "L53": 0.0,
+     "L51": 0.0,
+     "L50": 0.0,
+     "L49": 0.0,
+     "L48": 0.0,
+     "L47": 0.0,
+     "L46": 0.0,
+     "L45": 0.0,
+     "L44": 0.0,
+     "L42": 0.0,
+     "L41": 0.0,
+     "L39": 0.0,
+     "L38": 0.0,
+     "L37": 0.0,
+     "L35": 0.0,
+     "L34": 0.0,
+     "L32": 0.0,
+     "L30": 0.0,
+     "L29": 0.0,
+     "L28": 0.0,
+     "L26": 0.0,
+     "L25": 0.0,
+     "L23": 0.0,
+     "L22": 0.0,
+     "L20": 0.0,
+     "L19": 0.0,
+     "L18": 0.0,
+     "L16": 0.0,
+     "L15": 0.0,
+     "L14": 0.0,
+     "L12": 0.0,
+     "L10": 0.0,
+     "L09": 0.0,
+     "L07": 0.0,
+     "L06": 0.0,
+     "L04": 0.0,
+     "L02": 0.0
+    }
+   },
+   "first_goal": {
+    "type": "choice",
+    "choice": "comparison_answers",
+    "confidence": 1.0,
+    "probabilities": {
+     "fix_site_errors": 0.0,
+     "new_articles": 0.0,
+     "earn_mentions": 0.0,
+     "industry_trends": 0.0,
+     "refresh_old_posts": 0.0,
+     "comparison_answers": 1.0
+    }
+   },
+   "approver_line": {
+    "type": "choice",
+    "choice": "L95",
+    "confidence": 0.58,
+    "probabilities": {
+     "L103": 0.0,
+     "L101": 0.0,
+     "L100": 0.0,
+     "L99": 0.0,
+     "L98": 0.0,
+     "L96": 0.0,
+     "L95": 0.59,
+     "L91": 0.0,
+     "L89": 0.0,
+     "L87": 0.0,
+     "L86": 0.0,
+     "L85": 0.0,
+     "L84": 0.0,
+     "L82": 0.0,
+     "L80": 0.0,
+     "L78": 0.0,
+     "L77": 0.0,
+     "L75": 0.09,
+     "L73": 0.26,
+     "L72": 0.0,
+     "L71": 0.06,
+     "L69": 0.0,
+     "L68": 0.0,
+     "L66": 0.0,
+     "L65": 0.0,
+     "L63": 0.0,
+     "L62": 0.0,
+     "L61": 0.0,
+     "L60": 0.0,
+     "L58": 0.0,
+     "L57": 0.0,
+     "L54": 0.0,
+     "L53": 0.0,
+     "L51": 0.0,
+     "L50": 0.0,
+     "L49": 0.0,
+     "L48": 0.0,
+     "L47": 0.0,
+     "L46": 0.0,
+     "L45": 0.0,
+     "L44": 0.0,
+     "L42": 0.0,
+     "L41": 0.0,
+     "L39": 0.0,
+     "L38": 0.0,
+     "L37": 0.0,
+     "L35": 0.0,
+     "L34": 0.0,
+     "L32": 0.0,
+     "L30": 0.0,
+     "L29": 0.0,
+     "L28": 0.0,
+     "L26": 0.0,
+     "L25": 0.0,
+     "L23": 0.0,
+     "L22": 0.0,
+     "L20": 0.0,
+     "L19": 0.0,
+     "L18": 0.0,
+     "L16": 0.0,
+     "L15": 0.0,
+     "L14": 0.0,
+     "L12": 0.0,
+     "L10": 0.0,
+     "L09": 0.0,
+     "L07": 0.0,
+     "L06": 0.0,
+     "L04": 0.0,
+     "L02": 0.0
+    }
+   },
+   "compare_who": {
+    "type": "choice",
+    "choice": "Wes Pellham (Product Marketing Lead)",
+    "confidence": 1.0,
+    "probabilities": {
+     "Ellis (named on the call)": 0.0,
+     "Mechanics (named on the call)": 0.0,
+     "Intercom (named on the call)": 0.0,
+     "Mondays (named on the call)": 0.0,
+     "Roadwise (named on the call)": 0.0,
+     "Tomas Rydell (Web Engineer)": 0.0,
+     "Lee Castellano (Marketing Operations)": 0.0,
+     "Wes Pellham (Product Marketing Lead)": 1.0,
+     "Maren Kessling (CMO)": 0.0
+    }
+   },
+   "approver_who": {
+    "type": "choice",
+    "choice": "Maren Kessling (CMO)",
+    "confidence": 0.53,
+    "probabilities": {
+     "Ellis (named on the call)": 0.22,
+     "Mechanics (named on the call)": 0.0,
+     "Intercom (named on the call)": 0.0,
+     "Mondays (named on the call)": 0.0,
+     "Roadwise (named on the call)": 0.0,
+     "Tomas Rydell (Web Engineer)": 0.01,
+     "Lee Castellano (Marketing Operations)": 0.0,
+     "Wes Pellham (Product Marketing Lead)": 0.19,
+     "Maren Kessling (CMO)": 0.58
+    }
+   },
+   "site_custom": {
+    "type": "noul",
+    "noul": 0.97
+   },
+   "compare_said": {
+    "type": "noul",
+    "noul": 0.94
+   },
+   "report_said": {
+    "type": "noul",
+    "noul": 0.95
+   },
+   "date_said": {
+    "type": "noul",
+    "noul": 0.96
+   },
+   "first_said": {
+    "type": "noul",
+    "noul": 0.93
+   },
+   "approver_in_list": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "approver_said": {
+    "type": "noul",
+    "noul": 0.15
+   }
+  },
+  "input_tokens": 30765
+ }
+}

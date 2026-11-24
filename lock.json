@@ -1,0 +1,49 @@
+{
+ "note": "Fixed before the scored read. The scored read refuses to start if any of these files changed.",
+ "scored_version": "v4",
+ "featured_call": "S01",
+ "questions": "wk-q2.2",
+ "locked_at": "2026-11-24T16:05:03",
+ "files": {
+  "questions.json": "2aa5e02434749108dea38c1d80a1fa833e7c890fd0945e6aba8b1a2243575bac",
+  "read.py": "3c5f687b6f5243816a4f9bcd94d35727ce34f68de3105af3579cff7132a468ed",
+  "calls.py": "edfb9d95385df672c0358ff858b1902579b32e5bd2725a429469fe4033139e6a",
+  "check.py": "fda7536e334ab0dd8c6752e8c514ce45042a12f25f1aff6383ed10bea059785e",
+  "checks.json": "1777cbdca42b227ece7a8e1a197f6f33f5fc60a6e54cc49df078d526879e3c68",
+  "write.py": "820db63f38155b602eb47012bbef9c7a5a71a0592e7ae71e2d3951a3d22fc7bd",
+  "settings.json": "b3f7ba8bbf1afe4a074318b6a5768b17bef59f6e8ac0ba76ff18071a9b2ca195",
+  "prompts/rule-v1.md": "4c941412bcb5682281525d8af179af48b4fb4c263641e408ffbd20cdca567ba0",
+  "jev_check.py": "4dc27f9c4052308632883730c7260b460d4508b0d71d9417b2cc3f14786a2911",
+  "score.py": "ac361e9cf2bc34dd471d4c1f1e3b3b554a66c8f9432f00dd447af8a0fff7a07d",
+  "baseline.py": "b6311e4ef6908bf3ff4d5ebbd60e4e11330c3f64ffa5482077a9e3b5ef990ce4",
+  "tests/LABELING.md": "11eb7c29c3447883e53ef44feb936b2bb4ca612116d2ffc1bce5f079d36e8dac",
+  "tests/GRADING.md": "4aee24ad4f85f38225faf6c09203c591645ac6051ff1e6b3d8bb82818093019b",
+  "tools.json": "ad028d0b6d1eeb46069505c70f93aa39c78503c13b98fd71d19875d6488e12cd",
+  "tests/keys/S01.json": "6cb6aeebbc31884b9d6170f0ede7ecdebefa326e70232adbbf974316d53d33dd",
+  "tests/keys/S02.json": "3c0258f0b9160f3b1e5e536a2655fa4670b6107404ddd22bc8955d90dbc6a519",
+  "tests/keys/S03.json": "61f031e9d90f4752b3632f3950cd42a8ba0376986a70f423474b8052425caf19",
+  "tests/keys/S04.json": "55e5ca087f0b8a294abf59dd7b7fd0e661c432779671e762db7ed883eddbfcb4",
+  "tests/keys/S05.json": "15c9c4f0b35cbd0a3e042bd635c0def46ca591560c7ebb175950aae8cf16905e",
+  "tests/keys/S06.json": "64651361a712797427ab90f89238dafb5bda4bed73cec19e66a8328892584440",
+  "tests/keys/S07.json": "a133eac700ffe512b22042de2c9d256b866e5d4cc1f5667fafd52b4d0763004c",
+  "tests/keys/S08.json": "d16304d5d2ca5952908ce479e3e15782f3d5139cee6e7d410b9731b5c0433269",
+  "tests/keys/S09.json": "5becbfa31c415ddfc6b4993aa246314ecdca985b736bb685fada85bbfe11ac26",
+  "tests/keys/S10.json": "bbb87c505d92e992ee2d763284e5b2c78794e7856a4bf70146e4234a147568cb",
+  "sample/calls/S01.txt": "28d58ee68150bb05508c3fb3bf0470ebb89b2df47c9e34279ded962615fc4ba2",
+  "sample/calls/S02.txt": "895c4c848547943ef016e95fa0d62b6774d432ffb6e9824c27f3645dedfa0c69",
+  "sample/calls/S03.txt": "365dfa17d9d2e6491e3982893abfcf3e2f54ea038f27da312104348dc8fc907b",
+  "sample/calls/S04.txt": "ec16a510ad1b23989899a329ccd475e1620cb2a57b464992818404d9baa7b88e",
+  "sample/calls/S05.txt": "d9a3ecf5e10198f96e3108eff5be370ee7fed56505c587b01f7691fce96bef0f",
+  "sample/calls/S06.txt": "2aab3a75fcce43bee3cadc23903a12cd308b71ecb05b90aa36dfe03348523e1c",
+  "sample/calls/S07.txt": "6cfcdf682e54ea262341bc404baa96af56fa98c1e1da5860b10dac2e816c1cca",
+  "sample/calls/S08.txt": "fe8d43cfdfb23752a686e97e5f81b6441449ddf48bb581920fd3e111cf8ebec7",
+  "sample/calls/S09.txt": "bde3f39a09046fd055cbdc7ff4a589ef1aa84a72acff76477d4b06ab4a8edc6d",
+  "sample/calls/S10.txt": "95184e4f2b02b9715040b0308b06a8d7bc96ef537eb049e91f37b7f00ae0098e"
+ },
+ "changed_after_lock": {
+  "tools.json": {
+   "before": "947a7875e38aa57ab18fc5e5df4948fe3325ea935c38de46d84e9edd365d4844",
+   "why": "header note only: the count of entries and a local path removed; no tool or role changed"
+  }
+ }
+}

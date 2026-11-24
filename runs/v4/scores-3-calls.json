@@ -1,0 +1,777 @@
+{
+ "version": "v4",
+ "calls": [
+  "S08",
+  "S09",
+  "S10"
+ ],
+ "total": {
+  "found": 53,
+  "keyed": 59,
+  "made_up": 7,
+  "missed": 4,
+  "right_line": 53,
+  "nic_keyed": 0,
+  "nic_right": 0,
+  "confirms": 3,
+  "maybe_wrong": 0
+ },
+ "per_call": {
+  "S08": {
+   "found": 17,
+   "keyed": 19,
+   "made_up": 1,
+   "missed": 2,
+   "right_line": 17,
+   "nic_keyed": 0,
+   "nic_right": 0,
+   "confirms": 1,
+   "items": [
+    {
+     "slot": "site_custom",
+     "verdict": "found",
+     "value": false,
+     "line": null,
+     "right_line": true,
+     "key_lines": [
+      "L10",
+      "L11"
+     ]
+    },
+    {
+     "slot": "approver",
+     "verdict": "missed",
+     "state": "confirm",
+     "value": "Edda Serewyn",
+     "maybe_line": "L89",
+     "key_lines": [
+      "L23",
+      "L27",
+      "L82",
+      "L89"
+     ]
+    },
+    {
+     "slot": "compare_signoff",
+     "verdict": "found",
+     "value": "Ovela Thyren",
+     "line": "L26",
+     "right_line": true,
+     "key_lines": [
+      "L26",
+      "L27",
+      "L82",
+      "L83"
+     ]
+    },
+    {
+     "slot": "source:product_docs",
+     "verdict": "found",
+     "value": false,
+     "line": "L37",
+     "right_line": true,
+     "key_lines": [
+      "L37",
+      "L38",
+      "L79",
+      "L89"
+     ]
+    },
+    {
+     "slot": "source:competitor",
+     "verdict": "found",
+     "value": true,
+     "line": "L40",
+     "right_line": true,
+     "key_lines": [
+      "L40",
+      "L41",
+      "L87"
+     ]
+    },
+    {
+     "slot": "source:style_guide",
+     "verdict": "found",
+     "value": false,
+     "line": "L34",
+     "right_line": true,
+     "key_lines": [
+      "L34",
+      "L35",
+      "L79",
+      "L89"
+     ]
+    },
+    {
+     "slot": "first_agent",
+     "verdict": "found",
+     "value": "comparison_answers",
+     "line": "L60",
+     "right_line": true,
+     "key_lines": [
+      "L59",
+      "L60"
+     ]
+    },
+    {
+     "slot": "live_date",
+     "verdict": "found",
+     "value": "2026-12-04",
+     "line": "L65",
+     "right_line": true,
+     "key_lines": [
+      "L65",
+      "L66",
+      "L68",
+      "L90"
+     ]
+    },
+    {
+     "slot": "report",
+     "verdict": "found",
+     "value": "leads_or_pipeline",
+     "line": "L90",
+     "right_line": true,
+     "key_lines": [
+      "L73",
+      "L75",
+      "L76",
+      "L90"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Webflow (publish)",
+     "line": "L10",
+     "right_line": true,
+     "key_lines": [
+      "L10",
+      "L11"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "HubSpot (leads_and_deals)",
+     "line": "L14",
+     "right_line": true,
+     "key_lines": [
+      "L14"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Gong (sales_calls)",
+     "line": "L16",
+     "right_line": true,
+     "key_lines": [
+      "L16"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Google Search Console (search_data)",
+     "line": "L19",
+     "right_line": true,
+     "key_lines": [
+      "L19",
+      "L21"
+     ]
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L31",
+     "right_line": true,
+     "key_lines": [
+      "L30",
+      "L31"
+     ],
+     "value": "Call customers greenhouse operators; never call them growers (not even in a quote) or farmers."
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L32",
+     "right_line": true,
+     "key_lines": [
+      "L32"
+     ],
+     "value": "Don't describe the product as hands-free planning."
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L44",
+     "right_line": true,
+     "key_lines": [
+      "L44",
+      "L51",
+      "L53",
+      "L54",
+      "L81"
+     ],
+     "value": "approval"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L46",
+     "right_line": true,
+     "key_lines": [
+      "L46",
+      "L47",
+      "L49",
+      "L78",
+      "L84"
+     ],
+     "value": "access"
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L65"
+    },
+    {
+     "slot": "risk",
+     "verdict": "missed",
+     "key_lines": [
+      "L81"
+     ],
+     "value": "deadline"
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "found",
+     "line": "L43",
+     "right_line": true,
+     "key_lines": [
+      "L43",
+      "L44"
+     ],
+     "value": null
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "duplicate",
+     "line": "L44"
+    }
+   ],
+   "maybe_wrong": 0
+  },
+  "S09": {
+   "found": 17,
+   "keyed": 19,
+   "made_up": 3,
+   "missed": 1,
+   "right_line": 17,
+   "nic_keyed": 0,
+   "nic_right": 0,
+   "confirms": 1,
+   "items": [
+    {
+     "slot": "site_custom",
+     "verdict": "found",
+     "value": false,
+     "line": null,
+     "right_line": true,
+     "key_lines": [
+      "L09",
+      "L11",
+      "L13"
+     ]
+    },
+    {
+     "slot": "approver",
+     "verdict": "found",
+     "value": "Ressa Elmund",
+     "line": "L89",
+     "right_line": true,
+     "key_lines": [
+      "L24",
+      "L73",
+      "L89"
+     ]
+    },
+    {
+     "slot": "compare_signoff",
+     "verdict": "found",
+     "value": "Valea Torren",
+     "line": "L27",
+     "right_line": true,
+     "key_lines": [
+      "L27",
+      "L55",
+      "L77",
+      "L89"
+     ]
+    },
+    {
+     "slot": "source:product_docs",
+     "verdict": "wrong value",
+     "read": true,
+     "value": false,
+     "line": "L30",
+     "key_lines": [
+      "L30",
+      "L31",
+      "L76"
+     ]
+    },
+    {
+     "slot": "source:competitor",
+     "verdict": "found",
+     "value": true,
+     "line": "L35",
+     "right_line": true,
+     "key_lines": [
+      "L35",
+      "L36",
+      "L79"
+     ]
+    },
+    {
+     "slot": "source:style_guide",
+     "verdict": "found",
+     "value": true,
+     "line": "L38",
+     "right_line": true,
+     "key_lines": [
+      "L38",
+      "L39"
+     ]
+    },
+    {
+     "slot": "first_agent",
+     "verdict": "found",
+     "value": "comparison_answers",
+     "line": "L56",
+     "right_line": true,
+     "key_lines": [
+      "L54",
+      "L56"
+     ]
+    },
+    {
+     "slot": "live_date",
+     "verdict": "found",
+     "value": "2026-12-04",
+     "line": "L64",
+     "right_line": true,
+     "key_lines": [
+      "L64"
+     ]
+    },
+    {
+     "slot": "report",
+     "verdict": "missed",
+     "state": "confirm",
+     "value": "leads_or_pipeline",
+     "maybe_line": "L59",
+     "key_lines": [
+      "L59",
+      "L60"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Wix (publish)",
+     "line": "L09",
+     "right_line": true,
+     "key_lines": [
+      "L09",
+      "L11",
+      "L13",
+      "L84"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Salesforce (leads_and_deals)",
+     "line": "L15",
+     "right_line": true,
+     "key_lines": [
+      "L15",
+      "L84"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Google Search Console (search_data)",
+     "line": "L18",
+     "right_line": true,
+     "key_lines": [
+      "L18",
+      "L85"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Gong (sales_calls)",
+     "line": "L20",
+     "right_line": true,
+     "key_lines": [
+      "L20",
+      "L21",
+      "L86"
+     ]
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L82",
+     "right_line": true,
+     "key_lines": [
+      "L43",
+      "L82"
+     ],
+     "value": "Don't call independently owned groups franchises."
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L45",
+     "right_line": true,
+     "key_lines": [
+      "L45"
+     ],
+     "value": "Don't call the product game-changing."
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L46",
+     "right_line": true,
+     "key_lines": [
+      "L46"
+     ],
+     "value": "Never promise guaranteed savings."
+    },
+    {
+     "slot": "rule",
+     "verdict": "made up",
+     "line": "L81"
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L48"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L68",
+     "right_line": true,
+     "key_lines": [
+      "L68",
+      "L69",
+      "L70"
+     ],
+     "value": "access"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L72",
+     "right_line": true,
+     "key_lines": [
+      "L72",
+      "L73",
+      "L74"
+     ],
+     "value": "person_away"
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "found",
+     "line": "L48",
+     "right_line": true,
+     "key_lines": [
+      "L48",
+      "L49",
+      "L81"
+     ],
+     "value": null
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "duplicate",
+     "line": "L81"
+    }
+   ],
+   "maybe_wrong": 0
+  },
+  "S10": {
+   "found": 19,
+   "keyed": 21,
+   "made_up": 3,
+   "missed": 1,
+   "right_line": 19,
+   "nic_keyed": 0,
+   "nic_right": 0,
+   "confirms": 1,
+   "items": [
+    {
+     "slot": "site_custom",
+     "verdict": "found",
+     "value": false,
+     "line": null,
+     "right_line": true,
+     "key_lines": [
+      "L06"
+     ]
+    },
+    {
+     "slot": "approver",
+     "verdict": "found",
+     "value": "Ilyra Quarn",
+     "line": "L77",
+     "right_line": true,
+     "key_lines": [
+      "L24",
+      "L35",
+      "L77"
+     ]
+    },
+    {
+     "slot": "compare_signoff",
+     "verdict": "found",
+     "value": "Mirev Oslen",
+     "line": "L32",
+     "right_line": true,
+     "key_lines": [
+      "L31",
+      "L32",
+      "L33",
+      "L35",
+      "L77",
+      "L78"
+     ]
+    },
+    {
+     "slot": "source:product_docs",
+     "verdict": "wrong value",
+     "read": true,
+     "value": false,
+     "line": "L43",
+     "key_lines": [
+      "L43",
+      "L75"
+     ]
+    },
+    {
+     "slot": "source:competitor",
+     "verdict": "found",
+     "value": true,
+     "line": "L44",
+     "right_line": true,
+     "key_lines": [
+      "L44",
+      "L45",
+      "L46",
+      "L74"
+     ]
+    },
+    {
+     "slot": "source:style_guide",
+     "verdict": "found",
+     "value": true,
+     "line": "L37",
+     "right_line": true,
+     "key_lines": [
+      "L37",
+      "L48"
+     ]
+    },
+    {
+     "slot": "first_agent",
+     "verdict": "found",
+     "value": "comparison_answers",
+     "line": "L88",
+     "right_line": true,
+     "key_lines": [
+      "L54",
+      "L55",
+      "L57",
+      "L88"
+     ]
+    },
+    {
+     "slot": "live_date",
+     "verdict": "missed",
+     "state": "confirm",
+     "value": "2026-12-03",
+     "maybe_line": null,
+     "key_lines": [
+      "L60",
+      "L61",
+      "L86"
+     ]
+    },
+    {
+     "slot": "report",
+     "verdict": "found",
+     "value": "leads_or_pipeline",
+     "line": "L90",
+     "right_line": true,
+     "key_lines": [
+      "L66",
+      "L67",
+      "L90"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Webflow (publish)",
+     "line": "L06",
+     "right_line": true,
+     "key_lines": [
+      "L06"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Google Search Console (search_data)",
+     "line": "L14",
+     "right_line": true,
+     "key_lines": [
+      "L14",
+      "L71"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Google Analytics (search_data)",
+     "line": "L15",
+     "right_line": true,
+     "key_lines": [
+      "L15",
+      "L71"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "HubSpot (leads_and_deals)",
+     "line": "L18",
+     "right_line": true,
+     "key_lines": [
+      "L18",
+      "L69",
+      "L71"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Fathom (sales_calls)",
+     "line": "L20",
+     "right_line": true,
+     "key_lines": [
+      "L20"
+     ]
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L39",
+     "right_line": true,
+     "key_lines": [
+      "L39"
+     ],
+     "value": "Don't call the product a booking engine; call it a berth-planning system."
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L40",
+     "right_line": true,
+     "key_lines": [
+      "L40"
+     ],
+     "value": "Spell harbor without a u, never harbour."
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L41",
+     "right_line": true,
+     "key_lines": [
+      "L41"
+     ],
+     "value": "Don't promise guaranteed occupancy in public copy."
+    },
+    {
+     "slot": "rule",
+     "verdict": "made up",
+     "line": "L51"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L10",
+     "right_line": true,
+     "key_lines": [
+      "L10",
+      "L12",
+      "L62",
+      "L71",
+      "L80",
+      "L81"
+     ],
+     "value": "access"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L26",
+     "right_line": true,
+     "key_lines": [
+      "L26",
+      "L28",
+      "L84"
+     ],
+     "value": "person_away"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L33",
+     "right_line": true,
+     "key_lines": [
+      "L33",
+      "L78"
+     ],
+     "value": "approval"
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L50"
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "found",
+     "line": "L50",
+     "right_line": true,
+     "key_lines": [
+      "L50",
+      "L51"
+     ],
+     "value": null
+    }
+   ],
+   "maybe_wrong": 0
+  }
+ }
+}

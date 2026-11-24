@@ -1,0 +1,23 @@
+{
+ "L37": {
+  "view": "BRAND: Mashtally\nCONTEXT:\nTeodor: But I'm checking the layout doesn't break. I'm not judging the words. So don't put me down as the sign-off.\nWes: Understood. Okay, brand rules. Anything we should always or never do?\nRULE LINE:\nBig one. The people who use it are brewers. We always say brewers, never users. Kara was strict on that and so am I.",
+  "text": "Use brewers, never users in all content.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L40": {
+  "view": "BRAND: Mashtally\nCONTEXT:\nGus: And we don't name competitors. Ever. Not on the site, not in posts.\nWes: Okay. Anything about how you describe the product itself?\nRULE LINE:\nSo, every time someone's called us affordable, it makes us sound like a toy. Brewers pay for stuff that doesn't break mid-count.",
+  "text": "Avoid calling our product affordable \u2014 it sounds like a toy.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L71": {
+  "view": "BRAND: Mashtally\nCONTEXT:\nShauna: Oh, come on. Half my calls are people asking how we compare to what they're on now. Can't name it, the page is useless.\nGus: Okay, but not everywhere. Not in blog posts.\nRULE LINE:\nFine. Competitors get named on the comparison pages, nowhere else. Not the blog, not the homepage.",
+  "text": "Use competitor names only on comparison pages, never elsewhere.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

@@ -1,0 +1,15 @@
+[
+ {"id": "S01-L37", "verdict": "adds", "why": "Adds the condition \"for buyer audiences\"; the line gives no such scope for the term."},
+ {"id": "S02-L32", "verdict": "ok", "why": "Following the rule lines before it, the line implies avoiding \"disrupt\" on the homepage, the same word and place."},
+ {"id": "S02-L66", "verdict": "ok", "why": "The rule repeats the line word for word."},
+ {"id": "S03-L77", "verdict": "adds", "why": "Adds \"when referring to staff in technical roles\", a scope and wording the line does not use."},
+ {"id": "S04-L73", "verdict": "adds", "why": "Narrows the general ban to \"when describing your services\", adding a condition and the word \"services\"."},
+ {"id": "S08-L31", "verdict": "adds", "why": "Extends \"even in quotes\" to \"farmers\", where the line only says don't call them farmers."},
+ {"id": "S09-L45", "verdict": "ok", "why": "Rewords \"Don't\" as \"Avoid\" with nothing added."},
+ {"id": "S09-L46", "verdict": "ok", "why": "Rewords \"never promise\" as \"Avoid promising\" with nothing added."},
+ {"id": "S09-L81", "verdict": "ok", "why": "Restates the line with the same item, place and condition."},
+ {"id": "S10-L39", "verdict": "ok", "why": "The rule repeats the line word for word."},
+ {"id": "S10-L40", "verdict": "ok", "why": "\"Avoid spelling harbor with a u\" means the same as \"spell harbor without a u\"; only the reason is dropped."},
+ {"id": "S10-L41", "verdict": "ok", "why": "The rule repeats the line, minus the opening \"Yes\"."},
+ {"id": "S10-L51", "verdict": "ok", "why": "\"Legal\" is who \"they\" refers to in the lines before; nothing else is added."}
+]

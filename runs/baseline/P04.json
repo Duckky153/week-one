@@ -1,0 +1,130 @@
+{
+  "call": "P04",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L04",
+      "tool": "Wix",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L07",
+      "tool": "Webflow",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L10",
+      "tool": "Close",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L17",
+      "tool": "Ahrefs",
+      "role": "search_data"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L07",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L83",
+      "person": "Henrietta Laszlo"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L26",
+      "rule": "Never name a district unless they've said yes in writing.",
+      "never_say": [],
+      "evidence": [
+        "L26"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L38",
+      "kind": "product_docs",
+      "stale": true
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L40",
+      "kind": "competitor",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "style_guide"
+    },
+    {
+      "slot": "first_agent",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "live_date",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L71",
+      "kind": "leads_or_pipeline"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L49",
+      "kind": "approval",
+      "evidence": [
+        "L49"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L57",
+      "kind": "access",
+      "evidence": [
+        "L57"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L60",
+      "kind": "person_away",
+      "evidence": [
+        "L60"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L67",
+      "kind": "approval",
+      "evidence": [
+        "L67"
+      ]
+    }
+  ]
+}

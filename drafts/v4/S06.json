@@ -1,0 +1,23 @@
+{
+ "L72": {
+  "view": "BRAND: Bidcairn\nCONTEXT:\nCarla: Let's not break the layout, then.\nLeena: We'll stay inside the existing templates. No layout changes.\nRULE LINE:\nOh, and Hollis said it, but I'll say it again. General contractors, spelled out. Never GCs. That one drives me nuts.",
+  "text": "Use full spelling \"General contractors\" \u2014 never abbreviate as \"GCs\".",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L41": {
+  "view": "BRAND: Bidcairn\nCONTEXT:\nLeena: Understood. Brand rules, then. Hollis, what do people always get wrong?\nHollis: Oh, so much. The big one. It's Bidcairn, one word, capital B, lowercase c. Never Bid Cairn with a space.\nRULE LINE:\nAnd we say general contractors. Never GCs. Our buyers say it out loud, but in writing it looks sloppy.",
+  "text": "Use general contractors. Never GCs.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L91": {
+  "view": "BRAND: Bidcairn\nCONTEXT:\nLeena: Perfect. So, refresh the top posts, first one live on the 15th, Carla gives the final yes, security posts go past Raymond.\nCarla: Yes. And rankings and traffic in the report. Weekly.\nRULE LINE:\nAnd no puns.",
+  "text": "Avoid using puns in all content.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

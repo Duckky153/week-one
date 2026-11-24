@@ -1,0 +1,104 @@
+# Sample data. Made up.
+# call: S06
+# company: Bidcairn (bid management software for commercial builders)
+# date: 2026-11-23
+# attendees:
+#   Leena | Strategist |
+#   Carla Mendieta | Bidcairn | VP of Marketing
+#   Hollis Brennan | Bidcairn | Content Lead
+#   Deshawn Pruitt | Bidcairn | Marketing Operations Manager
+#   Ingrid Kowalczyk | Bidcairn | Product Marketing Manager
+
+L01| Leena (Strategist): Hi everyone. Short week, so thanks for squeezing this in before Thanksgiving.
+L02| Carla Mendieta (Bidcairn, VP of Marketing): Happy to. I have a hard stop at 2:30, so let's move fast.
+L03| Leena (Strategist): Will do. Quick intros and then straight into setup.
+L04| Carla Mendieta (Bidcairn, VP of Marketing): I'm Carla, I run marketing. Hollis runs content, Deshawn is marketing ops, Ingrid is product marketing.
+L05| Hollis Brennan (Bidcairn, Content Lead): Hi. I'm the one sitting on four hundred old blog posts, so, um, I'm very glad you're here.
+L06| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): Hey. I own the tools and the plumbing, so ask me the boring questions.
+L07| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): Hi, Leena.
+L08| Leena (Strategist): Great. Deshawn, boring question one. Where do new pages and posts get published?
+L09| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): The blog's on HubSpot. Every post we publish goes out through HubSpot's CMS.
+L10| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): And HubSpot's our CRM too. Leads, deals, the whole pipeline is in there. One login for everything, which is nice.
+L11| Leena (Strategist): Is the main site there too, or just the blog?
+L12| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): The whole site's on HubSpot. There's been some talk about moving it to Webflow.
+L13| Carla Mendieta (Bidcairn, VP of Marketing): That's after the rebrand. Late next year at the earliest. Don't plan around it.
+L14| Leena (Strategist): Got it. And where do you look at search data? Rankings, clicks, that kind of thing.
+L15| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): Google Search Console. I check it every Monday, it's where all our search numbers come from.
+L16| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): And we've still got Semrush for keyword stuff, I think.
+L17| Carla Mendieta (Bidcairn, VP of Marketing): No, we cancelled Semrush last year. Remember? Nobody was logging in.
+L18| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): Oh. Right, yeah. We moved off it last fall. It's just Search Console now.
+L19| Leena (Strategist): Okay. Can we get access to Search Console and HubSpot this week?
+L20| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): Search Console, sure. HubSpot's harder. New users need a seat and IT approves seats. Last time that took three weeks.
+L21| Carla Mendieta (Bidcairn, VP of Marketing): I'll chase IT today. Three weeks isn't happening.
+L22| Leena (Strategist): Thanks. Next, sign-off. Who gives the final yes before something goes live?
+L23| Carla Mendieta (Bidcairn, VP of Marketing): Me. Hollis does the first edit, then every page comes to me for the final yes before it's published.
+L24| Hollis Brennan (Bidcairn, Content Lead): Yeah, Carla's the final yes. Which is nice, because she's usually fast.
+L25| Carla Mendieta (Bidcairn, VP of Marketing): Usually.
+L26| Leena (Strategist): Anyone else who has to see certain pages?
+L27| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): Anything about security. That goes to legal.
+L28| Carla Mendieta (Bidcairn, VP of Marketing): Which means Raymond, our outside counsel. He's thorough, and he takes about two weeks on anything that mentions security.
+L29| Leena (Strategist): Good to know. Then maybe we keep security topics out of the first batch.
+L30| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): Well, that's the thing. We completed our SOC 2 Type II audit in August. I want that in every post that touches data.
+L31| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): A bunch of the old posts still say SOC 2 is in progress. That's wrong now, we have the report.
+L32| Carla Mendieta (Bidcairn, VP of Marketing): So those go to Raymond. Fine. We plan for it.
+L33| Leena (Strategist): Okay. While we're on claims, anything I should know about competitors?
+L34| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): Planvault is who we lose to most. They tell everyone they're ISO 27001 certified. I've never seen proof.
+L35| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): And they say they cut bid prep time by forty percent. Even their own customers laugh at that.
+L36| Leena (Strategist): Noted. Do you have competitor material we could draw from?
+L37| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): Battlecards for our top three, Planvault included. I updated them last month, they're current.
+L38| Carla Mendieta (Bidcairn, VP of Marketing): But we're not writing about competitors yet. Not in the first round, anyway.
+L39| Leena (Strategist): Understood. Brand rules, then. Hollis, what do people always get wrong?
+L40| Hollis Brennan (Bidcairn, Content Lead): Oh, so much. The big one. It's Bidcairn, one word, capital B, lowercase c. Never Bid Cairn with a space.
+L41| Hollis Brennan (Bidcairn, Content Lead): And we say general contractors. Never GCs. Our buyers say it out loud, but in writing it looks sloppy.
+L42| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): Wait, our ads say GCs.
+L43| Hollis Brennan (Bidcairn, Content Lead): The ads are wrong. Don't get me started.
+L44| Leena (Strategist): Ha. Okay. Is there a brand guide?
+L45| Hollis Brennan (Bidcairn, Content Lead): Yeah, I rewrote it in September. It's current. I'll share it.
+L46| Leena (Strategist): Anything on tone?
+L47| Carla Mendieta (Bidcairn, VP of Marketing): Honestly, I just want it to be good. Stuff a builder would actually read on a Sunday night.
+L48| Hollis Brennan (Bidcairn, Content Lead): And no construction puns. Please. No laying the foundation, no building blocks of success. I've deleted so many.
+L49| Leena (Strategist): Got it. Okay, the first agent. Hollis, back to those four hundred posts.
+L50| Hollis Brennan (Bidcairn, Content Lead): Right. They go back to 2018. Most of them describe the old product. Old screenshots, old feature names.
+L51| Hollis Brennan (Bidcairn, Content Lead): I've been meaning to go back through them for two years. It never happens.
+L52| Leena (Strategist): So one route is an agent that works through those, updates what's out of date, and sends them back for review.
+L53| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): Could we do new articles instead? We're missing whole topics, like bid leveling.
+L54| Carla Mendieta (Bidcairn, VP of Marketing): Later. The old stuff is actively hurting us. Sales sends links to posts showing features we killed.
+L55| Carla Mendieta (Bidcairn, VP of Marketing): So yes. The first agent refreshes the old posts. That's the one.
+L56| Hollis Brennan (Bidcairn, Content Lead): Thank god.
+L57| Leena (Strategist): Great. Timing, then. When do you want the first refreshed post live?
+L58| Carla Mendieta (Bidcairn, VP of Marketing): December 15th. That's a Tuesday. It leaves room if Raymond needs to see one.
+L59| Hollis Brennan (Bidcairn, Content Lead): Um, small thing. I'm out the 7th through the 11th. Jury duty. Not optional, apparently.
+L60| Carla Mendieta (Bidcairn, VP of Marketing): Then the first drafts have to be with Hollis by the 4th, so she can edit before she's out.
+L61| Leena (Strategist): Doable. Okay, the report. What do you want to see every week?
+L62| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): I could pipe leads in from HubSpot, if you want those in there. Leads have been decent this quarter, actually.
+L63| Carla Mendieta (Bidcairn, VP of Marketing): No, sales already sends me leads every Monday. I don't need them twice.
+L64| Carla Mendieta (Bidcairn, VP of Marketing): What I want from your report is rankings and organic traffic on the posts you refresh. Did they climb, are people landing on them.
+L65| Hollis Brennan (Bidcairn, Content Lead): Before and after would be great. Where a post ranked before the refresh, and where it is two weeks later.
+L66| Leena (Strategist): Easy enough, that's all in Search Console.
+L67| Leena (Strategist): Back to HubSpot for a sec. Deshawn, anything special we need to publish into the blog?
+L68| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): Publisher rights, yeah. And honestly, nobody owns the blog templates since our web contractor left in the summer.
+L69| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): So if a refreshed post breaks the layout, there's no one to fix it right now.
+L70| Carla Mendieta (Bidcairn, VP of Marketing): Let's not break the layout, then.
+L71| Leena (Strategist): We'll stay inside the existing templates. No layout changes.
+L72| Carla Mendieta (Bidcairn, VP of Marketing): Oh, and Hollis said it, but I'll say it again. General contractors, spelled out. Never GCs. That one drives me nuts.
+L73| Hollis Brennan (Bidcairn, Content Lead): See, Deshawn?
+L74| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): I'll fix the ads. Eventually.
+L75| Leena (Strategist): How would you like drafts to arrive? As drafts in HubSpot, or in a doc?
+L76| Carla Mendieta (Bidcairn, VP of Marketing): In HubSpot, as drafts. I review there anyway.
+L77| Hollis Brennan (Bidcairn, Content Lead): And flag what changed. If I have to compare a whole post by eye, I'll lose my mind.
+L78| Leena (Strategist): We'll put a short change summary at the top of each one.
+L79| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): For the SOC 2 posts, send those as a separate batch so Raymond only sees what he needs to.
+L80| Carla Mendieta (Bidcairn, VP of Marketing): Good idea. Keep his pile small, he's faster that way.
+L81| Leena (Strategist): And where should the agent start? Most visited posts, or oldest first?
+L82| Hollis Brennan (Bidcairn, Content Lead): Most visited. The top fifty out of Search Console. Those are the ones sales keeps sending around.
+L83| Carla Mendieta (Bidcairn, VP of Marketing): Agreed. Top fifty first.
+L84| Leena (Strategist): Great. Access, then. Search Console from Deshawn, and HubSpot once IT approves a seat.
+L85| Deshawn Pruitt (Bidcairn, Marketing Operations Manager): I'll send the Search Console invite today. The HubSpot seat is on Carla and IT.
+L86| Carla Mendieta (Bidcairn, VP of Marketing): I'll push for Wednesday. Before everyone disappears for turkey.
+L87| Leena (Strategist): And the brand guide from Hollis, and Ingrid's battlecards for later.
+L88| Ingrid Kowalczyk (Bidcairn, Product Marketing Manager): They're in the shared drive. I'll send the link after this.
+L89| Leena (Strategist): Perfect. So, refresh the top posts, first one live on the 15th, Carla gives the final yes, security posts go past Raymond.
+L90| Carla Mendieta (Bidcairn, VP of Marketing): Yes. And rankings and traffic in the report. Weekly.
+L91| Hollis Brennan (Bidcairn, Content Lead): And no puns.
+L92| Leena (Strategist): And no puns. Thanks, everyone, have a good Thanksgiving.
+L93| Carla Mendieta (Bidcairn, VP of Marketing): You too. Thanks, Leena.

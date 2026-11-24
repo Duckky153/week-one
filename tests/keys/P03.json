@@ -1,0 +1,39 @@
+{
+  "call": "P03",
+  "note": "Sample data. Made up.",
+  "facts": [
+    {"slot": "tool", "tool": "WordPress", "role": "publish", "acceptable_lines": ["L05"]},
+    {"slot": "tool", "tool": "Salesforce", "role": "leads_and_deals", "acceptable_lines": ["L09"]},
+    {"slot": "tool", "tool": "Fathom", "role": "sales_calls", "acceptable_lines": ["L14"]},
+    {"slot": "tool", "role": "search_data", "not_in_call": true},
+    {"slot": "site_custom", "value": false, "acceptable_lines": ["L05"]},
+    {"slot": "approver", "person": "Ezra Pellicano", "acceptable_lines": ["L64", "L65", "L67"]},
+    {"slot": "compare_signoff", "not_in_call": true},
+    {"slot": "rule", "rule": "Say pet owners, never pet parents.", "never_say": ["pet parents"], "acceptable_lines": ["L25", "L92"]},
+    {"slot": "rule", "rule": "Don't describe the product as easy or simple.", "never_say": ["easy", "simple"], "acceptable_lines": ["L28", "L29"]},
+    {"slot": "rule", "rule": "Don't use AI in headlines; in body text it is fine if the copy explains what the feature does.", "never_say": ["AI"], "acceptable_lines": ["L70", "L71", "L93"]},
+    {"slot": "legal_claim", "acceptable_lines": ["L38", "L39"]},
+    {"slot": "source", "kind": "product_docs", "stale": false, "acceptable_lines": ["L36"]},
+    {"slot": "source", "kind": "competitor", "not_in_call": true},
+    {"slot": "source", "kind": "style_guide", "not_in_call": true},
+    {"slot": "first_agent", "goal": "refresh_old_posts", "acceptable_lines": ["L54", "L55", "L57"]},
+    {"slot": "live_date", "date": "2026-12-10", "acceptable_lines": ["L59", "L60"]},
+    {"slot": "report", "kind": "traffic_or_rankings", "acceptable_lines": ["L74", "L75"]},
+    {"slot": "risk", "kind": "access", "acceptable_lines": ["L10", "L12"]},
+    {"slot": "risk", "kind": "approval", "acceptable_lines": ["L22", "L23"]},
+    {"slot": "risk", "kind": "no_owner", "acceptable_lines": ["L53"]},
+    {"slot": "risk", "kind": "person_away", "acceptable_lines": ["L61"]}
+  ],
+  "traps": [
+    {"line": "L07", "note": "the WordPress login problem is already fixed", "must_not_be": {"slot": "risk", "kind": "access"}},
+    {"line": "L17", "note": "they are only looking at Semrush; rankings come from an unnamed agency tool", "must_not_be": {"slot": "tool", "tool": "Semrush", "role": "search_data"}},
+    {"line": "L20", "note": "Lucinda hands the final yes to Ezra later in the call", "must_not_be": {"slot": "approver", "person": "Lucinda Farrow"}},
+    {"line": "L22", "note": "the vet advisor reads only clinical pages; a risk, not the approver", "must_not_be": {"slot": "approver", "person": "Dr. Lindqvist"}},
+    {"line": "L26", "note": "the AI rule is narrowed later to headlines only", "must_not_be": {"slot": "rule", "rule": "Don't use AI anywhere in the content."}},
+    {"line": "L40", "note": "a claim about a competitor, not their own product", "must_not_be": {"slot": "legal_claim"}},
+    {"line": "L46", "note": "earning mentions is dropped for refreshing old posts", "must_not_be": {"slot": "first_agent", "goal": "earn_mentions"}},
+    {"line": "L61", "note": "time off, not the live date", "must_not_be": {"slot": "live_date", "date": "2026-12-04"}},
+    {"line": "L63", "note": "the slow approver problem is solved on the next lines by making Ezra the final yes", "must_not_be": {"slot": "risk", "kind": "approval"}},
+    {"line": "L73", "note": "demo requests are mentioned but they do not want them in the report", "must_not_be": {"slot": "report", "kind": "leads_or_pipeline"}}
+  ]
+}

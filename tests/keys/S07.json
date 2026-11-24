@@ -1,0 +1,255 @@
+{
+ "call": "S07",
+ "note": "Sample data. Made up.",
+ "facts": [
+  {
+   "slot": "tool",
+   "tool": "Pipedrive",
+   "role": "leads_and_deals",
+   "acceptable_lines": [
+    "L19"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "Google Analytics",
+   "role": "search_data",
+   "acceptable_lines": [
+    "L21",
+    "L68"
+   ]
+  },
+  {
+   "slot": "tool",
+   "role": "sales_calls",
+   "not_in_call": true
+  },
+  {
+   "slot": "site_custom",
+   "value": true,
+   "acceptable_lines": [
+    "L10",
+    "L50"
+   ]
+  },
+  {
+   "slot": "approver",
+   "person": "Tamsin Okeke",
+   "acceptable_lines": [
+    "L30",
+    "L31",
+    "L32",
+    "L78",
+    "L79"
+   ]
+  },
+  {
+   "slot": "compare_signoff",
+   "not_in_call": true
+  },
+  {
+   "slot": "rule",
+   "rule": "Call the museums partner museums, never clients.",
+   "never_say": [
+    "clients"
+   ],
+   "acceptable_lines": [
+    "L36"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Do not say the company is PCI certified.",
+   "never_say": [
+    "PCI certified"
+   ],
+   "acceptable_lines": [
+    "L38"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "stale": false,
+   "acceptable_lines": [
+    "L43"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "not_in_call": true
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "stale": true,
+   "acceptable_lines": [
+    "L40",
+    "L41",
+    "L81"
+   ]
+  },
+  {
+   "slot": "first_agent",
+   "goal": "new_articles",
+   "acceptable_lines": [
+    "L57",
+    "L58"
+   ]
+  },
+  {
+   "slot": "live_date",
+   "date": "2026-12-10",
+   "acceptable_lines": [
+    "L60",
+    "L61"
+   ]
+  },
+  {
+   "slot": "report",
+   "kind": "other",
+   "acceptable_lines": [
+    "L68",
+    "L70"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "access",
+   "acceptable_lines": [
+    "L12",
+    "L13",
+    "L69"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "person_away",
+   "acceptable_lines": [
+    "L17"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "approval",
+   "acceptable_lines": [
+    "L31",
+    "L34"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "no_owner",
+   "acceptable_lines": [
+    "L50"
+   ]
+  },
+  {
+   "slot": "tool",
+   "role": "publish",
+   "not_in_call": true
+  }
+ ],
+ "traps": [
+  {
+   "line": "L08",
+   "note": "Squarespace is where they started; the site is now a custom build",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Squarespace",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L14",
+   "note": "Framer is only being looked at at the board chair's urging",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Framer",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L15",
+   "note": "a product only looked at does not make the site a named product",
+   "must_not_be": {
+    "slot": "site_custom",
+    "value": false
+   }
+  },
+  {
+   "line": "L17",
+   "note": "the day Imre is back, not the live date",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "line": "L24",
+   "note": "Gong is only being looked at after two demos, not in the budget",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Gong",
+    "role": "sales_calls"
+   }
+  },
+  {
+   "line": "L28",
+   "note": "Odile first claims the final yes, then hands it to Tamsin at L31",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Odile Marchetti"
+   }
+  },
+  {
+   "line": "L38",
+   "note": "the payment processor's certification is about another company, and the line is a rule, not a claim to clear",
+   "must_not_be": {
+    "slot": "legal_claim"
+   }
+  },
+  {
+   "line": "L40",
+   "note": "a remark about the brand book, not a rule",
+   "must_not_be": {
+    "slot": "rule",
+    "rule": "Follow the brand book."
+   }
+  },
+  {
+   "line": "L43",
+   "note": "the help center could be better but is accurate, not out of date",
+   "must_not_be": {
+    "slot": "source",
+    "kind": "product_docs",
+    "stale": true
+   }
+  },
+  {
+   "line": "L48",
+   "note": "the news agent is agreed first, then switched to new articles at L57",
+   "must_not_be": {
+    "slot": "first_agent",
+    "goal": "industry_trends"
+   }
+  },
+  {
+   "line": "L67",
+   "note": "Odile's traffic idea is replaced by Tamsin's status list at L68 and L70",
+   "must_not_be": {
+    "slot": "report",
+    "kind": "traffic_or_rankings"
+   }
+  },
+  {
+   "line": "L08",
+   "note": "a product they replaced",
+   "must_not_be": {
+    "slot": "site_custom",
+    "value": false
+   }
+  }
+ ]
+}

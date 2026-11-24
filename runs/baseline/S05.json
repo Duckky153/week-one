@@ -1,0 +1,159 @@
+{
+  "call": "S05",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L17",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L79",
+      "tool": "Grain",
+      "role": "sales_calls"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L09",
+      "value": true
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L74",
+      "person": "Renata Oduya"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L74",
+      "person": "Shauna Pettigrew"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L37",
+      "rule": "We always say brewers, never users.",
+      "never_say": [],
+      "evidence": [
+        "L37"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L38",
+      "rule": "We don't name competitors.",
+      "never_say": [],
+      "evidence": [
+        "L38"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L69",
+      "rule": "Can't name it, the page is useless.",
+      "never_say": [],
+      "evidence": [
+        "L69"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L45",
+      "kind": "product_docs",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "competitor"
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "style_guide"
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L55",
+      "goal": "comparison_answers"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L59",
+      "date": "2026-11-20"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L85",
+      "kind": "leads_or_pipeline"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L09",
+      "kind": "person_away",
+      "evidence": [
+        "L09"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L31",
+      "kind": "other",
+      "evidence": [
+        "L31"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L60",
+      "kind": "person_away",
+      "evidence": [
+        "L60",
+        "L61"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L74",
+      "kind": "approval",
+      "evidence": [
+        "L74"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L88",
+      "kind": "other",
+      "evidence": [
+        "L88"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L89",
+      "kind": "person_away",
+      "evidence": [
+        "L89"
+      ]
+    }
+  ]
+}

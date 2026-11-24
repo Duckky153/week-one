@@ -1,0 +1,46 @@
+{
+ "request_fingerprint": "de61a50ee4958d51",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "R1_grounded": {
+    "type": "noul",
+    "noul": 0.72
+   },
+   "R2_grounded": {
+    "type": "noul",
+    "noul": 0.21
+   },
+   "R3_grounded": {
+    "type": "noul",
+    "noul": 0.46
+   },
+   "R4_grounded": {
+    "type": "noul",
+    "noul": 0.3
+   }
+  },
+  "input_tokens": 790
+ },
+ "b": {
+  "answers": {
+   "R4_grounded": {
+    "type": "noul",
+    "noul": 0.29
+   },
+   "R3_grounded": {
+    "type": "noul",
+    "noul": 0.45
+   },
+   "R2_grounded": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "R1_grounded": {
+    "type": "noul",
+    "noul": 0.7
+   }
+  },
+  "input_tokens": 790
+ }
+}

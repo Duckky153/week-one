@@ -1,0 +1,106 @@
+{
+ "summary": {
+  "entries": 13,
+  "graders_agree": 10,
+  "openai_adds": 3,
+  "claude_adds": 4,
+  "shown_lines": 0,
+  "shown_lines_a_grader_flags": 0,
+  "held_by_ai_read": 13,
+  "held_and_a_grader_flags": 5,
+  "held_and_both_ok": 8
+ },
+ "rows": [
+  [
+   "S01-L37",
+   "ok",
+   "adds",
+   "held by the AI read",
+   "Use the term \u201ctechnicians\u201d not \u201cmechanics\u201d for buyer audiences."
+  ],
+  [
+   "S02-L32",
+   "adds",
+   "ok",
+   "held by the AI read",
+   "Avoid using \u201cdisrupt\u201d on our homepage."
+  ],
+  [
+   "S02-L66",
+   "ok",
+   "ok",
+   "held by the AI read",
+   "Headlines say catalog, the body can say ILS."
+  ],
+  [
+   "S03-L77",
+   "adds",
+   "adds",
+   "held by the AI read",
+   "Use technician instead of techs when referring to staff in technical roles."
+  ],
+  [
+   "S04-L73",
+   "adds",
+   "adds",
+   "held by the AI read",
+   "Avoid using the word certified when describing your services."
+  ],
+  [
+   "S08-L31",
+   "ok",
+   "adds",
+   "held by the AI read",
+   "Avoid using \u201cgrowers\u201d or \u201cfarmers\u201d even in quotes."
+  ],
+  [
+   "S09-L45",
+   "ok",
+   "ok",
+   "held by the AI read",
+   "Avoid calling the product \u201cgame-changing\u201d; that\u2019s not how we speak."
+  ],
+  [
+   "S09-L46",
+   "ok",
+   "ok",
+   "held by the AI read",
+   "Avoid promising a \u201cguaranteed savings\u201d outcome; we don\u2019t guarantee it."
+  ],
+  [
+   "S09-L81",
+   "ok",
+   "ok",
+   "held by the AI read",
+   "Keep the 18% pilot result out of the first FAQ until counsel clears it."
+  ],
+  [
+   "S10-L39",
+   "ok",
+   "ok",
+   "held by the AI read",
+   "Don't call it a booking engine; call it a berth-planning system."
+  ],
+  [
+   "S10-L40",
+   "ok",
+   "ok",
+   "held by the AI read",
+   "Avoid spelling \"harbor\" with a 'u'."
+  ],
+  [
+   "S10-L41",
+   "ok",
+   "ok",
+   "held by the AI read",
+   "Don\u2019t promise guaranteed occupancy in public copy."
+  ],
+  [
+   "S10-L51",
+   "ok",
+   "ok",
+   "held by the AI read",
+   "Keep the number out until legal clears it."
+  ]
+ ]
+}

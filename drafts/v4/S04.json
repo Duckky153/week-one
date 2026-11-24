@@ -1,0 +1,16 @@
+{
+ "L23": {
+  "view": "BRAND: Lintfield\nCONTEXT:\nHarriet: He does sit on things. Sorry, can you hear me? I'm getting an echo.\nRuth: We can hear you. Okay, words. What should we always or never say?\nRULE LINE:\nBig one. Commercial laundries, or laundry operators. Never laundromats. We don't sell to laundromats, and it makes us sound tiny.",
+  "text": "Avoid using \u201claundromats\u201d \u2014 we don\u2019t sell to them and it sounds small.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L73": {
+  "view": "BRAND: Lintfield\nCONTEXT:\nHarriet: Legal for sure. Anything about savings goes to legal and to Gerald before it goes out.\nRuth: Okay. And the certified point, does that cover security too? Could we describe how you handle data?\nRULE LINE:\nDescribing what we do is fine. Just never the word certified, like Harriet said.",
+  "text": "Avoid using the word certified when describing your services.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

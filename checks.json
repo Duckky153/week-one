@@ -1,0 +1,20 @@
+{
+ "note": "Code's checks on every drafted rule line, written from categories before any run. A line that fails is held and shown in the customer's own words.",
+ "instruction_words": ["Use", "Write", "Never", "Don't", "Keep", "Avoid", "Always", "Say", "Call", "Refer", "Spell", "Do"],
+ "number_words": ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "twenty", "thirty", "forty", "fifty", "hundred"],
+ "date_words": ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "jan", "feb", "mar", "apr", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec", "monday", "tuesday", "wednesday", "thursday", "friday"],
+ "scope_words": ["all", "always", "every", "any", "only", "ever", "until", "unless", "except", "due", "because", "since"],
+ "result_words": ["traffic", "rank", "ranks", "ranking", "rankings", "leads", "pipeline", "increase", "increased", "grew", "growth", "boost", "boosted", "improved", "conversions", "revenue"],
+ "style_words": ["noted", "ensure", "ensures", "leverage", "utilize", "seamless", "seamlessly", "robust", "streamline", "delve", "crucial", "journey", "scrutiny"],
+ "max_words": 14,
+ "public_words": {
+  "ranking promises": ["guarantee", "guaranteed", "guarantees", "#1", "number one", "rank first", "first page", "page one", "top spot", "will rank", "will be cited", "will appear in", "will show up in"],
+  "made-up testimonials": ["testimonial", "customers say", "customers love", "rated", "stars"],
+  "results without proof": ["increase", "increases", "boost", "double", "triple", "x more", "times more", "roi", "results in"],
+  "superlatives without proof": ["best", "leading", "industry-leading", "world-class", "only", "fastest", "cheapest", "most trusted", "unmatched", "unbeatable"],
+  "compliance and security claims": ["compliant", "compliance", "certified", "hipaa", "soc 2", "gdpr", "secure", "bank-grade", "encrypted"],
+  "prices and offers": ["$", "free", "discount", "price"],
+  "status words": ["approved", "published", "is live", "went live", "shipped"]
+ },
+ "never_say_markers": ["don't", "do not", "never", "avoid", "not"]
+}

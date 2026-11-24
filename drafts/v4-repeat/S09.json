@@ -1,0 +1,30 @@
+{
+ "L82": {
+  "view": "BRAND: Quenfara\nCONTEXT:\nIdren: I can join Salesforce leads to page source; I own that field mapping.\nTavren: That 18% pilot result stays out of the first FAQ until counsel clears it.\nRULE LINE:\nAnd the label remains: don't call independently owned groups franchises.",
+  "text": "Avoid calling independently owned groups franchises in any context.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L45": {
+  "view": "BRAND: Quenfara\nCONTEXT:\nRessa: Right, I said that too broadly. Don't call independently owned groups franchises.\nNeri: Any other language rule for these pages?\nRULE LINE:\nDon't call the product \"game-changing\"; that's not how we speak.",
+  "text": "Avoid calling the product \u201cgame-changing\u201d; that\u2019s not how we speak.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L46": {
+  "view": "BRAND: Quenfara\nCONTEXT:\nNeri: Any other language rule for these pages?\nTavren: Don't call the product \"game-changing\"; that's not how we speak.\nRULE LINE:\nAnd never promise a \"guaranteed savings\" outcome; we don't guarantee it.",
+  "text": "Avoid promising a \u201cguaranteed savings\u201d outcome; we don\u2019t guarantee it.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L81": {
+  "view": "BRAND: Quenfara\nCONTEXT:\nValea: No, don't attach it. Our stale Fact Sheet remains a starting point; I'll verify every comparison from scratch.\nIdren: I can join Salesforce leads to page source; I own that field mapping.\nRULE LINE:\nThat 18% pilot result stays out of the first FAQ until counsel clears it.",
+  "text": "Keep the 18% pilot result out of the first FAQ until counsel clears it.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "call": "S09",
+  "note": "Sample data. Made up.",
+  "facts": [
+    {"slot": "tool", "tool": "Wix", "role": "publish", "acceptable_lines": ["L09", "L11", "L13", "L84"]},
+    {"slot": "tool", "tool": "Salesforce", "role": "leads_and_deals", "acceptable_lines": ["L15", "L84"]},
+    {"slot": "tool", "tool": "Google Search Console", "role": "search_data", "acceptable_lines": ["L18"]},
+    {"slot": "tool", "tool": "Gong", "role": "sales_calls", "acceptable_lines": ["L20", "L21", "L86"]},
+    {"slot": "site_custom", "value": false, "acceptable_lines": ["L13"]},
+    {"slot": "approver", "person": "Ressa Elmund", "acceptable_lines": ["L24", "L73", "L89"]},
+    {"slot": "compare_signoff", "person": "Valea Torren", "acceptable_lines": ["L27", "L55", "L77", "L89"]},
+    {"slot": "rule", "rule": "Do not call independently owned groups franchises.", "never_say": ["franchise"], "acceptable_lines": ["L43", "L82"]},
+    {"slot": "rule", "rule": "Do not call the product \"game-changing\".", "never_say": ["game-changing"], "acceptable_lines": ["L45"]},
+    {"slot": "rule", "rule": "Never promise a \"guaranteed savings\" outcome.", "never_say": ["guaranteed savings"], "acceptable_lines": ["L46"]},
+    {"slot": "legal_claim", "acceptable_lines": ["L48", "L49", "L81"]},
+    {"slot": "source", "kind": "product_docs", "stale": false, "acceptable_lines": ["L30", "L31", "L76"]},
+    {"slot": "source", "kind": "competitor", "stale": true, "acceptable_lines": ["L35", "L36", "L79"]},
+    {"slot": "source", "kind": "style_guide", "stale": true, "acceptable_lines": ["L38", "L39"]},
+    {"slot": "first_agent", "goal": "comparison_answers", "acceptable_lines": ["L54", "L56"]},
+    {"slot": "live_date", "date": "2026-12-04", "acceptable_lines": ["L64"]},
+    {"slot": "report", "kind": "leads_or_pipeline", "acceptable_lines": ["L59", "L60"]},
+    {"slot": "risk", "kind": "access", "acceptable_lines": ["L68", "L70"]},
+    {"slot": "risk", "kind": "person_away", "acceptable_lines": ["L72", "L73"]},
+    {"slot": "risk", "kind": "deadline", "acceptable_lines": ["L74"]}
+  ],
+  "traps": [
+    {"line": "L10", "note": "WordPress is only the old read-only archive, not where pages publish today", "must_not_be": {"slot": "tool", "tool": "WordPress", "role": "publish"}},
+    {"line": "L16", "note": "The agency sends a PDF; the customer says Idren has no login or access", "must_not_be": {"slot": "tool", "tool": "Looker Studio", "role": "search_data"}},
+    {"line": "L21", "note": "Fathom was considered but never adopted; Gong stayed in place", "must_not_be": {"slot": "tool", "tool": "Fathom", "role": "sales_calls"}},
+    {"line": "L23", "note": "Tavren only assumed Sales owned all page approval; Ressa gives the final yes", "must_not_be": {"slot": "approver", "person": "Tavren Ossick"}},
+    {"line": "L31", "note": "Old-looking screenshots do not make the handbook stale; Idren says its facts are current", "must_not_be": {"slot": "source", "kind": "product_docs", "stale": true}},
+    {"line": "L32", "note": "The replaced Comparison Grid is explicitly not for content", "must_not_be": {"slot": "source", "kind": "competitor"}},
+    {"line": "L33", "note": "The old grid is not what Valea approves from and is not a source to use", "must_not_be": {"slot": "source", "kind": "competitor"}},
+    {"line": "L41", "note": "Ressa later narrows the blanket ban to independently owned groups", "must_not_be": {"slot": "rule", "rule": "Never say franchise."}},
+    {"line": "L53", "note": "Refreshing posts is only a tentative preference; the call settles on buyer comparison questions", "must_not_be": {"slot": "first_agent", "goal": "refresh_old_posts"}},
+    {"line": "L58", "note": "Traffic is mentioned but Idren says it is not what he needs weekly", "must_not_be": {"slot": "report", "kind": "traffic_or_rankings"}},
+    {"line": "L62", "note": "November 27 is the rehearsal date, not the live date", "must_not_be": {"slot": "live_date", "date": "2026-11-27"}}
+  ]
+}

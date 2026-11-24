@@ -1,0 +1,30 @@
+{
+ "L92": {
+  "view": "BRAND: Tailwick\nCONTEXT:\nNadia: Quick recap. WordPress for the site, Salesforce for leads, Fathom for calls, and rankings come from the agency for now.\nNadia: Ezra's the final yes, Dr. Lindqvist reads anything clinical. First agent refreshes old posts, first one live the 10th.\nRULE LINE:\nThat's it. And pet owners, never pet parents. Put that one in bold.",
+  "text": "Avoid using \"pet parents\" \u2014 use \"pet owners\" and bold it.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L28": {
+  "view": "BRAND: Tailwick\nCONTEXT:\nEzra: And no AI anywhere. Not in headlines, not in the copy, nowhere. People are so tired of it.\nLucinda: Hm. Yes. Mostly.\nRULE LINE:\nOh, and the word easy. Every time someone writes easy or simple, practice managers think it's a toy.",
+  "text": "Avoid using easy or simple \u2014 they sound like toys to practice managers.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L70": {
+  "view": "BRAND: Tailwick\nCONTEXT:\nNadia: Back to the AI rule. Does it apply to everything? Some of your product pages talk about predicting no-shows.\nCallum: We do use machine learning for the no-show predictions. It's kind of the whole point of that feature.\nRULE LINE:\nOkay, fine. No AI in headlines. In the body it's fine, if we explain what it actually does.",
+  "text": "Avoid AI in headlines. Use \u201cAI\u201d in body text with explanation.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L93": {
+  "view": "BRAND: Tailwick\nCONTEXT:\nNadia: Ezra's the final yes, Dr. Lindqvist reads anything clinical. First agent refreshes old posts, first one live the 10th.\nLucinda: That's it. And pet owners, never pet parents. Put that one in bold.\nRULE LINE:\nAnd no AI in headlines.",
+  "text": "Avoid using AI in headlines.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

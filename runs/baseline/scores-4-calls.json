@@ -1,0 +1,886 @@
+{
+ "version": "baseline",
+ "calls": [
+  "P01",
+  "P02",
+  "P03",
+  "P04"
+ ],
+ "total": {
+  "found": 42,
+  "keyed": 65,
+  "made_up": 19,
+  "missed": 17,
+  "right_line": 36,
+  "nic_keyed": 14,
+  "nic_right": 12,
+  "confirms": 0,
+  "maybe_wrong": 0
+ },
+ "per_call": {
+  "P01": {
+   "found": 12,
+   "keyed": 17,
+   "made_up": 6,
+   "missed": 4,
+   "right_line": 9,
+   "nic_keyed": 5,
+   "nic_right": 3,
+   "confirms": 0,
+   "items": [
+    {
+     "slot": "site_custom",
+     "verdict": "found",
+     "value": false,
+     "line": "L05",
+     "right_line": true,
+     "key_lines": [
+      "L05",
+      "L06"
+     ]
+    },
+    {
+     "slot": "approver",
+     "verdict": "made up",
+     "read": "Corinne Haldane",
+     "line": "L63",
+     "key_lines": [
+      "L22",
+      "L23",
+      "L25",
+      "L63"
+     ]
+    },
+    {
+     "slot": "compare_signoff",
+     "verdict": "made up",
+     "read": "Corinne Haldane",
+     "line": "L89",
+     "key_lines": []
+    },
+    {
+     "slot": "source:product_docs",
+     "verdict": "found",
+     "value": false,
+     "line": "L06",
+     "right_line": false,
+     "key_lines": [
+      "L45"
+     ]
+    },
+    {
+     "slot": "source:competitor",
+     "verdict": "found",
+     "value": true,
+     "line": "L47",
+     "right_line": true,
+     "key_lines": [
+      "L47",
+      "L48"
+     ]
+    },
+    {
+     "slot": "source:style_guide",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "first_agent",
+     "verdict": "found",
+     "value": "comparison_answers",
+     "line": "L91",
+     "right_line": false,
+     "key_lines": [
+      "L60",
+      "L61"
+     ]
+    },
+    {
+     "slot": "live_date",
+     "verdict": "found",
+     "value": "2026-12-18",
+     "line": "L91",
+     "right_line": false,
+     "key_lines": [
+      "L66",
+      "L67",
+      "L72"
+     ]
+    },
+    {
+     "slot": "report",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Webflow (publish)",
+     "line": "L05",
+     "right_line": true,
+     "key_lines": [
+      "L05",
+      "L06"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "HubSpot (leads_and_deals)",
+     "line": "L13",
+     "right_line": true,
+     "key_lines": [
+      "L13"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Google Search Console (search_data)",
+     "line": "L16",
+     "right_line": true,
+     "key_lines": [
+      "L16"
+     ]
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L37",
+     "right_line": true,
+     "key_lines": [
+      "L37",
+      "L38",
+      "L74"
+     ],
+     "value": "Call customers growers, never farmers."
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L39",
+     "right_line": true,
+     "key_lines": [
+      "L39"
+     ],
+     "value": "Don't call the sensors smart."
+    },
+    {
+     "slot": "rule",
+     "verdict": "made up",
+     "line": "L72"
+    },
+    {
+     "slot": "risk",
+     "verdict": "wrong value",
+     "read": "person_away",
+     "value": "approval",
+     "line": "L28",
+     "key_lines": [
+      "L27",
+      "L28"
+     ]
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L68",
+     "right_line": true,
+     "key_lines": [
+      "L68"
+     ],
+     "value": "person_away"
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L77"
+    },
+    {
+     "slot": "risk",
+     "verdict": "missed",
+     "key_lines": [
+      "L08",
+      "L09"
+     ],
+     "value": "access"
+    },
+    {
+     "slot": "risk",
+     "verdict": "missed",
+     "key_lines": [
+      "L22"
+     ],
+     "value": "no_owner"
+    },
+    {
+     "slot": "risk",
+     "verdict": "missed",
+     "key_lines": [
+      "L67"
+     ],
+     "value": "deadline"
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "found",
+     "line": "L32",
+     "right_line": true,
+     "key_lines": [
+      "L32"
+     ],
+     "value": null
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "made up",
+     "line": "L34"
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "missed",
+     "key_lines": [
+      "L30"
+     ],
+     "value": null
+    }
+   ],
+   "maybe_wrong": 0
+  },
+  "P02": {
+   "found": 11,
+   "keyed": 17,
+   "made_up": 8,
+   "missed": 3,
+   "right_line": 9,
+   "nic_keyed": 1,
+   "nic_right": 1,
+   "confirms": 0,
+   "items": [
+    {
+     "slot": "site_custom",
+     "verdict": "wrong value",
+     "read": false,
+     "value": true,
+     "line": "L24",
+     "key_lines": [
+      "L20",
+      "L21",
+      "L23"
+     ]
+    },
+    {
+     "slot": "approver",
+     "verdict": "found",
+     "value": "Bettina Lowry",
+     "line": "L86",
+     "right_line": true,
+     "key_lines": [
+      "L09",
+      "L10",
+      "L86"
+     ]
+    },
+    {
+     "slot": "compare_signoff",
+     "verdict": "found",
+     "value": "Tobias Wren",
+     "line": "L51",
+     "right_line": true,
+     "key_lines": [
+      "L48",
+      "L49",
+      "L51"
+     ]
+    },
+    {
+     "slot": "source:style_guide",
+     "verdict": "found",
+     "value": false,
+     "line": "L37",
+     "right_line": true,
+     "key_lines": [
+      "L37",
+      "L39"
+     ]
+    },
+    {
+     "slot": "source:competitor",
+     "verdict": "found",
+     "value": false,
+     "line": "L45",
+     "right_line": true,
+     "key_lines": [
+      "L45"
+     ]
+    },
+    {
+     "slot": "source:product_docs",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "first_agent",
+     "verdict": "found",
+     "value": "new_articles",
+     "line": "L91",
+     "right_line": false,
+     "key_lines": [
+      "L57",
+      "L58"
+     ]
+    },
+    {
+     "slot": "live_date",
+     "verdict": "found",
+     "value": "2026-12-04",
+     "line": "L91",
+     "right_line": false,
+     "key_lines": [
+      "L66",
+      "L69",
+      "L72"
+     ]
+    },
+    {
+     "slot": "report",
+     "verdict": "wrong value",
+     "read": "other",
+     "value": "traffic_or_rankings",
+     "line": "L91",
+     "key_lines": [
+      "L75",
+      "L76",
+      "L78",
+      "L91"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "made up",
+     "read": "Sanity (publish)",
+     "line": "L24"
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "HubSpot (leads_and_deals)",
+     "line": "L29",
+     "right_line": true,
+     "key_lines": [
+      "L29"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "missed",
+     "value": "HubSpot (sales_calls)",
+     "key_lines": [
+      "L30",
+      "L32"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "missed",
+     "value": "Google Analytics (search_data)",
+     "key_lines": [
+      "L34"
+     ]
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L12",
+     "right_line": true,
+     "key_lines": [
+      "L12",
+      "L87",
+      "L88"
+     ],
+     "value": "Write Crumbroute as one word with a lowercase r, never Crumb Route."
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L14",
+     "right_line": true,
+     "key_lines": [
+      "L14"
+     ],
+     "value": "Don't say Crumbroute guarantees allergen compliance; it helps bakeries track allergens."
+    },
+    {
+     "slot": "rule",
+     "verdict": "duplicate",
+     "line": "L87"
+    },
+    {
+     "slot": "rule",
+     "verdict": "duplicate",
+     "line": "L88"
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L04"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L27",
+     "right_line": true,
+     "key_lines": [
+      "L27"
+     ],
+     "value": "access"
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L37"
+    },
+    {
+     "slot": "risk",
+     "verdict": "wrong value",
+     "read": "person_away",
+     "value": "approval",
+     "line": "L64",
+     "key_lines": [
+      "L06",
+      "L62",
+      "L64"
+     ]
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L68",
+     "right_line": true,
+     "key_lines": [
+      "L68"
+     ],
+     "value": "person_away"
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L79"
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L93"
+    },
+    {
+     "slot": "risk",
+     "verdict": "missed",
+     "key_lines": [
+      "L72"
+     ],
+     "value": "deadline"
+    }
+   ],
+   "maybe_wrong": 0
+  },
+  "P03": {
+   "found": 10,
+   "keyed": 17,
+   "made_up": 0,
+   "missed": 7,
+   "right_line": 10,
+   "nic_keyed": 4,
+   "nic_right": 4,
+   "confirms": 0,
+   "items": [
+    {
+     "slot": "site_custom",
+     "verdict": "missed",
+     "state": "not_in_call",
+     "value": false,
+     "maybe_line": null,
+     "key_lines": [
+      "L05"
+     ]
+    },
+    {
+     "slot": "approver",
+     "verdict": "found",
+     "value": "Ezra Pellicano",
+     "line": "L67",
+     "right_line": true,
+     "key_lines": [
+      "L64",
+      "L65",
+      "L67"
+     ]
+    },
+    {
+     "slot": "compare_signoff",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "source:product_docs",
+     "verdict": "found",
+     "value": false,
+     "line": "L36",
+     "right_line": true,
+     "key_lines": [
+      "L36"
+     ]
+    },
+    {
+     "slot": "source:competitor",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "source:style_guide",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "first_agent",
+     "verdict": "found",
+     "value": "refresh_old_posts",
+     "line": "L57",
+     "right_line": true,
+     "key_lines": [
+      "L54",
+      "L55",
+      "L57"
+     ]
+    },
+    {
+     "slot": "live_date",
+     "verdict": "found",
+     "value": "2026-12-10",
+     "line": "L59",
+     "right_line": true,
+     "key_lines": [
+      "L59",
+      "L60"
+     ]
+    },
+    {
+     "slot": "report",
+     "verdict": "found",
+     "value": "traffic_or_rankings",
+     "line": "L75",
+     "right_line": true,
+     "key_lines": [
+      "L74",
+      "L75"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Salesforce (leads_and_deals)",
+     "line": "L09",
+     "right_line": true,
+     "key_lines": [
+      "L09"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Fathom (sales_calls)",
+     "line": "L14",
+     "right_line": true,
+     "key_lines": [
+      "L14"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "missed",
+     "value": "WordPress (publish)",
+     "key_lines": [
+      "L05"
+     ]
+    },
+    {
+     "slot": "rule",
+     "verdict": "missed",
+     "key_lines": [
+      "L25",
+      "L92"
+     ],
+     "value": "Say pet owners, never pet parents."
+    },
+    {
+     "slot": "rule",
+     "verdict": "missed",
+     "key_lines": [
+      "L28",
+      "L29"
+     ],
+     "value": "Don't describe the product as easy or simple."
+    },
+    {
+     "slot": "rule",
+     "verdict": "missed",
+     "key_lines": [
+      "L70",
+      "L71",
+      "L93"
+     ],
+     "value": "Don't use AI in headlines; in body text it is fine if the copy explains what the feature does."
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L10",
+     "right_line": true,
+     "key_lines": [
+      "L10",
+      "L12"
+     ],
+     "value": "access"
+    },
+    {
+     "slot": "risk",
+     "verdict": "duplicate",
+     "line": "L12"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L53",
+     "right_line": true,
+     "key_lines": [
+      "L53"
+     ],
+     "value": "no_owner"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L61",
+     "right_line": true,
+     "key_lines": [
+      "L61"
+     ],
+     "value": "person_away"
+    },
+    {
+     "slot": "risk",
+     "verdict": "missed",
+     "key_lines": [
+      "L22",
+      "L23"
+     ],
+     "value": "approval"
+    },
+    {
+     "slot": "legal_claim",
+     "verdict": "missed",
+     "key_lines": [
+      "L38",
+      "L39"
+     ],
+     "value": null
+    }
+   ],
+   "maybe_wrong": 0
+  },
+  "P04": {
+   "found": 9,
+   "keyed": 14,
+   "made_up": 5,
+   "missed": 3,
+   "right_line": 8,
+   "nic_keyed": 4,
+   "nic_right": 4,
+   "confirms": 0,
+   "items": [
+    {
+     "slot": "site_custom",
+     "verdict": "wrong value",
+     "read": false,
+     "value": true,
+     "line": "L07",
+     "key_lines": [
+      "L05"
+     ]
+    },
+    {
+     "slot": "approver",
+     "verdict": "found",
+     "value": "Henrietta Laszlo",
+     "line": "L83",
+     "right_line": false,
+     "key_lines": [
+      "L19",
+      "L20",
+      "L34",
+      "L35",
+      "L80"
+     ]
+    },
+    {
+     "slot": "compare_signoff",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "source:product_docs",
+     "verdict": "found",
+     "value": true,
+     "line": "L38",
+     "right_line": true,
+     "key_lines": [
+      "L37",
+      "L38"
+     ]
+    },
+    {
+     "slot": "source:competitor",
+     "verdict": "found",
+     "value": false,
+     "line": "L40",
+     "right_line": true,
+     "key_lines": [
+      "L40"
+     ]
+    },
+    {
+     "slot": "source:style_guide",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "first_agent",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "live_date",
+     "verdict": "right not in the call",
+     "key_lines": []
+    },
+    {
+     "slot": "report",
+     "verdict": "found",
+     "value": "leads_or_pipeline",
+     "line": "L71",
+     "right_line": true,
+     "key_lines": [
+      "L69",
+      "L71"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "made up",
+     "read": "Wix (publish)",
+     "line": "L04"
+    },
+    {
+     "slot": "tool",
+     "verdict": "made up",
+     "read": "Webflow (publish)",
+     "line": "L07"
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Close (leads_and_deals)",
+     "line": "L10",
+     "right_line": true,
+     "key_lines": [
+      "L10"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "found",
+     "value": "Ahrefs (search_data)",
+     "line": "L17",
+     "right_line": true,
+     "key_lines": [
+      "L17"
+     ]
+    },
+    {
+     "slot": "tool",
+     "verdict": "missed",
+     "value": "Close (sales_calls)",
+     "key_lines": [
+      "L14",
+      "L15"
+     ]
+    },
+    {
+     "slot": "rule",
+     "verdict": "found",
+     "line": "L26",
+     "right_line": true,
+     "key_lines": [
+      "L26"
+     ],
+     "value": "Never name a school district unless it has agreed in writing."
+    },
+    {
+     "slot": "rule",
+     "verdict": "missed",
+     "key_lines": [
+      "L25",
+      "L75"
+     ],
+     "value": "Say students, never kids, everywhere including headlines and captions."
+    },
+    {
+     "slot": "risk",
+     "verdict": "made up",
+     "line": "L49"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L57",
+     "right_line": true,
+     "key_lines": [
+      "L57"
+     ],
+     "value": "access"
+    },
+    {
+     "slot": "risk",
+     "verdict": "found",
+     "line": "L60",
+     "right_line": true,
+     "key_lines": [
+      "L60",
+      "L62"
+     ],
+     "value": "person_away"
+    },
+    {
+     "slot": "risk",
+     "verdict": "wrong value",
+     "read": "approval",
+     "value": "no_owner",
+     "line": "L67",
+     "key_lines": [
+      "L66",
+      "L67"
+     ]
+    },
+    {
+     "slot": "risk",
+     "verdict": "missed",
+     "key_lines": [
+      "L22",
+      "L23"
+     ],
+     "value": "approval"
+    }
+   ],
+   "maybe_wrong": 0
+  }
+ }
+}

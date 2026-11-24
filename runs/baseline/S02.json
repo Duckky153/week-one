@@ -1,0 +1,160 @@
+{
+  "call": "S02",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L14",
+      "tool": "Google Search Console",
+      "role": "search_data"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L18",
+      "tool": "Close",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L50",
+      "tool": "Drupal",
+      "role": "publish"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L50",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L25",
+      "person": "Renata Vossberg"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L40",
+      "person": "Wendell Okoro"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L29",
+      "rule": "We say patrons, never customers, for the people who use the library.",
+      "never_say": [],
+      "evidence": [
+        "L29"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L31",
+      "rule": "Never say ILS.",
+      "never_say": [
+        "ILS"
+      ],
+      "evidence": [
+        "L31"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L64",
+      "rule": "If we never say it, we don't show up.",
+      "never_say": [],
+      "evidence": [
+        "L64"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L37",
+      "kind": "product_docs",
+      "stale": true
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L42",
+      "kind": "competitor",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L35",
+      "kind": "style_guide",
+      "stale": false
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L48",
+      "goal": "refresh_old_posts"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L55",
+      "date": "2026-12-10"
+    },
+    {
+      "slot": "report",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L11",
+      "kind": "access",
+      "evidence": [
+        "L11"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L37",
+      "kind": "person_away",
+      "evidence": [
+        "L37"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L52",
+      "kind": "no_owner",
+      "evidence": [
+        "L52"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L57",
+      "kind": "person_away",
+      "evidence": [
+        "L57"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L60",
+      "kind": "deadline",
+      "evidence": [
+        "L60"
+      ]
+    }
+  ]
+}

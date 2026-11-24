@@ -1,0 +1,11 @@
+{
+ "id": "evt_0001",
+ "type": "page.approved",
+ "page": {
+  "id": "pg_0001",
+  "path": "/compare/northpane-vs-roadwise",
+  "approved_by": "Renee",
+  "approved_at": "2026-11-20T11:20:00-05:00"
+ },
+ "fetch": "/platform/pages/pg_0001"
+}

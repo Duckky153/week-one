@@ -1,0 +1,99 @@
+# Sample data. Made up.
+# call: S03
+# company: Coilbright (dispatch software for HVAC service companies)
+# date: 2026-11-17
+# attendees:
+#   Ben | Strategist |
+#   Lorne Haskell | Coilbright | Director of Marketing
+#   Kendra Ostrowski | Coilbright | Content Manager
+#   Marisol Duarte | Coilbright | Product Marketing Manager
+
+L01| Ben (Strategist): Hey, can everyone hear me okay? I'm Ben. I'll be working with you on getting live.
+L02| Lorne Haskell (Coilbright, Director of Marketing): Loud and clear. Lorne, I run marketing. Kendra and Marisol are on. That's the whole team, basically.
+L03| Kendra Ostrowski (Coilbright, Content Manager): Hi! Kendra. I write most of what's on the site, and I run the blog.
+L04| Marisol Duarte (Coilbright, Product Marketing Manager): Marisol, product marketing. Positioning, launches, the competitive stuff.
+L05| Ben (Strategist): Great. Let's start with the basics. Where does the website live?
+L06| Kendra Ostrowski (Coilbright, Content Manager): WordPress. The site and the blog are both on WordPress. Every page I publish goes up there.
+L07| Kendra Ostrowski (Coilbright, Content Manager): Although, um, the agency still has the admin login. I'm an editor, not an admin.
+L08| Kendra Ostrowski (Coilbright, Content Manager): So to get you an account I'd have to ask them, and they take days to answer anything.
+L09| Lorne Haskell (Coilbright, Director of Marketing): Days is generous.
+L10| Ben (Strategist): Okay, we'll get that request in early. Where do leads and deals live?
+L11| Lorne Haskell (Coilbright, Director of Marketing): HubSpot. HubSpot is the CRM. Every demo form goes there and sales works it from there.
+L12| Lorne Haskell (Coilbright, Director of Marketing): We're moving to Salesforce next fall, once the sales team doubles. So nothing you need to worry about now.
+L13| Ben (Strategist): Good to know, we'll plan around HubSpot. What about search data? Rankings, search terms?
+L14| Kendra Ostrowski (Coilbright, Content Manager): That's the agency again. They send a rankings PDF every month from, um, whatever tool they use. I've never logged into it.
+L15| Lorne Haskell (Coilbright, Director of Marketing): We're looking at Semrush to bring that in-house. Had a demo last week. Haven't signed anything.
+L16| Ben (Strategist): Could we get into the agency's tool at all?
+L17| Kendra Ostrowski (Coilbright, Content Manager): No idea. I'd have to ask. Probably not, knowing them.
+L18| Ben (Strategist): Okay. And sales calls, are those recorded anywhere?
+L19| Marisol Duarte (Coilbright, Product Marketing Manager): Google Meet. All our demos are on Meet and recorded. The transcripts land in a shared folder.
+L20| Marisol Duarte (Coilbright, Product Marketing Manager): I read through them, like, every Friday. It's where I get half my competitive intel.
+L21| Ben (Strategist): That's really useful for us, let's come back to it. Who gives the final yes before something is published?
+L22| Lorne Haskell (Coilbright, Director of Marketing): Kendra. Kendra's the final word on content.
+L23| Kendra Ostrowski (Coilbright, Content Manager): Yep, I approve everything that goes on the blog.
+L24| Kendra Ostrowski (Coilbright, Content Manager): Well, Joel reads everything too. Joel's our freelance copy editor. Every single page goes past Joel.
+L25| Ben (Strategist): Got it. And when a page talks about a competitor, does anyone else need to see it?
+L26| Marisol Duarte (Coilbright, Product Marketing Manager): Me. Anything that names Ductridge or any other competitor, I sign off. That's not optional.
+L27| Lorne Haskell (Coilbright, Director of Marketing): That came from our CEO, after the thing last spring. Marisol owns competitor claims.
+L28| Marisol Duarte (Coilbright, Product Marketing Manager): And honestly, my sign-off is slow. Plan on two or three days per page, I'm buried in launch stuff.
+L29| Ben (Strategist): Two or three days, noted. Let's talk words. Anything we should always or never say?
+L30| Kendra Ostrowski (Coilbright, Content Manager): Technicians. Never techs. Our customers' people hate being called techs, it sounds like we think they're cheap labor.
+L31| Marisol Duarte (Coilbright, Product Marketing Manager): And never promise same-day service. Our software schedules the job, the contractor shows up. We don't control that part.
+L32| Lorne Haskell (Coilbright, Director of Marketing): Mostly I just want it to be good, you know? Stuff people actually want to read.
+L33| Ben (Strategist): Fair. Is there a style guide or brand doc we should work from?
+L34| Kendra Ostrowski (Coilbright, Content Manager): Not really. It's mostly in my head. And now in your notes.
+L35| Marisol Duarte (Coilbright, Product Marketing Manager): I do have a battlecard on Ductridge. I updated it last month after their release, so it's current.
+L36| Ben (Strategist): Perfect, we'll want that. Okay, the first agent. What would you want it working on first?
+L37| Kendra Ostrowski (Coilbright, Content Manager): New articles. We have nothing on heat pump season, nothing on maintenance agreements. Whole topics we've never written about.
+L38| Lorne Haskell (Coilbright, Director of Marketing): Yeah. New articles. That's the gap.
+L39| Ben (Strategist): Okay, new articles on topics you don't cover yet. Noted. Lorne, what should the regular report show?
+L40| Kendra Ostrowski (Coilbright, Content Manager): Should we put leads in it? Demo requests?
+L41| Lorne Haskell (Coilbright, Director of Marketing): No, sales counts leads in HubSpot already, I don't need it twice. From you I want rankings.
+L42| Lorne Haskell (Coilbright, Director of Marketing): Where we rank for HVAC dispatch software and the twenty terms around it. And organic traffic to the blog.
+L43| Ben (Strategist): Rankings and organic traffic. How often?
+L44| Lorne Haskell (Coilbright, Director of Marketing): Monthly's fine.
+L45| Ben (Strategist): Okay. Timing. When do you want the first page live?
+L46| Lorne Haskell (Coilbright, Director of Marketing): The 4th.
+L47| Kendra Ostrowski (Coilbright, Content Manager): Of December?
+L48| Lorne Haskell (Coilbright, Director of Marketing): Of December. That Friday. First page live by the 4th.
+L49| Marisol Duarte (Coilbright, Product Marketing Manager): Which works, because sales kickoff is the 8th and I want it in the reps' deck. The 4th gives us a little buffer.
+L50| Kendra Ostrowski (Coilbright, Content Manager): Oh, um. I should say. I'm going on leave December 1st. Parental leave. Back in March.
+L51| Lorne Haskell (Coilbright, Director of Marketing): Right. I knew that. I forgot that.
+L52| Kendra Ostrowski (Coilbright, Content Manager): So I won't be here to approve anything around the 4th.
+L53| Lorne Haskell (Coilbright, Director of Marketing): Okay, then the final yes is me. And let's keep it me after Kendra's back, fewer handoffs.
+L54| Kendra Ostrowski (Coilbright, Content Manager): Honestly, fine by me. Lorne's quicker at it than I am.
+L55| Ben (Strategist): So Lorne is the final yes from here on, Marisol signs off competitor claims, Joel copy edits everything. Right?
+L56| Lorne Haskell (Coilbright, Director of Marketing): Right. Me for the final yes.
+L57| Kendra Ostrowski (Coilbright, Content Manager): The bigger thing is the blog itself. Nobody's covering it while I'm out. We haven't hired anyone.
+L58| Lorne Haskell (Coilbright, Director of Marketing): Yeah. That's a gap. We'll deal with it.
+L59| Marisol Duarte (Coilbright, Product Marketing Manager): Can I go back to the first agent thing? Because I disagree a little.
+L60| Lorne Haskell (Coilbright, Director of Marketing): Go.
+L61| Marisol Duarte (Coilbright, Product Marketing Manager): Every single sales call, it's "how are you different from Ductridge?" I hear it in the Meet transcripts every Friday.
+L62| Marisol Duarte (Coilbright, Product Marketing Manager): And when the reps fumble it, we lose the deal. New articles don't fix that.
+L63| Kendra Ostrowski (Coilbright, Content Manager): But we have nothing on heat pumps.
+L64| Marisol Duarte (Coilbright, Product Marketing Manager): And we'll get there. Comparisons first. With kickoff on the 8th, it lines up.
+L65| Lorne Haskell (Coilbright, Director of Marketing): Yeah. Okay. She's right. Change it. First agent does the comparison answers, the questions buyers ask on sales calls.
+L66| Lorne Haskell (Coilbright, Director of Marketing): New articles come after. Sorry, Kendra.
+L67| Kendra Ostrowski (Coilbright, Content Manager): No, it makes sense. I'll be gone anyway.
+L68| Ben (Strategist): So the first agent answers comparison questions on comparison and FAQ pages, and new articles wait. Marisol, that puts every page through you.
+L69| Marisol Duarte (Coilbright, Product Marketing Manager): Yes. Comparison pages first, and every one of them comes through me.
+L70| Ben (Strategist): Good. Let's sort access before we hang up. Kendra, can you ask the agency for a WordPress admin account today?
+L71| Kendra Ostrowski (Coilbright, Content Manager): I'll email them after this. I'll copy Lorne so it doesn't sit.
+L72| Lorne Haskell (Coilbright, Director of Marketing): And if it sits anyway, I'll call them myself.
+L73| Ben (Strategist): And HubSpot?
+L74| Lorne Haskell (Coilbright, Director of Marketing): I'm the HubSpot admin. I can connect it myself.
+L75| Ben (Strategist): And the Meet transcripts, Marisol, that's a shared folder?
+L76| Marisol Duarte (Coilbright, Product Marketing Manager): A shared drive folder, yeah. I'll give you that folder. Just that folder, not the whole drive.
+L77| Lorne Haskell (Coilbright, Director of Marketing): One more for the writing. When we talk about the techs... technicians. Ugh. It's technicians, never techs. Even I slip.
+L78| Kendra Ostrowski (Coilbright, Content Manager): See? Everyone slips.
+L79| Ben (Strategist): The writing won't. Kendra, could you forward the last rankings PDF too, so we have a starting point?
+L80| Kendra Ostrowski (Coilbright, Content Manager): Sure. It's pretty thin, but I'll send it.
+L81| Ben (Strategist): Let me play it back. First agent answers the comparison questions from sales calls, first page live Friday the 4th.
+L82| Ben (Strategist): Lorne approves, Marisol signs off anything about competitors, and the report is rankings and organic traffic every two weeks.
+L83| Lorne Haskell (Coilbright, Director of Marketing): Monthly. Every two weeks only if something's really moving.
+L84| Ben (Strategist): Monthly, sorry. Got it.
+L85| Marisol Duarte (Coilbright, Product Marketing Manager): And I'll send the battlecard today.
+L86| Kendra Ostrowski (Coilbright, Content Manager): And I'll chase the agency before I disappear.
+L87| Lorne Haskell (Coilbright, Director of Marketing): Good. Thanks, Ben.
+L88| Ben (Strategist): Thanks, all. Kendra, good luck with the leave.
+L89| Kendra Ostrowski (Coilbright, Content Manager): Thank you! I'll try to leave things tidy.

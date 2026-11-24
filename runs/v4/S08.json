@@ -1,0 +1,468 @@
+{
+ "call": "S08",
+ "version": "v4",
+ "state": "read",
+ "facts": [
+  {
+   "slot": "approver",
+   "state": "confirm",
+   "maybe_line": "L89",
+   "p": 0.98
+  },
+  {
+   "slot": "compare_signoff",
+   "state": "settled",
+   "person": "Ovela Thyren",
+   "line": "L26"
+  },
+  {
+   "slot": "first_agent",
+   "state": "settled",
+   "goal": "comparison_answers",
+   "line": "L60"
+  },
+  {
+   "slot": "live_date",
+   "state": "settled",
+   "date": "2026-12-04",
+   "line": "L65"
+  },
+  {
+   "slot": "report",
+   "state": "settled",
+   "kind": "leads_or_pipeline",
+   "line": "L90"
+  },
+  {
+   "slot": "site_custom",
+   "state": "settled",
+   "value": false,
+   "line": null
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "state": "settled",
+   "stale": false,
+   "line": "L37"
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "state": "settled",
+   "stale": true,
+   "line": "L40"
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "state": "settled",
+   "stale": false,
+   "line": "L34"
+  },
+  {
+   "slot": "tool",
+   "tool": "Webflow",
+   "role": "publish",
+   "state": "settled",
+   "line": "L10"
+  },
+  {
+   "slot": "tool",
+   "tool": "HubSpot",
+   "role": "leads_and_deals",
+   "state": "settled",
+   "line": "L14"
+  },
+  {
+   "slot": "tool",
+   "tool": "Gong",
+   "role": "sales_calls",
+   "state": "settled",
+   "line": "L16"
+  },
+  {
+   "slot": "tool",
+   "tool": "Google Search Console",
+   "role": "search_data",
+   "state": "settled",
+   "line": "L19"
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L31",
+   "evidence": [
+    "L31"
+   ],
+   "draft": {
+    "text": "Avoid using \u201cgrowers\u201d or \u201cfarmers\u201d even in quotes.",
+    "source": "writer",
+    "held": [
+     "the AI read held it (0.20, needs 0.85)"
+    ],
+    "code_held": false,
+    "grounded": 0.2,
+    "shown": "Actually, don't use \u201cgrowers\u201d even in a quote; don't call them \u201cfarmers,\u201d either.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L32",
+   "evidence": [
+    "L32"
+   ],
+   "draft": {
+    "text": "Avoid describing product as \u201chands-free planning\u201d \u2014 people still set schedules.",
+    "source": "writer",
+    "held": [
+     "a dash"
+    ],
+    "code_held": true,
+    "shown": "Also, don't describe the product as \u201chands-free planning\u201d; people still set schedules.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "approval",
+   "line": "L44",
+   "evidence": [
+    "L44"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "access",
+   "line": "L46",
+   "evidence": [
+    "L46"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "deadline",
+   "line": "L65",
+   "evidence": [
+    "L65"
+   ]
+  },
+  {
+   "slot": "legal_claim",
+   "state": "settled",
+   "line": "L43"
+  },
+  {
+   "slot": "legal_claim",
+   "state": "settled",
+   "line": "L44"
+  }
+ ],
+ "open": [],
+ "maybes": {
+  "maybe_rules": [],
+  "maybe_legal": []
+ },
+ "per_line": {
+  "L02": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L04": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L05": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L07": {
+   "rule": 0.05,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L08": {
+   "rule": 0.11,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L10": {
+   "rule": 0.01,
+   "risk": 0.13,
+   "legal": 0.01
+  },
+  "L11": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.01
+  },
+  "L12": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L14": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.01
+  },
+  "L16": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L18": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.01
+  },
+  "L19": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L21": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L23": {
+   "rule": 0.02,
+   "risk": 0.28,
+   "legal": 0.01
+  },
+  "L24": {
+   "rule": 0.02,
+   "risk": 0.19,
+   "legal": 0.01
+  },
+  "L26": {
+   "rule": 0.08,
+   "risk": 0.53,
+   "legal": 0.02
+  },
+  "L27": {
+   "rule": 0.04,
+   "risk": 0.34,
+   "legal": 0.01
+  },
+  "L28": {
+   "rule": 0.01,
+   "risk": 0.04,
+   "legal": 0.01
+  },
+  "L30": {
+   "rule": 0.99,
+   "risk": 0.03,
+   "legal": 0.01
+  },
+  "L31": {
+   "rule": 0.98,
+   "risk": 0.03,
+   "legal": 0.01
+  },
+  "L32": {
+   "rule": 0.97,
+   "risk": 0.05,
+   "legal": 0.02
+  },
+  "L34": {
+   "rule": 0.03,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L35": {
+   "rule": 0.02,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L37": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.01
+  },
+  "L38": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.02
+  },
+  "L40": {
+   "rule": 0.01,
+   "risk": 0.15,
+   "legal": 0.01
+  },
+  "L41": {
+   "rule": 0.01,
+   "risk": 0.27,
+   "legal": 0.01
+  },
+  "L43": {
+   "rule": 0.09,
+   "risk": 0.57,
+   "legal": 0.98
+  },
+  "L44": {
+   "rule": 0.21,
+   "risk": 0.89,
+   "legal": 0.98
+  },
+  "L46": {
+   "rule": 0.01,
+   "risk": 0.96,
+   "legal": 0.01
+  },
+  "L47": {
+   "rule": 0.01,
+   "risk": 0.52,
+   "legal": 0.01
+  },
+  "L49": {
+   "rule": 0.01,
+   "risk": 0.59,
+   "legal": 0.01
+  },
+  "L51": {
+   "rule": 0.05,
+   "risk": 0.72,
+   "legal": 0.47
+  },
+  "L53": {
+   "rule": 0.04,
+   "risk": 0.57,
+   "legal": 0.68
+  },
+  "L54": {
+   "rule": 0.01,
+   "risk": 0.57,
+   "legal": 0.12
+  },
+  "L57": {
+   "rule": 0.02,
+   "risk": 0.04,
+   "legal": 0.01
+  },
+  "L59": {
+   "rule": 0.1,
+   "risk": 0.06,
+   "legal": 0.01
+  },
+  "L60": {
+   "rule": 0.05,
+   "risk": 0.04,
+   "legal": 0.01
+  },
+  "L61": {
+   "rule": 0.02,
+   "risk": 0.09,
+   "legal": 0.01
+  },
+  "L63": {
+   "rule": 0.01,
+   "risk": 0.1,
+   "legal": 0.01
+  },
+  "L65": {
+   "rule": 0.02,
+   "risk": 0.79,
+   "legal": 0.01
+  },
+  "L66": {
+   "rule": 0.01,
+   "risk": 0.1,
+   "legal": 0.01
+  },
+  "L68": {
+   "rule": 0.02,
+   "risk": 0.71,
+   "legal": 0.01
+  },
+  "L70": {
+   "rule": 0.02,
+   "risk": 0.66,
+   "legal": 0.04
+  },
+  "L72": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.04
+  },
+  "L73": {
+   "rule": 0.02,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L75": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.01
+  },
+  "L76": {
+   "rule": 0.02,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L78": {
+   "rule": 0.01,
+   "risk": 0.43,
+   "legal": 0.01
+  },
+  "L79": {
+   "rule": 0.01,
+   "risk": 0.05,
+   "legal": 0.01
+  },
+  "L81": {
+   "rule": 0.02,
+   "risk": 0.58,
+   "legal": 0.12
+  },
+  "L82": {
+   "rule": 0.04,
+   "risk": 0.32,
+   "legal": 0.01
+  },
+  "L83": {
+   "rule": 0.03,
+   "risk": 0.21,
+   "legal": 0.01
+  },
+  "L84": {
+   "rule": 0.01,
+   "risk": 0.24,
+   "legal": 0.01
+  },
+  "L85": {
+   "rule": 0.01,
+   "risk": 0.02,
+   "legal": 0.01
+  },
+  "L87": {
+   "rule": 0.04,
+   "risk": 0.28,
+   "legal": 0.02
+  },
+  "L89": {
+   "rule": 0.06,
+   "risk": 0.18,
+   "legal": 0.01
+  },
+  "L90": {
+   "rule": 0.01,
+   "risk": 0.1,
+   "legal": 0.01
+  }
+ },
+ "fingerprints": [
+  "be2f077f0f2e7e78",
+  "5cd9fe35f56e12c1"
+ ],
+ "tokens": 67678
+}

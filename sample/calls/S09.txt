@@ -1,0 +1,101 @@
+# Sample data. Made up.
+# call: S09
+# company: Quenfara (production planning software for multi-site independent bakeries)
+# date: 2026-11-18
+# attendees:
+#   Neri | Strategist |
+#   Tavren Ossick | Quenfara | VP of Marketing
+#   Ressa Elmund | Quenfara | Content Lead
+#   Idren Pellick | Quenfara | Marketing Operations Manager
+#   Valea Torren | Quenfara | VP of Sales
+
+L01| Neri (Strategist): Morning, can everybody hear me?
+L02| Tavren Ossick (Quenfara, VP of Marketing): Yes, and my camera isn't cooperating, so let's leave it off.
+L03| Neri (Strategist): Thanks. First meeting together; we'll cover connections, approvals, source material, the first agent, and reporting.
+L04| Tavren Ossick (Quenfara, VP of Marketing): We have about thirty-five minutes, and Valea is trying to join from outside.
+L05| Ressa Elmund (Quenfara, Content Lead): My audio's clear. I have last year's launch deck open, though.
+L06| Neri (Strategist): Before the deck, quick version: what do you sell, and to whom?
+L07| Tavren Ossick (Quenfara, VP of Marketing): Quenfara helps independent bakery groups plan production and ingredient orders across locations.
+L08| Neri (Strategist): Where do new pages on your website go today?
+L09| Ressa Elmund (Quenfara, Content Lead): Wix is where we publish now.
+L10| Idren Pellick (Quenfara, Marketing Operations Manager): I thought the new updates still went into WordPress.
+L11| Ressa Elmund (Quenfara, Content Lead): We stopped publishing there in spring; it's a read-only archive. Wix is current.
+L12| Neri (Strategist): So Wix is a site product, not a custom build?
+L13| Ressa Elmund (Quenfara, Content Lead): Correct. Every public page goes through Wix; nothing is built in-house.
+L14| Neri (Strategist): Who keeps your leads and deals?
+L15| Idren Pellick (Quenfara, Marketing Operations Manager): Salesforce does, for all our bakery-group sales.
+L16| Idren Pellick (Quenfara, Marketing Operations Manager): The agency emails us a Looker Studio PDF; I don't have a login or access.
+L17| Neri (Strategist): Where do you check search and page performance directly?
+L18| Idren Pellick (Quenfara, Marketing Operations Manager): Google Search Console; I look at queries and indexing there weekly.
+L19| Neri (Strategist): And are sales calls recorded in something the team uses?
+L20| Valea Torren (Quenfara, VP of Sales): Sorry, I'm in. Gong has today's sales recordings.
+L21| Valea Torren (Quenfara, VP of Sales): We considered Fathom after the pilot, but never switched; Gong stayed in place.
+L22| Neri (Strategist): Got it. Who gives the final yes before a new page is published?
+L23| Tavren Ossick (Quenfara, VP of Marketing): I figured Sales should own buyer-facing pages, since they're the ones in the calls.
+L24| Ressa Elmund (Quenfara, Content Lead): No, I'm content lead and give final yes on every page before publication.
+L25| Idren Pellick (Quenfara, Marketing Operations Manager): I can check tracking references if a page contains one, but that's a narrow review.
+L26| Neri (Strategist): And claims comparing alternatives: who must sign those off?
+L27| Valea Torren (Quenfara, VP of Sales): I do. If we say another planning system lacks something, I must clear that statement.
+L28| Ressa Elmund (Quenfara, Content Lead): I make sure it fits the page; I don't clear competitor claims.
+L29| Neri (Strategist): What source material should a first draft use?
+L30| Ressa Elmund (Quenfara, Content Lead): Our Notion "Batch Planning Handbook" is current, and writers should use it for feature details.
+L31| Idren Pellick (Quenfara, Marketing Operations Manager): It was updated in October; its screenshots look old, though the facts are current.
+L32| Valea Torren (Quenfara, VP of Sales): Our seller "Comparison Grid" was replaced last year; don't use it for content.
+L33| Valea Torren (Quenfara, VP of Sales): I haven't checked if that old grid was deleted, but it isn't what I approve from.
+L34| Neri (Strategist): Do you have competitor notes we should use instead?
+L35| Valea Torren (Quenfara, VP of Sales): Yes, our "Competitor Fact Sheet" is the source for comparisons, though it is out of date.
+L36| Valea Torren (Quenfara, VP of Sales): It describes two competitors' older workflows, so treat every comparison as unverified.
+L37| Neri (Strategist): What about a style or brand guide?
+L38| Ressa Elmund (Quenfara, Content Lead): Our "Tone and Terms 2024" document is still the guide to draw from, though its examples are dated.
+L39| Ressa Elmund (Quenfara, Content Lead): It has old product names and needs an update before anyone treats those examples as current.
+L40| Neri (Strategist): Give me one writing rule you want enforced while that guide catches up.
+L41| Ressa Elmund (Quenfara, Content Lead): Our first rule was never say "franchise"; these aren't all franchise businesses.
+L42| Tavren Ossick (Quenfara, VP of Marketing): We serve franchise operators too, and the word itself isn't forbidden across the site.
+L43| Ressa Elmund (Quenfara, Content Lead): Right, I said that too broadly. Don't call independently owned groups franchises.
+L44| Neri (Strategist): Any other language rule for these pages?
+L45| Tavren Ossick (Quenfara, VP of Marketing): Don't call the product "game-changing"; that's not how we speak.
+L46| Ressa Elmund (Quenfara, Content Lead): And never promise a "guaranteed savings" outcome; we don't guarantee it.
+L47| Neri (Strategist): Any evidence-based claims that need review before publishing?
+L48| Tavren Ossick (Quenfara, VP of Marketing): A Quenfara pilot measured 18% less ingredient spoilage at one bakery group; counsel must clear it before publication.
+L49| Tavren Ossick (Quenfara, VP of Marketing): It's a measured result, not a promise of what other bakeries will get.
+L50| Ressa Elmund (Quenfara, Content Lead): That's for a later article, not this first comparison FAQ; keep it off the first page.
+L51| Neri (Strategist): What should the first agent produce?
+L52| Neri (Strategist): It could refresh old posts, answer sales-call questions, or draft new topics.
+L53| Tavren Ossick (Quenfara, VP of Marketing): Refreshing sounds useful; our old posts get stale.
+L54| Ressa Elmund (Quenfara, Content Lead): We have to start with questions buyers ask in calls, on comparison and FAQ pages.
+L55| Valea Torren (Quenfara, VP of Sales): Yes, and I'll review only the competitor comparisons on those pages.
+L56| Tavren Ossick (Quenfara, VP of Marketing): Agreed. Make the first agent answer those buyer questions; save post refresh for later.
+L57| Neri (Strategist): A buyer-facing FAQ first, then. What would you want the regular report to show?
+L58| Idren Pellick (Quenfara, Marketing Operations Manager): I saw traffic slip on the old dashboard last month, but that isn't what I need weekly.
+L59| Tavren Ossick (Quenfara, VP of Marketing): Show leads that came from these pages and whether those leads entered pipeline.
+L60| Tavren Ossick (Quenfara, VP of Marketing): For the regular report, leads and pipeline matter; raw traffic is context at most.
+L61| Neri (Strategist): Is there a date you want the first page live by?
+L62| Tavren Ossick (Quenfara, VP of Marketing): We first said Friday the 27th for our rehearsal, but that assumed draft copy was cleared.
+L63| Ressa Elmund (Quenfara, Content Lead): That was the rehearsal date, not a deadline for this page.
+L64| Tavren Ossick (Quenfara, VP of Marketing): Let's target Friday, December 4, for the first FAQ page to be live.
+L65| Tavren Ossick (Quenfara, VP of Marketing): That gives Sales time to use it in the monthly review.
+L66| Neri (Strategist): I have December 4 as the live-by date. Which access can we connect right away?
+L67| Idren Pellick (Quenfara, Marketing Operations Manager): Salesforce access is ready, and I can invite the platform today.
+L68| Idren Pellick (Quenfara, Marketing Operations Manager): Search Console isn't ready; its owner is on leave and only that person can grant access.
+L69| Ressa Elmund (Quenfara, Content Lead): That's why the page will need manual checking until we get access.
+L70| Idren Pellick (Quenfara, Marketing Operations Manager): The invite should arrive sometime next week, but I can't promise the day.
+L71| Neri (Strategist): Is any reviewer going to be away before launch?
+L72| Ressa Elmund (Quenfara, Content Lead): I'll be away November 30 through December 2; I return on the 3rd.
+L73| Ressa Elmund (Quenfara, Content Lead): I still own final approval, and there's no backup authorized to approve while I'm out.
+L74| Tavren Ossick (Quenfara, VP of Marketing): If copy arrives after Ressa leaves on the 30th, she'll have one day to review before December 4.
+L75| Neri (Strategist): What does a practical first draft look like for the FAQ?
+L76| Ressa Elmund (Quenfara, Content Lead): Use bakery groups' common ordering questions and keep product details from that Notion handbook.
+L77| Valea Torren (Quenfara, VP of Sales): For competitor names or claims, send me those lines; don't ask me to approve whole pages.
+L78| Neri (Strategist): Does the old comparison grid need to be attached to the project?
+L79| Valea Torren (Quenfara, VP of Sales): No, don't attach it. Our stale Fact Sheet remains a starting point; I'll verify every comparison from scratch.
+L80| Idren Pellick (Quenfara, Marketing Operations Manager): I can join Salesforce leads to page source; I own that field mapping.
+L81| Tavren Ossick (Quenfara, VP of Marketing): That 18% pilot result stays out of the first FAQ until counsel clears it.
+L82| Ressa Elmund (Quenfara, Content Lead): And the label remains: don't call independently owned groups franchises.
+L83| Neri (Strategist): Did I hear Wix, Salesforce, Gong, and Search Console as today's connections?
+L84| Ressa Elmund (Quenfara, Content Lead): Wix publishes; Salesforce holds leads and deals; those are still right.
+L85| Idren Pellick (Quenfara, Marketing Operations Manager): Search Console is ours; the agency's Looker PDF is a file, not our working login.
+L86| Valea Torren (Quenfara, VP of Sales): Gong is ours today, too. I didn't mean that we dropped it.
+L87| Neri (Strategist): All right. I'll send the first FAQ outline and list the access needed after this.
+L88| Tavren Ossick (Quenfara, VP of Marketing): Send the outline to Ressa and me, and don't put the older comparison grid in it.
+L89| Ressa Elmund (Quenfara, Content Lead): I'll give the final page yes; Valea clears only competitor claims.
+L90| Neri (Strategist): Good, we have the first page, owners, and remaining access gap. Thanks, everyone.

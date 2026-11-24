@@ -1,0 +1,132 @@
+[
+ {
+  "id": "S01-L37",
+  "company": "Northpane",
+  "lines_before": [
+   "Maren: Nobody reads it. I wouldn't load it, it's mostly logos and colors.",
+   "Theo: Fair enough. Then let's get the rules straight from you. What do we have to get right?"
+  ],
+  "line": "Okay, so, our buyers run shops. It's technicians. \"Mechanics\" reads like a corner garage to them.",
+  "drafted_rule": "Use the term \u201ctechnicians\u201d not \u201cmechanics\u201d for buyer audiences."
+ },
+ {
+  "id": "S02-L32",
+  "company": "Stackwren",
+  "lines_before": [
+   "Gwen: The library staff are our customers. Patrons are theirs. Getting that wrong gets us mocked on the listservs.",
+   "Gwen: Also never say ILS. Always catalog. Librarians roll their eyes at ILS."
+  ],
+  "line": "Oh, and the last time an agency put \"disrupt\" on our homepage, three library directors emailed Renata.",
+  "drafted_rule": "Avoid using \u201cdisrupt\u201d on our homepage."
+ },
+ {
+  "id": "S02-L66",
+  "company": "Stackwren",
+  "lines_before": [
+   "Wendell: Buyers search for ILS. Systems librarians literally type \"ILS vendor\" into Google. If we never say it, we don't show up.",
+   "Gwen: Ugh. Okay. Fine. Not in headlines, then. In the body text ILS is okay."
+  ],
+  "line": "Headlines say catalog, the body can say ILS. Done.",
+  "drafted_rule": "Headlines say catalog, the body can say ILS."
+ },
+ {
+  "id": "S03-L77",
+  "company": "Coilbright",
+  "lines_before": [
+   "Ben: And the Meet transcripts, Marisol, that's a shared folder?",
+   "Marisol: A shared drive folder, yeah. I'll give you that folder. Just that folder, not the whole drive."
+  ],
+  "line": "One more for the writing. When we talk about the techs... technicians. Ugh. It's technicians, never techs. Even I slip.",
+  "drafted_rule": "Use technician instead of techs when referring to staff in technical roles."
+ },
+ {
+  "id": "S04-L73",
+  "company": "Lintfield",
+  "lines_before": [
+   "Harriet: Legal for sure. Anything about savings goes to legal and to Gerald before it goes out.",
+   "Ruth: Okay. And the certified point, does that cover security too? Could we describe how you handle data?"
+  ],
+  "line": "Describing what we do is fine. Just never the word certified, like Harriet said.",
+  "drafted_rule": "Avoid using the word certified when describing your services."
+ },
+ {
+  "id": "S08-L31",
+  "company": "Pernlume Systems",
+  "lines_before": [
+   "Lio: What writing rules should we keep in front of us?",
+   "Edda: Call our customers \u201cgreenhouse operators,\u201d not \u201cgrowers.\u201d"
+  ],
+  "line": "Actually, don't use \u201cgrowers\u201d even in a quote; don't call them \u201cfarmers,\u201d either.",
+  "drafted_rule": "Avoid using \u201cgrowers\u201d or \u201cfarmers\u201d even in quotes."
+ },
+ {
+  "id": "S09-L45",
+  "company": "Quenfara",
+  "lines_before": [
+   "Ressa: Right, I said that too broadly. Don't call independently owned groups franchises.",
+   "Neri: Any other language rule for these pages?"
+  ],
+  "line": "Don't call the product \"game-changing\"; that's not how we speak.",
+  "drafted_rule": "Avoid calling the product \u201cgame-changing\u201d; that\u2019s not how we speak."
+ },
+ {
+  "id": "S09-L46",
+  "company": "Quenfara",
+  "lines_before": [
+   "Neri: Any other language rule for these pages?",
+   "Tavren: Don't call the product \"game-changing\"; that's not how we speak."
+  ],
+  "line": "And never promise a \"guaranteed savings\" outcome; we don't guarantee it.",
+  "drafted_rule": "Avoid promising a \u201cguaranteed savings\u201d outcome; we don\u2019t guarantee it."
+ },
+ {
+  "id": "S09-L81",
+  "company": "Quenfara",
+  "lines_before": [
+   "Valea: No, don't attach it. Our stale Fact Sheet remains a starting point; I'll verify every comparison from scratch.",
+   "Idren: I can join Salesforce leads to page source; I own that field mapping."
+  ],
+  "line": "That 18% pilot result stays out of the first FAQ until counsel clears it.",
+  "drafted_rule": "Keep the 18% pilot result out of the first FAQ until counsel clears it."
+ },
+ {
+  "id": "S10-L39",
+  "company": "Ruvathic",
+  "lines_before": [
+   "Ilyra: Our Dock Voice Manual dates from 2022 and is out of date.",
+   "Rethan: It still calls the product a booking engine; that phrase never felt right anyway."
+  ],
+  "line": "Don't call it a booking engine; call it a berth-planning system.",
+  "drafted_rule": "Don't call it a booking engine; call it a berth-planning system."
+ },
+ {
+  "id": "S10-L40",
+  "company": "Ruvathic",
+  "lines_before": [
+   "Rethan: It still calls the product a booking engine; that phrase never felt right anyway.",
+   "Ilyra: Don't call it a booking engine; call it a berth-planning system."
+  ],
+  "line": "And spell harbor without a u; that's how our U.S. customers expect it.",
+  "drafted_rule": "Avoid spelling \"harbor\" with a 'u'."
+ },
+ {
+  "id": "S10-L41",
+  "company": "Ruvathic",
+  "lines_before": [
+   "Ilyra: Don't call it a booking engine; call it a berth-planning system.",
+   "Dovren: And spell harbor without a u; that's how our U.S. customers expect it."
+  ],
+  "line": "Yes, don't promise guaranteed occupancy in public copy.",
+  "drafted_rule": "Don\u2019t promise guaranteed occupancy in public copy."
+ },
+ {
+  "id": "S10-L51",
+  "company": "Ruvathic",
+  "lines_before": [
+   "Iven: Any measured product result or certification claim that legal has to clear first?",
+   "Rethan: Our product study says marinas kept 98% of reserved berths occupied; legal needs raw logs before publication."
+  ],
+  "line": "They have not cleared that result, so keep the number out until they do.",
+  "drafted_rule": "Keep the number out until legal clears it."
+ }
+]

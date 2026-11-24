@@ -1,0 +1,101 @@
+# Sample data. Made up.
+# call: S08
+# company: Pernlume Systems (planning software for commercial greenhouse operators)
+# date: 2026-11-17
+# attendees:
+#   Lio | Strategist |
+#   Edda Serewyn | Pernlume Systems | Director of Content
+#   Ivara Talmere | Pernlume Systems | Marketing Operations Manager
+#   Ovela Thyren | Pernlume Systems | Product Marketing Lead
+#   Pellin Norveth | Pernlume Systems | VP of Marketing
+
+L01| Lio (Strategist): Thanks for making time. I hear a little echo, but we can work with it.
+L02| Pellin Norveth (Pernlume Systems, VP of Marketing): Sorry, that's my room. I think it's gone now.
+L03| Lio (Strategist): Great. Could someone give me the quick version of what Pernlume sells?
+L04| Edda Serewyn (Pernlume Systems, Director of Content): Planning software for commercial greenhouses; operators use it to coordinate crop turns and orders.
+L05| Ovela Thyren (Pernlume Systems, Product Marketing Lead): And labor calendars. The order piece is newer, so people still ask what it covers.
+L06| Lio (Strategist): Got it, coordinating crop turns and orders. Where do labor calendars fit?
+L07| Ovela Thyren (Pernlume Systems, Product Marketing Lead): They're in that workflow too. Our buyers are multi-site greenhouse operations teams, not retail.
+L08| Pellin Norveth (Pernlume Systems, VP of Marketing): We were on WordPress years ago, before the redesign; none of our pages go there now.
+L09| Lio (Strategist): Where do new pages get published today?
+L10| Ovela Thyren (Pernlume Systems, Product Marketing Lead): Webflow. I can edit drafts there, and new pages are published from it.
+L11| Edda Serewyn (Pernlume Systems, Director of Content): Right, our public site is on Webflow now.
+L12| Pellin Norveth (Pernlume Systems, VP of Marketing): Contentful came up in June, but we never signed up.
+L13| Lio (Strategist): And where do you keep leads and deals?
+L14| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): HubSpot has our inbound leads and active deals. That's what we use today.
+L15| Lio (Strategist): What records sales calls for the team?
+L16| Pellin Norveth (Pernlume Systems, VP of Marketing): Gong records them now. We stopped using the old recorder.
+L17| Lio (Strategist): Where do you look for search data?
+L18| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): I can still open Google Analytics with an old login, but nobody checks it.
+L19| Ovela Thyren (Pernlume Systems, Product Marketing Lead): I check Google Search Console for our site on Fridays.
+L20| Lio (Strategist): Is that your regular search view, then?
+L21| Ovela Thyren (Pernlume Systems, Product Marketing Lead): Yes, Google Search Console is the one we use for search data.
+L22| Lio (Strategist): Who gives the final yes before a new page goes live?
+L23| Edda Serewyn (Pernlume Systems, Director of Content): I give final approval to every new customer-facing page before it publishes.
+L24| Ovela Thyren (Pernlume Systems, Product Marketing Lead): Product Marketing checks product statements sometimes, but we aren't the final content owner.
+L25| Lio (Strategist): And who has to sign off on statements comparing another system with yours?
+L26| Ovela Thyren (Pernlume Systems, Product Marketing Lead): I sign off on any comparison between Pernlume and another system.
+L27| Edda Serewyn (Pernlume Systems, Director of Content): Right. I approve the whole page; Ovela clears the comparative statements.
+L28| Pellin Norveth (Pernlume Systems, VP of Marketing): I read some homepage drafts, but I don't approve every page.
+L29| Lio (Strategist): What writing rules should we keep in front of us?
+L30| Edda Serewyn (Pernlume Systems, Director of Content): Call our customers “greenhouse operators,” not “growers.”
+L31| Edda Serewyn (Pernlume Systems, Director of Content): Actually, don't use “growers” even in a quote; don't call them “farmers,” either.
+L32| Ovela Thyren (Pernlume Systems, Product Marketing Lead): Also, don't describe the product as “hands-free planning”; people still set schedules.
+L33| Lio (Strategist): Is there a guide the content should follow?
+L34| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): The Voice and Terms Sheet is our style reference.
+L35| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): We updated it October 20; there hasn't been a terminology change since.
+L36| Lio (Strategist): Any product material that would help ground the first draft?
+L37| Ovela Thyren (Pernlume Systems, Product Marketing Lead): Our Seasonal Workflows Manual explains the product sequence.
+L38| Ovela Thyren (Pernlume Systems, Product Marketing Lead): It was revised October 30, so it matches the current screens.
+L39| Lio (Strategist): And do you have any material about other systems?
+L40| Ovela Thyren (Pernlume Systems, Product Marketing Lead): Our Comparison Grid is the internal competitor sheet.
+L41| Ovela Thyren (Pernlume Systems, Product Marketing Lead): It hasn't been refreshed since spring; two entries are already out of date.
+L42| Lio (Strategist): Anything in that first page that needs a special review?
+L43| Edda Serewyn (Pernlume Systems, Director of Content): Our results brief says customers cut weekly planning time by 28 percent.
+L44| Edda Serewyn (Pernlume Systems, Director of Content): Legal needs to clear that measured claim again before it appears on a public page.
+L45| Lio (Strategist): What permissions are still outstanding?
+L46| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): I can edit Webflow, but its owner hasn't granted publish access; the request is with an admin.
+L47| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): I nudged them yesterday and haven't had a reply.
+L48| Lio (Strategist): Can you prepare work while that is pending?
+L49| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): We can draft, but publishing waits on that access.
+L50| Lio (Strategist): Is there another review step for the measured statement?
+L51| Edda Serewyn (Pernlume Systems, Director of Content): Legal usually needs six business days for measured-result wording; they haven't seen this claim yet.
+L52| Lio (Strategist): Would that put pressure on the date if the first page uses the result?
+L53| Edda Serewyn (Pernlume Systems, Director of Content): Yes, we need that sentence for the first page, so six business days is the critical path.
+L54| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): Our clearance request goes today, but the usual turnaround is six business days.
+L55| Lio (Strategist): What would you want the first agent to tackle?
+L56| Lio (Strategist): Some teams start with broad new articles. Would that help here?
+L57| Pellin Norveth (Pernlume Systems, VP of Marketing): No, another general guide can wait; new articles aren't first.
+L58| Lio (Strategist): Maybe answers for comparison or FAQ pages, using questions from sales calls?
+L59| Edda Serewyn (Pernlume Systems, Director of Content): Yes, answer the questions buyers ask on sales calls on comparison or FAQ pages.
+L60| Ovela Thyren (Pernlume Systems, Product Marketing Lead): That's the first agent: comparison answers, not new articles.
+L61| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): Right, we can look at the repeated questions once the call notes are organized.
+L62| Lio (Strategist): Let's come back to timing. What date is on your launch note?
+L63| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): The November 30 date in my note is only for the staff staging preview.
+L64| Lio (Strategist): And by when should the first public page be live?
+L65| Pellin Norveth (Pernlume Systems, VP of Marketing): It needs to be live by December 4, before our distributor meeting on December 7.
+L66| Edda Serewyn (Pernlume Systems, Director of Content): I first put November 30 on the note, but that is staging; public date stays December 4.
+L67| Lio (Strategist): Is December 4 firm, then?
+L68| Pellin Norveth (Pernlume Systems, VP of Marketing): Yes, one comparison page has to be live by then for the distributor meeting.
+L69| Lio (Strategist): Which page should go first?
+L70| Edda Serewyn (Pernlume Systems, Director of Content): The irrigation-scheduling comparison FAQ, assuming access and legal review land.
+L71| Lio (Strategist): What should the regular report show?
+L72| Pellin Norveth (Pernlume Systems, VP of Marketing): Search traffic rose 18 percent last month; I still look at that chart sometimes.
+L73| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): Show leads that become qualified pipeline and which source they came from.
+L74| Lio (Strategist): So pipeline progression matters more than rankings for that report?
+L75| Pellin Norveth (Pernlume Systems, VP of Marketing): Yes, track lead progression into qualified pipeline. We can see rankings elsewhere.
+L76| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): Monthly is enough, with the lead count by source, not a traffic deck.
+L77| Lio (Strategist): I want to make sure I heard the access piece correctly.
+L78| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): No ETA from the site admin yet; the publish request is still pending.
+L79| Ovela Thyren (Pernlume Systems, Product Marketing Lead): I'll send the current manual and terminology sheet after this.
+L80| Lio (Strategist): Is there another date on the team's side?
+L81| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): We need the legal request moving today to keep that six-day review inside the fourth.
+L82| Edda Serewyn (Pernlume Systems, Director of Content): My page approval doesn't replace Ovela's sign-off on competitor statements.
+L83| Ovela Thyren (Pernlume Systems, Product Marketing Lead): Yes, I own competitor sign-off; I can't approve on Edda's behalf.
+L84| Ivara Talmere (Pernlume Systems, Marketing Operations Manager): The admin controlling Webflow still hasn't answered my message from yesterday.
+L85| Pellin Norveth (Pernlume Systems, VP of Marketing): The weekly search dashboard has impressions too, but that's not the report I want.
+L86| Lio (Strategist): Should the old comparison grid feed the first draft?
+L87| Ovela Thyren (Pernlume Systems, Product Marketing Lead): No, treat the Comparison Grid as stale until I correct it.
+L88| Lio (Strategist): Okay, and the manual and style sheet are the current source material?
+L89| Edda Serewyn (Pernlume Systems, Director of Content): Yes, use the current manual and current Voice and Terms Sheet; I approve every public page.
+L90| Pellin Norveth (Pernlume Systems, VP of Marketing): Then December 4 is the public target, and monthly qualified pipeline is the report.

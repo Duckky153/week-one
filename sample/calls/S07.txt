@@ -1,0 +1,100 @@
+# Sample data. Made up.
+# call: S07
+# company: Plinthpass (ticketing software for small museums)
+# date: 2026-11-24
+# attendees:
+#   Ben | Strategist |
+#   Odile Marchetti | Plinthpass | Co-founder and CEO
+#   Tamsin Okeke | Plinthpass | Marketing Manager
+#   Kwame Sutherland | Plinthpass | Head of Sales
+
+L01| Ben (Strategist): Hi, hi. Can everyone hear me okay? My headset's been acting up all morning.
+L02| Odile Marchetti (Plinthpass, Co-founder and CEO): Loud and clear. Kwame, you're frozen. Oh, no, there you are.
+L03| Kwame Sutherland (Plinthpass, Head of Sales): Sorry, train wifi. I'm coming back from a museum visit in a very small town. I'm here.
+L04| Tamsin Okeke (Plinthpass, Marketing Manager): Hi, Ben. It's just the three of us today. We're a small team.
+L05| Ben (Strategist): That's perfect. Mostly I want to get you set up. Tools, who approves things, your rules, and what the first agent does.
+L06| Odile Marchetti (Plinthpass, Co-founder and CEO): Lovely. Where do you want to start?
+L07| Ben (Strategist): The website, usually. When you publish a new page, where does it go?
+L08| Tamsin Okeke (Plinthpass, Marketing Manager): So we started on Squarespace, back when it was Odile and two volunteers.
+L09| Odile Marchetti (Plinthpass, Co-founder and CEO): Ha. The good old days.
+L10| Tamsin Okeke (Plinthpass, Marketing Manager): But that's long gone. The site now is custom. A freelance developer, Imre, built it for us two years ago. It's our own build.
+L11| Ben (Strategist): Okay. And how does a page actually get onto it today?
+L12| Tamsin Okeke (Plinthpass, Marketing Manager): I send Imre a doc and he puts it up. He's lovely, but he answers email about once a week.
+L13| Tamsin Okeke (Plinthpass, Marketing Manager): And he's the only one with the site login. We don't even have it. So that'll slow things down.
+L14| Odile Marchetti (Plinthpass, Co-founder and CEO): Our board chair keeps telling us to move to Framer so we can do it ourselves. We've looked at it a bit.
+L15| Tamsin Okeke (Plinthpass, Marketing Manager): Looked. Nothing more. Please don't set anything up for Framer.
+L16| Ben (Strategist): Noted, nothing on Framer. Is Imre around this month?
+L17| Tamsin Okeke (Plinthpass, Marketing Manager): Oh. Actually, no, he's away until the 7th. He told me last week. Somewhere with no signal, he said.
+L18| Ben (Strategist): Okay, that matters for timing, let's come back to it. Where do leads and deals live?
+L19| Kwame Sutherland (Plinthpass, Head of Sales): Pipedrive. Every museum we talk to, every deal, it's all in Pipedrive. I basically live in it.
+L20| Ben (Strategist): And site data? Traffic, search?
+L21| Tamsin Okeke (Plinthpass, Marketing Manager): Google Analytics. That's where I look at traffic. I don't really look at search, honestly, I wouldn't know where.
+L22| Ben (Strategist): That's fine, we can help there. Kwame, are your sales calls recorded?
+L23| Kwame Sutherland (Plinthpass, Head of Sales): Yes, there's a recorder that joins my calls. The consultant who set up our phones put it in. I couldn't tell you what it's called.
+L24| Kwame Sutherland (Plinthpass, Head of Sales): We've been looking at Gong, I've had two demos. But it's, you know, not decided.
+L25| Odile Marchetti (Plinthpass, Co-founder and CEO): It's not in this year's budget, Kwame.
+L26| Kwame Sutherland (Plinthpass, Head of Sales): I know, I know.
+L27| Ben (Strategist): Okay. Approvals. Who gives the final yes before a page goes live?
+L28| Odile Marchetti (Plinthpass, Co-founder and CEO): Me. I approve everything that goes on the site.
+L29| Tamsin Okeke (Plinthpass, Marketing Manager): Um. Odile, in October you said you wanted out of that. You said I should own it.
+L30| Odile Marchetti (Plinthpass, Co-founder and CEO): Did I? I did. Yes, okay. You're right.
+L31| Odile Marchetti (Plinthpass, Co-founder and CEO): Tamsin has the final yes. I'd only like to see the pages that talk about accessibility. That's my area.
+L32| Tamsin Okeke (Plinthpass, Marketing Manager): Okay. So it's me. Good, I'd rather know.
+L33| Ben (Strategist): Got it. And accessibility pages also go past Odile. Odile, how quickly do you usually turn things around?
+L34| Odile Marchetti (Plinthpass, Co-founder and CEO): Slowly, if I'm honest. I'm out at museums three days a week. Give me a week on those.
+L35| Ben (Strategist): Fair, we'll plan for it. Brand rules, then. Anything we should always or never do?
+L36| Kwame Sutherland (Plinthpass, Head of Sales): The museums are partner museums. Always. Never clients. They really don't like being called clients.
+L37| Tamsin Okeke (Plinthpass, Marketing Manager): That's the big one, yeah.
+L38| Odile Marchetti (Plinthpass, Co-founder and CEO): And please never say we're PCI certified. Our payment processor is. We're not, and someone wrote that once. Our lawyer was not happy.
+L39| Ben (Strategist): Good to know. Is there a brand guide or a style doc?
+L40| Tamsin Okeke (Plinthpass, Marketing Manager): There's a brand book from the 2022 rebrand. Nobody's opened it since, honestly.
+L41| Tamsin Okeke (Plinthpass, Marketing Manager): And it's out of date anyway. It still has the old logo and the old tagline.
+L42| Ben (Strategist): Understood. What about product docs? Anything we should draw on?
+L43| Kwame Sutherland (Plinthpass, Head of Sales): The help center. It could be better, honestly, it's a bit thin. But what's in there is right.
+L44| Ben (Strategist): Good. Any competitor material, comparison sheets, anything like that?
+L45| Kwame Sutherland (Plinthpass, Head of Sales): Not really. I know who we're up against, but nothing's written down.
+L46| Ben (Strategist): Okay. So, the first agent. Some teams start by following news in their industry and drafting posts on it.
+L47| Tamsin Okeke (Plinthpass, Marketing Manager): Oh, I'd love that. Museum funding news, grant deadlines, that sort of thing. Our museums follow that closely.
+L48| Odile Marchetti (Plinthpass, Co-founder and CEO): Yes, let's do the news one. That fits us.
+L49| Ben (Strategist): Okay, news to start. Tamsin, the blog lives on the custom site too?
+L50| Tamsin Okeke (Plinthpass, Marketing Manager): Yes. Though, um, the blog's been dead since our writer left in the spring. Nobody really owns it now.
+L51| Odile Marchetti (Plinthpass, Co-founder and CEO): That's partly why we signed with you, to be fair.
+L52| Kwame Sutherland (Plinthpass, Head of Sales): Can I go back to the news thing for a second?
+L53| Kwame Sutherland (Plinthpass, Head of Sales): We have nothing on our site about timed entry. Or selling memberships online. Or running a free day. That's what museums look up.
+L54| Kwame Sutherland (Plinthpass, Head of Sales): News is nice, but it's stale in a week. Pages like that would keep working for years.
+L55| Tamsin Okeke (Plinthpass, Marketing Manager): Hm. He's right, actually. We don't have a single page on timed entry. That's a bit embarrassing.
+L56| Odile Marchetti (Plinthpass, Co-founder and CEO): So we switch?
+L57| Tamsin Okeke (Plinthpass, Marketing Manager): Let's switch. The first agent writes new articles on the topics we've never covered. News can come later.
+L58| Odile Marchetti (Plinthpass, Co-founder and CEO): Fine by me. New articles first.
+L59| Ben (Strategist): Great. Timing, then. When would you like the first one live?
+L60| Tamsin Okeke (Plinthpass, Marketing Manager): Could we have one up by the 10th? That's a Thursday, I think.
+L61| Odile Marchetti (Plinthpass, Co-founder and CEO): The 10th works for me.
+L62| Ben (Strategist): With Imre back on the 7th, that gives him a few days, if the draft's already approved when he's back.
+L63| Tamsin Okeke (Plinthpass, Marketing Manager): I'll email him today so it's sitting there waiting for him.
+L64| Ben (Strategist): And if the first one's about accessibility, Odile sees it too. Maybe start with something else.
+L65| Odile Marchetti (Plinthpass, Co-founder and CEO): Ha. Yes. Do timed entry. I don't need to see that one.
+L66| Ben (Strategist): Perfect. Now, the report. What would you like to see each week?
+L67| Odile Marchetti (Plinthpass, Co-founder and CEO): Traffic, I suppose? That's what reports have, isn't it?
+L68| Tamsin Okeke (Plinthpass, Marketing Manager): I can see traffic in Google Analytics myself. What I need is a list. What went live, what's waiting, and who it's waiting on.
+L69| Tamsin Okeke (Plinthpass, Marketing Manager): Because right now things vanish into Imre's inbox and I only find out when I chase.
+L70| Odile Marchetti (Plinthpass, Co-founder and CEO): Fair enough. Do that, then. The list.
+L71| Ben (Strategist): Got it. A weekly list of what's live, what's stuck, and who it's stuck with.
+L72| Kwame Sutherland (Plinthpass, Head of Sales): Sorry, going into a tunnel. If I drop, assume I'm agreeing with everything.
+L73| Ben (Strategist): Ha. Noted. Tamsin, can you add us to Google Analytics?
+L74| Tamsin Okeke (Plinthpass, Marketing Manager): Yes, I'm the admin there. I'll add you this afternoon.
+L75| Ben (Strategist): And Pipedrive, Kwame?
+L76| Odile Marchetti (Plinthpass, Co-founder and CEO): He's gone. I'll ask him to add you to Pipedrive when he's back.
+L77| Ben (Strategist): Thanks. On the site, since only Imre has the login, are you okay with us sending approved drafts to him directly?
+L78| Tamsin Okeke (Plinthpass, Marketing Manager): Yes, but copy me. Always copy me. I'm the final yes now, apparently.
+L79| Odile Marchetti (Plinthpass, Co-founder and CEO): You are. Officially.
+L80| Ben (Strategist): Great. And the brand book, should we use it at all?
+L81| Tamsin Okeke (Plinthpass, Marketing Manager): Skim it if you like. But it's old, like I said. I wouldn't trust much of it.
+L82| Kwame Sutherland (Plinthpass, Head of Sales): Okay, I'm back. Did I miss anything?
+L83| Odile Marchetti (Plinthpass, Co-founder and CEO): Nothing you'd argue with. Add Ben to Pipedrive, please.
+L84| Kwame Sutherland (Plinthpass, Head of Sales): Will do. Tonight, when I'm home.
+L85| Ben (Strategist): Thanks. And we'll leave call recordings out for now, since the recorder's a mystery and Gong isn't decided.
+L86| Kwame Sutherland (Plinthpass, Head of Sales): Yeah, the recorder thing, I'll find out what it's called. No promises.
+L87| Ben (Strategist): No worries. So, first article by the 10th on timed entry, Tamsin approves, and accessibility pieces go to Odile too.
+L88| Tamsin Okeke (Plinthpass, Marketing Manager): And I email Imre today. That's on me.
+L89| Odile Marchetti (Plinthpass, Co-founder and CEO): Good. Thank you, Ben, this was useful.
+L90| Ben (Strategist): Thanks, all. Talk soon.

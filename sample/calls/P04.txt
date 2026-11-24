@@ -1,0 +1,97 @@
+# Sample data. Made up.
+# call: P04
+# company: Routemoor (route planning software for school bus operators, sold to contractors and district transportation teams)
+# date: 2026-11-18
+# attendees:
+#   Gus | Strategist |
+#   Jonah Whitlock | Routemoor | Content Marketing Lead
+#   Tamsin Okoro | Routemoor | Marketing Operations Specialist
+#   Niall Fennimore | Routemoor | Lead Developer
+#   Henrietta Laszlo | Routemoor | CMO
+
+L01| Gus (Strategist): Hey everyone, Gus here. Thanks for the time. Is this everybody, or are we waiting on someone?
+L02| Jonah Whitlock (Routemoor, Content Marketing Lead): Our CMO's joining late. She's on with a district, should be ten minutes or so. We can start.
+L03| Gus (Strategist): Great. Let's start with the website, then. Where do new pages go today?
+L04| Tamsin Okoro (Routemoor, Marketing Operations Specialist): So when we started, it was all on Wix. Like, years ago.
+L05| Niall Fennimore (Routemoor, Lead Developer): That's long gone. The site's a custom build now. My team built it in-house, it's ours.
+L06| Jonah Whitlock (Routemoor, Content Marketing Lead): Yeah, it's way faster than the Wix days. Not that the bar was high.
+L07| Niall Fennimore (Routemoor, Lead Developer): Our CTO keeps saying we should move it to Webflow so marketing can edit pages themselves. Nothing's happened, though.
+L08| Jonah Whitlock (Routemoor, Content Marketing Lead): He says that every quarter.
+L09| Gus (Strategist): Ha. Okay. So for now, everything goes into your custom site. Leads and deals, where do those live?
+L10| Tamsin Okoro (Routemoor, Marketing Operations Specialist): Close. Sales lives in Close. Leads, deals, the whole pipeline.
+L11| Jonah Whitlock (Routemoor, Content Marketing Lead): Since, what, two years ago?
+L12| Tamsin Okoro (Routemoor, Marketing Operations Specialist): Last year. We moved off Pipedrive last spring, when we switched. Nobody misses it.
+L13| Gus (Strategist): And sales calls, are those recorded anywhere?
+L14| Tamsin Okoro (Routemoor, Marketing Operations Specialist): Also Close. The reps call from inside Close and it records every call. So it does both, really.
+L15| Jonah Whitlock (Routemoor, Content Marketing Lead): I listen to those when I need to know what transportation directors actually ask. Close is basically my research library.
+L16| Gus (Strategist): Nice. And search data, what do you look at?
+L17| Jonah Whitlock (Routemoor, Content Marketing Lead): Ahrefs. I'm in Ahrefs most days. Keywords, which pages rank, who links to us.
+L18| Gus (Strategist): Great. And who gives the final yes on a page before it goes live?
+L19| Jonah Whitlock (Routemoor, Content Marketing Lead): Our CMO. Every page, final yes, no exceptions.
+L20| Tamsin Okoro (Routemoor, Marketing Operations Specialist): Yeah, the CMO signs off on everything that goes on the site.
+L21| Gus (Strategist): Is there anyone else who reviews certain pages?
+L22| Jonah Whitlock (Routemoor, Content Marketing Lead): Anything about student safety goes to our compliance lead too. Seat belts, stop-arm cameras, that kind of thing.
+L23| Jonah Whitlock (Routemoor, Content Marketing Lead): She's careful, which is good, but she's slow. A week is fast for her.
+L24| Gus (Strategist): Good to know. Let's talk brand. Any rules the writing should follow?
+L25| Jonah Whitlock (Routemoor, Content Marketing Lead): We say students. Never kids. Districts hate kids in vendor copy, it sounds like a daycare.
+L26| Tamsin Okoro (Routemoor, Marketing Operations Specialist): And never name a district unless they've said yes in writing. Some of our contracts don't allow it.
+L27| Gus (Strategist): Students, not kids, and no district names without written permission.
+L28| Jonah Whitlock (Routemoor, Content Marketing Lead): Right.
+L29| Gus (Strategist): Anything on tone?
+L30| Jonah Whitlock (Routemoor, Content Marketing Lead): Honestly, my only real ask is that it's great. Stuff people actually finish reading.
+L31| Gus (Strategist): Fair enough. Is there a style guide or a brand guide we should use?
+L32| Tamsin Okoro (Routemoor, Marketing Operations Specialist): No. Nothing written down about writing, anyway.
+L33| Henrietta Laszlo (Routemoor, CMO): Hi, sorry. District call ran long. They always do. Where are we?
+L34| Jonah Whitlock (Routemoor, Content Marketing Lead): Tools and brand stuff. I already told him you're the final yes.
+L35| Henrietta Laszlo (Routemoor, CMO): Good. Yes. Nothing goes up without me seeing it.
+L36| Gus (Strategist): Welcome. We were just getting into what the content should draw on. What do you have for the product itself?
+L37| Jonah Whitlock (Routemoor, Content Marketing Lead): The help docs. But they're from before the 4.0 release in April. Half the screenshots are wrong, the routing screens all changed.
+L38| Niall Fennimore (Routemoor, Lead Developer): They're really out of date. We keep meaning to redo them.
+L39| Gus (Strategist): Okay, so we use them carefully and flag anything that looks old. And competitor material?
+L40| Tamsin Okoro (Routemoor, Marketing Operations Specialist): Sales has a battlecard. It could be better, honestly, but it's current. They update it every quarter.
+L41| Gus (Strategist): Great. Now, the first agent. What would help most?
+L42| Jonah Whitlock (Routemoor, Content Marketing Lead): For me, new articles. We have nothing on what directors search for. Bell time changes, driver shortages, field trip routing.
+L43| Niall Fennimore (Routemoor, Lead Developer): Can I push back? There's no point writing new stuff if search engines can't find half our pages.
+L44| Niall Fennimore (Routemoor, Lead Developer): When we rebuilt the site we broke a lot of old links. Ahrefs shows hundreds of errors. Fixing that should come first.
+L45| Gus (Strategist): So one option is to start with an agent that fixes the technical problems that stop pages being found. New articles after.
+L46| Jonah Whitlock (Routemoor, Content Marketing Lead): I mean, I get it. But nobody's reading our site because there's nothing to read.
+L47| Henrietta Laszlo (Routemoor, CMO): Okay. I don't want to pick today. Niall, can you send me that error report?
+L48| Niall Fennimore (Routemoor, Lead Developer): Yeah, I'll send it today.
+L49| Henrietta Laszlo (Routemoor, CMO): Then let's decide next week. I want to see how bad it actually is first.
+L50| Gus (Strategist): Totally fine. I'll bring a short write-up of both options so it's a quick call.
+L51| Gus (Strategist): Related, when do you want the first page live?
+L52| Henrietta Laszlo (Routemoor, CMO): I'm not giving you a date until we know what the first thing is. Let's do that next week too.
+L53| Jonah Whitlock (Routemoor, Content Marketing Lead): Can we at least say before back-to-school? That's when districts buy.
+L54| Henrietta Laszlo (Routemoor, CMO): Back-to-school is August, Jonah. That's not a date, that's a season.
+L55| Jonah Whitlock (Routemoor, Content Marketing Lead): Fine. Fine.
+L56| Gus (Strategist): Okay, next week for both. Let's talk access, since that'll take a while either way.
+L57| Niall Fennimore (Routemoor, Lead Developer): Right. To publish into our site, you'd go through our vendor security review. Every outside tool does. Three weeks, minimum.
+L58| Gus (Strategist): Can we start that this week, even before the first agent is picked?
+L59| Niall Fennimore (Routemoor, Lead Developer): Sure. I'll send you the questionnaire. It's long.
+L60| Niall Fennimore (Routemoor, Lead Developer): And heads up, I'm out December 7th through the 18th. If the review needs me for anything, it waits.
+L61| Tamsin Okoro (Routemoor, Marketing Operations Specialist): Can someone else on your team cover?
+L62| Niall Fennimore (Routemoor, Lead Developer): Not really. I'm the only one who knows the deploy setup.
+L63| Henrietta Laszlo (Routemoor, CMO): Also, eventually we're redoing the whole site again with an agency. But that's late 2027, so ignore it for now.
+L64| Niall Fennimore (Routemoor, Lead Developer): Please ignore it. I'm begging.
+L65| Gus (Strategist): Ha. Noted. Who owns SEO day to day?
+L66| Jonah Whitlock (Routemoor, Content Marketing Lead): Honestly, nobody. The agency did it, and we let them go in September. It's kind of been floating.
+L67| Tamsin Okoro (Routemoor, Marketing Operations Specialist): I check Ahrefs sometimes, but I wouldn't say I own it.
+L68| Gus (Strategist): Okay, good to know. Let's do the report. What should it show?
+L69| Henrietta Laszlo (Routemoor, CMO): Demo requests. That's what the board asks me every month. How many demos came from the site.
+L70| Jonah Whitlock (Routemoor, Content Marketing Lead): Rankings would be nice too.
+L71| Henrietta Laszlo (Routemoor, CMO): Sure, rankings in the back. But the report is demos. Demo requests from the site, top of the page.
+L72| Gus (Strategist): Got it. Demo requests first, rankings as a supporting section.
+L73| Henrietta Laszlo (Routemoor, CMO): Yes.
+L74| Gus (Strategist): Back to brand for a second. Jonah, the students thing, does that apply to headlines too?
+L75| Jonah Whitlock (Routemoor, Content Marketing Lead): Everywhere. Students, never kids. Headlines, body, image captions.
+L76| Henrietta Laszlo (Routemoor, CMO): I've had a superintendent call that out on a competitor's site. It stuck with me.
+L77| Gus (Strategist): Got it. And district names, is there a list of who's said yes?
+L78| Tamsin Okoro (Routemoor, Marketing Operations Specialist): I have a spreadsheet. It's like eight districts. I'll share it after this.
+L79| Gus (Strategist): Perfect. Last thing, how do you want drafts sent?
+L80| Jonah Whitlock (Routemoor, Content Marketing Lead): Google Docs, and tag me. I'll get them in front of our CMO.
+L81| Gus (Strategist): Quick playback. Custom site, Niall's team deploys. Close for leads and call recordings, Ahrefs for search.
+L82| Gus (Strategist): Your CMO gives the final yes, compliance reads safety pages. First agent and date get decided next week.
+L83| Henrietta Laszlo (Routemoor, CMO): That's right. Send me the write-up Monday and I'll decide by Wednesday.
+L84| Niall Fennimore (Routemoor, Lead Developer): And I'll send the security questionnaire right after this.
+L85| Gus (Strategist): Great. Thanks, everyone.
+L86| Jonah Whitlock (Routemoor, Content Marketing Lead): Thanks, Gus.

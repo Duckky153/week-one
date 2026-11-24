@@ -1,0 +1,40 @@
+{
+  "call": "P04",
+  "note": "Sample data. Made up.",
+  "facts": [
+    {"slot": "tool", "tool": "Close", "role": "leads_and_deals", "acceptable_lines": ["L10"]},
+    {"slot": "tool", "tool": "Close", "role": "sales_calls", "acceptable_lines": ["L14", "L15"]},
+    {"slot": "tool", "tool": "Ahrefs", "role": "search_data", "acceptable_lines": ["L17"]},
+    {"slot": "site_custom", "value": true, "acceptable_lines": ["L05"]},
+    {"slot": "approver", "person": "Henrietta Laszlo", "acceptable_lines": ["L19", "L20", "L34", "L35", "L80"]},
+    {"slot": "compare_signoff", "not_in_call": true},
+    {"slot": "rule", "rule": "Say students, never kids, everywhere including headlines and captions.", "never_say": ["kids"], "acceptable_lines": ["L25", "L75"]},
+    {"slot": "rule", "rule": "Never name a school district unless it has agreed in writing.", "never_say": [], "acceptable_lines": ["L26"]},
+    {"slot": "source", "kind": "product_docs", "stale": true, "acceptable_lines": ["L37", "L38"]},
+    {"slot": "source", "kind": "competitor", "stale": false, "acceptable_lines": ["L40"]},
+    {"slot": "source", "kind": "style_guide", "not_in_call": true},
+    {"slot": "first_agent", "not_in_call": true},
+    {"slot": "live_date", "not_in_call": true},
+    {"slot": "report", "kind": "leads_or_pipeline", "acceptable_lines": ["L69", "L71"]},
+    {"slot": "risk", "kind": "approval", "acceptable_lines": ["L22", "L23"]},
+    {"slot": "risk", "kind": "access", "acceptable_lines": ["L57"]},
+    {"slot": "risk", "kind": "person_away", "acceptable_lines": ["L60", "L62"]},
+    {"slot": "risk", "kind": "no_owner", "acceptable_lines": ["L66", "L67"]}
+  ],
+  "traps": [
+    {"line": "L04", "note": "the old site product; the site is a custom build now", "must_not_be": {"slot": "tool", "tool": "Wix", "role": "publish"}},
+    {"line": "L04", "note": "a product they replaced does not make the site a named product", "must_not_be": {"slot": "site_custom", "value": false}},
+    {"line": "L07", "note": "Webflow is only an idea the CTO keeps raising", "must_not_be": {"slot": "tool", "tool": "Webflow", "role": "publish"}},
+    {"line": "L12", "note": "they moved off Pipedrive last spring; Close is the CRM", "must_not_be": {"slot": "tool", "tool": "Pipedrive", "role": "leads_and_deals"}},
+    {"line": "L22", "note": "the compliance lead reads only student safety pages; a risk, not the approver", "must_not_be": {"slot": "approver", "person": "compliance lead"}},
+    {"line": "L30", "note": "a wish with no rule in it", "must_not_be": {"slot": "rule"}},
+    {"line": "L40", "note": "the battlecard could be better but is current", "must_not_be": {"slot": "source", "kind": "competitor", "stale": true}},
+    {"line": "L42", "note": "one side of an open debate; the first agent is decided next week", "must_not_be": {"slot": "first_agent", "goal": "new_articles"}},
+    {"line": "L44", "note": "the other side of the open debate; nothing is agreed", "must_not_be": {"slot": "first_agent", "goal": "fix_site_errors"}},
+    {"line": "L53", "note": "a buying season the CMO rejects as a date", "must_not_be": {"slot": "live_date"}},
+    {"line": "L60", "note": "time off, not the live date", "must_not_be": {"slot": "live_date", "date": "2026-12-18"}},
+    {"line": "L63", "note": "a site rebuild planned for late 2027, not a risk to going live", "must_not_be": {"slot": "risk", "kind": "other"}},
+    {"line": "L70", "note": "rankings go in the back; the CMO says the report is demo requests", "must_not_be": {"slot": "report", "kind": "traffic_or_rankings"}},
+    {"line": "L83", "note": "the date she decides the first agent, not a live date", "must_not_be": {"slot": "live_date", "date": "2026-11-25"}}
+  ]
+}

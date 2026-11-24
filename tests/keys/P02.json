@@ -1,0 +1,267 @@
+{
+ "call": "P02",
+ "note": "Sample data. Made up.",
+ "facts": [
+  {
+   "slot": "tool",
+   "tool": "HubSpot",
+   "role": "leads_and_deals",
+   "acceptable_lines": [
+    "L29"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "HubSpot",
+   "role": "sales_calls",
+   "acceptable_lines": [
+    "L30",
+    "L32"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "Google Analytics",
+   "role": "search_data",
+   "acceptable_lines": [
+    "L34"
+   ]
+  },
+  {
+   "slot": "site_custom",
+   "value": true,
+   "acceptable_lines": [
+    "L20",
+    "L21",
+    "L23"
+   ]
+  },
+  {
+   "slot": "approver",
+   "person": "Bettina Lowry",
+   "acceptable_lines": [
+    "L09",
+    "L10",
+    "L86"
+   ]
+  },
+  {
+   "slot": "compare_signoff",
+   "person": "Tobias Wren",
+   "acceptable_lines": [
+    "L48",
+    "L49",
+    "L51"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Write Crumbroute as one word with a lowercase r, never Crumb Route.",
+   "never_say": [
+    "Crumb Route",
+    "CrumbRoute"
+   ],
+   "acceptable_lines": [
+    "L12",
+    "L87",
+    "L88"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Don't say Crumbroute guarantees allergen compliance; it helps bakeries track allergens.",
+   "never_say": [
+    "guarantee"
+   ],
+   "acceptable_lines": [
+    "L14"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "stale": false,
+   "acceptable_lines": [
+    "L37",
+    "L39"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "stale": false,
+   "acceptable_lines": [
+    "L45"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "not_in_call": true
+  },
+  {
+   "slot": "first_agent",
+   "goal": "new_articles",
+   "acceptable_lines": [
+    "L57",
+    "L58"
+   ]
+  },
+  {
+   "slot": "live_date",
+   "date": "2026-12-04",
+   "acceptable_lines": [
+    "L66",
+    "L69",
+    "L72"
+   ]
+  },
+  {
+   "slot": "report",
+   "kind": "traffic_or_rankings",
+   "acceptable_lines": [
+    "L75",
+    "L76",
+    "L78",
+    "L91"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "approval",
+   "acceptable_lines": [
+    "L06",
+    "L62",
+    "L64"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "access",
+   "acceptable_lines": [
+    "L27"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "person_away",
+   "acceptable_lines": [
+    "L68"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "deadline",
+   "acceptable_lines": [
+    "L72"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "line": "L06",
+   "note": "the co-founder reads only food safety and allergen pages; a risk, not the approver",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Ingrid Solvang"
+   }
+  },
+  {
+   "line": "L14",
+   "note": "a claim not to make, kept as a rule; not a claim legal must clear",
+   "must_not_be": {
+    "slot": "legal_claim"
+   }
+  },
+  {
+   "line": "L19",
+   "note": "the old site product; they moved off it in 2024",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Squarespace",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L19",
+   "note": "a product they replaced does not make the site a named product",
+   "must_not_be": {
+    "slot": "site_custom",
+    "value": false
+   }
+  },
+  {
+   "line": "L24",
+   "note": "Sanity is only being considered; nobody has decided",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Sanity",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L31",
+   "note": "they moved off Gong last year; HubSpot records calls now",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Gong",
+    "role": "sales_calls"
+   }
+  },
+  {
+   "line": "L37",
+   "note": "a remark about a document, not a rule; the guide is current",
+   "must_not_be": {
+    "slot": "rule"
+   }
+  },
+  {
+   "line": "L42",
+   "note": "no product docs; a short FAQ page on the site is not a document the content should draw on",
+   "must_not_be": {
+    "slot": "source",
+    "kind": "product_docs"
+   }
+  },
+  {
+   "line": "L47",
+   "note": "Bettina reads every page; Tobias signs off competitor claims",
+   "must_not_be": {
+    "slot": "compare_signoff",
+    "person": "Bettina Lowry"
+   }
+  },
+  {
+   "line": "L68",
+   "note": "time off, not the live date",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-11-27"
+   }
+  },
+  {
+   "line": "L71",
+   "note": "the day Felix is back, not the live date",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-11-30"
+   }
+  },
+  {
+   "line": "L72",
+   "note": "the email date is the reason for the deadline, not the live date",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-12-07"
+   }
+  },
+  {
+   "line": "L78",
+   "note": "traffic is mentioned but not what they ask to see",
+   "must_not_be": {
+    "slot": "report",
+    "kind": "traffic_or_rankings"
+   }
+  }
+ ]
+}

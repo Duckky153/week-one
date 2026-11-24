@@ -1,0 +1,23 @@
+{
+ "L37": {
+  "view": "BRAND: Northpane\nCONTEXT:\nMaren: Nobody reads it. I wouldn't load it, it's mostly logos and colors.\nTheo: Fair enough. Then let's get the rules straight from you. What do we have to get right?\nRULE LINE:\nOkay, so, our buyers run shops. It's technicians. \"Mechanics\" reads like a corner garage to them.",
+  "text": "Use the term \u201ctechnicians\u201d not \u201cmechanics\u201d for buyer audiences.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L38": {
+  "view": "BRAND: Northpane\nCONTEXT:\nTheo: Fair enough. Then let's get the rules straight from you. What do we have to get right?\nWes: Okay, so, our buyers run shops. It's technicians. \"Mechanics\" reads like a corner garage to them.\nRULE LINE:\nAnd it's Northpane, one word, small p. People write NorthPane all the time. Never that.",
+  "text": "Use Northpane, one word, small p. Avoid NorthPane at all times.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L41": {
+  "view": "BRAND: Northpane\nCONTEXT:\nLee: Totally different thing, but we're SOC 2 certified. I'd want that on every page.\nTheo: Good to know. Anything like that, we'll mark as a claim to check before it publishes.\nRULE LINE:\nRelated, um. Don't say we're DOT approved. That's not a thing for software.",
+  "text": "Avoid saying we\u2019re DOT approved. That\u2019s not a thing for software.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

@@ -1,0 +1,104 @@
+# Sample data. Made up.
+# call: S05
+# company: Mashtally (inventory software for craft breweries)
+# date: 2026-11-19
+# attendees:
+#   Wes | Strategist |
+#   Gus Halvorsen | Mashtally | Co-founder and CEO
+#   Renata Oduya | Mashtally | Head of Marketing
+#   Teodor Lindqvist | Mashtally | Web Engineer
+#   Shauna Pettigrew | Mashtally | Head of Sales
+
+L01| Wes (Strategist): Hi all, thanks for making the time. Gus, are you somewhere loud? I can hear hissing.
+L02| Gus Halvorsen (Mashtally, Co-founder and CEO): Ha, yeah, I'm at a customer's taproom, they're cleaning a tank behind me. I'll stay on mute when I can.
+L03| Renata Oduya (Mashtally, Head of Marketing): Shauna's joining late, her demo ran over. Teodor's here though.
+L04| Teodor Lindqvist (Mashtally, Web Engineer): Hey. Morning.
+L05| Wes (Strategist): Great. So today is mostly plumbing. What we connect, who says yes to pages, your rules, and what the first agent does.
+L06| Gus Halvorsen (Mashtally, Co-founder and CEO): Yep. Go.
+L07| Wes (Strategist): Let's start with the website. Where do new pages go today?
+L08| Renata Oduya (Mashtally, Head of Marketing): So, um, the site was on WordPress for years. The agency built it back in, what, 2021?
+L09| Teodor Lindqvist (Mashtally, Web Engineer): 2020, I think. But we're off that. I rebuilt the whole site in-house last spring. It's our own code now, fully custom.
+L10| Teodor Lindqvist (Mashtally, Web Engineer): New pages are basically files in our repo. I review them and deploy. There's no admin screen for marketing.
+L11| Renata Oduya (Mashtally, Head of Marketing): Which is the annoying part. We've been looking at Storyblok so I can publish without bugging Teodor. Nothing's decided though.
+L12| Gus Halvorsen (Mashtally, Co-founder and CEO): That's a next-year conversation. Not now.
+L13| Wes (Strategist): Got it. So for now pages go through Teodor and the repo. We can hand drafts over in whatever format works for him.
+L14| Teodor Lindqvist (Mashtally, Web Engineer): Markdown's fine. Just not a giant Word doc, please.
+L15| Renata Oduya (Mashtally, Head of Marketing): And the site used to fall over every time we published, on the old WordPress install. That's fixed since the rebuild. No more of that.
+L16| Wes (Strategist): Good to hear. What about leads, where do those live?
+L17| Renata Oduya (Mashtally, Head of Marketing): HubSpot. All our leads and deals are in HubSpot, the sales team lives in it. Demo requests from the site go straight there.
+L18| Wes (Strategist): And search data, rankings, where are you reading that?
+L19| Renata Oduya (Mashtally, Head of Marketing): Um. The agency set up some dashboard thing and sends me a PDF every month. I honestly don't know what's behind it.
+L20| Gus Halvorsen (Mashtally, Co-founder and CEO): We still pay them for that?
+L21| Renata Oduya (Mashtally, Head of Marketing): Through December. We've been looking at Ahrefs to replace it. Had one demo, haven't bought anything.
+L22| Wes (Strategist): Okay. Who has the logins for whatever the agency uses?
+L23| Renata Oduya (Mashtally, Head of Marketing): They do. I've asked twice for access and, yeah, nothing yet. So that could hold us up.
+L24| Wes (Strategist): Noted, I'll draft a short note you can forward to them. And sales calls, are those recorded anywhere?
+L25| Gus Halvorsen (Mashtally, Co-founder and CEO): Shauna's team records every demo in Grain. She can tell you more when she's on.
+L26| Wes (Strategist): Perfect, that'll matter later. Now approvals. Who gives the final yes on a page before it goes live?
+L27| Renata Oduya (Mashtally, Head of Marketing): So that was Kara, our content manager. She did all the final sign-off. She left at the end of October.
+L28| Wes (Strategist): Ah. Has anyone picked that up?
+L29| Renata Oduya (Mashtally, Head of Marketing): Not really, no. I've been, um, pushing the odd thing out, but nobody's actually said it's mine.
+L30| Gus Halvorsen (Mashtally, Co-founder and CEO): Renata, isn't that you now?
+L31| Renata Oduya (Mashtally, Head of Marketing): I mean, I can't read every page and run events and the budget. I'd rather we hire for it. Can we not decide that today?
+L32| Gus Halvorsen (Mashtally, Co-founder and CEO): Fine. But it's not me either. I'm not going to be the guy reading every blog post.
+L33| Wes (Strategist): Fair. Let's leave it open and come back to it. Until someone owns it, drafts will just sit in a queue.
+L34| Teodor Lindqvist (Mashtally, Web Engineer): For what it's worth, I read every page anyway, because I'm the one pushing it live.
+L35| Teodor Lindqvist (Mashtally, Web Engineer): But I'm checking the layout doesn't break. I'm not judging the words. So don't put me down as the sign-off.
+L36| Wes (Strategist): Understood. Okay, brand rules. Anything we should always or never do?
+L37| Renata Oduya (Mashtally, Head of Marketing): Big one. The people who use it are brewers. We always say brewers, never users. Kara was strict on that and so am I.
+L38| Gus Halvorsen (Mashtally, Co-founder and CEO): And we don't name competitors. Ever. Not on the site, not in posts.
+L39| Wes (Strategist): Okay. Anything about how you describe the product itself?
+L40| Gus Halvorsen (Mashtally, Co-founder and CEO): So, every time someone's called us affordable, it makes us sound like a toy. Brewers pay for stuff that doesn't break mid-count.
+L41| Renata Oduya (Mashtally, Head of Marketing): Yeah, the agency's copy had affordable all over it. And budget-friendly. It made us sound flimsy.
+L42| Wes (Strategist): Got it. Is there a style guide or a brand doc we should pull from?
+L43| Renata Oduya (Mashtally, Head of Marketing): No. It's, um, mostly in my head. Kara had notes somewhere but I've never found them.
+L44| Wes (Strategist): Okay, then what you say today becomes the starting rules. What about product docs?
+L45| Teodor Lindqvist (Mashtally, Web Engineer): The help center is solid. I update it every release. That's the best source for how things actually work.
+L46| Wes (Strategist): Great. So, the first agent. Since the site was just rebuilt, one option is starting with technical fixes.
+L47| Wes (Strategist): Broken links, pages search engines can't find, slow pages, that kind of thing.
+L48| Teodor Lindqvist (Mashtally, Web Engineer): Yeah, no. Please don't. I'd rather nobody touches the site code but me right now. I've got my own list for that.
+L49| Gus Halvorsen (Mashtally, Co-founder and CEO): Agreed, let's not start there. Maybe in the new year, once Teodor's done.
+L50| Wes (Strategist): Fair enough. What do buyers ask you on sales calls? That's usually where the best pages come from.
+L51| Gus Halvorsen (Mashtally, Co-founder and CEO): Oh, the same five questions. Does it work with my point of sale, why not just a spreadsheet, how's it different from the other guys.
+L52| Renata Oduya (Mashtally, Head of Marketing): Which, I mean, we have zero pages answering. Sales just answers it live, every single time.
+L53| Wes (Strategist): So one option is an agent that pulls those questions from the Grain recordings and answers them on FAQ and comparison pages.
+L54| Gus Halvorsen (Mashtally, Co-founder and CEO): That. That's the one. First agent answers the questions buyers ask on our sales calls.
+L55| Renata Oduya (Mashtally, Head of Marketing): Yeah, I'm in. FAQ pages first, then the comparisons.
+L56| Wes (Strategist): Good. Though comparison pages kind of bump into the no-competitors thing.
+L57| Gus Halvorsen (Mashtally, Co-founder and CEO): Hm. Yeah. Let's wait for Shauna on that, she'll have opinions.
+L58| Wes (Strategist): Sure. Meanwhile, timing. When do you want the first page live?
+L59| Gus Halvorsen (Mashtally, Co-founder and CEO): By December 11th. It's a Friday. I want something up before the holidays eat everything.
+L60| Teodor Lindqvist (Mashtally, Web Engineer): Small thing, I'm out the 1st through the 4th, my brother's wedding. Nothing deploys that week.
+L61| Teodor Lindqvist (Mashtally, Web Engineer): And we freeze the site on the 18th, nothing goes out until January. So the 11th is pretty much the last shot.
+L62| Renata Oduya (Mashtally, Head of Marketing): January's dead for us anyway. Every brewery's doing year-end inventory counts, nobody reads anything.
+L63| Gus Halvorsen (Mashtally, Co-founder and CEO): When we launched keg tracking last year, that one page took six weeks to get out. I don't want a repeat.
+L64| Wes (Strategist): Understood. With Teodor away that first week, we'd want drafts ready by the 7th or so.
+L65| Wes (Strategist): Which brings back approvals. If nobody owns the final yes, drafts sit.
+L66| Renata Oduya (Mashtally, Head of Marketing): I know, I know. Let me talk to Gus after this.
+L67| Shauna Pettigrew (Mashtally, Head of Sales): Hi, sorry, sorry. Demo went long. What did I miss?
+L68| Gus Halvorsen (Mashtally, Co-founder and CEO): We're doing pages that answer the questions from sales calls. Comparisons too. And I said no naming competitors.
+L69| Shauna Pettigrew (Mashtally, Head of Sales): Oh, come on. Half my calls are people asking how we compare to what they're on now. Can't name it, the page is useless.
+L70| Gus Halvorsen (Mashtally, Co-founder and CEO): Okay, but not everywhere. Not in blog posts.
+L71| Shauna Pettigrew (Mashtally, Head of Sales): Fine. Competitors get named on the comparison pages, nowhere else. Not the blog, not the homepage.
+L72| Gus Halvorsen (Mashtally, Co-founder and CEO): Yeah, okay. Comparison pages only. I can live with that.
+L73| Shauna Pettigrew (Mashtally, Head of Sales): But anything that says how we stack up against another product comes to me first.
+L74| Gus Halvorsen (Mashtally, Co-founder and CEO): So Shauna signs off the comparison stuff. Not me, not Renata.
+L75| Shauna Pettigrew (Mashtally, Head of Sales): Yep, I sign that off. I'm the one who gets the angry call when it's wrong.
+L76| Wes (Strategist): Makes sense. How quick are you usually on reviews?
+L77| Shauna Pettigrew (Mashtally, Head of Sales): Honestly? Slow. My inbox is a disaster in December. Could be a week before I look at something.
+L78| Wes (Strategist): Okay. We'll batch the comparison drafts so you get them in one go. And the Grain recordings, can we get access?
+L79| Shauna Pettigrew (Mashtally, Head of Sales): Yeah, I'm the admin on Grain. I'll add you today, that one's easy.
+L80| Wes (Strategist): Great. Do you have any written competitor material? Battlecards, a comparison sheet?
+L81| Shauna Pettigrew (Mashtally, Head of Sales): Not written down, no. It's all in the reps' heads. We keep meaning to.
+L82| Wes (Strategist): Then the recordings do a lot of that work. Last piece, the report. What do you want to see every couple of weeks?
+L83| Gus Halvorsen (Mashtally, Co-founder and CEO): Demo requests. Did the pages get us demos. That's it, honestly.
+L84| Shauna Pettigrew (Mashtally, Head of Sales): And whether those demos turned into deals. It's all in HubSpot already.
+L85| Gus Halvorsen (Mashtally, Co-founder and CEO): Yeah. Demos and deals. That's the report.
+L86| Wes (Strategist): Got it. So the open items are the agency logins, Teodor's away week, and the approver.
+L87| Renata Oduya (Mashtally, Head of Marketing): The approver one is the real one. Give me till Monday, I'll have an answer or a plan.
+L88| Gus Halvorsen (Mashtally, Co-founder and CEO): Teodor, the freeze on the 18th, is that firm?
+L89| Teodor Lindqvist (Mashtally, Web Engineer): Firm. Year-end billing changes go out that week. I'm not moving it.
+L90| Wes (Strategist): Okay. Then we aim for the 11th, and drafts go to Teodor in Markdown once someone says yes.
+L91| Shauna Pettigrew (Mashtally, Head of Sales): And send me whatever questions you pull out of Grain. I'm curious which ones come up most.
+L92| Wes (Strategist): Will do. Thanks, everyone. Notes coming today.
+L93| Gus Halvorsen (Mashtally, Co-founder and CEO): Thanks, Wes. Bye, all.

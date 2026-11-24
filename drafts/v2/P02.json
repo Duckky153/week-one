@@ -1,0 +1,16 @@
+{
+ "L88": {
+  "view": "BRAND: Crumbroute\nCONTEXT:\nBettina: Google Docs is fine. I'll comment there, and when I say yes, it goes to Felix.\nRaphael: And Bettina, don't forget the badge thing. Crumbroute, one word.\nRULE LINE:\nI know. Lowercase r. I've been fixing it for three years.",
+  "text": "Use lowercase r in all Crumbroute references.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L14": {
+  "view": "BRAND: Crumbroute\nCONTEXT:\nIngrid: It's Crumbroute. One word, lowercase r. People write Crumb Route on trade show badges and it drives me nuts.\nRaphael: And, um, the allergen thing. You should say that one, Ingrid.\nRULE LINE:\nRight. Never say we guarantee allergen compliance. We help bakeries track allergens. We don't guarantee anything.",
+  "text": "Never say we guarantee allergen compliance.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

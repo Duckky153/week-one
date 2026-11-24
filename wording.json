@@ -1,0 +1,170 @@
+{
+ "note": "Every visible word on the page that is not a transcript line. Sentences marked 'read' are filled from the AI read when it agrees with the key; 'week' sentences are sample wording written to the sample week.",
+ "customer": "Northpane",
+ "week_label": "WEEK OF NOV 16",
+ "call_head": "KICKOFF CALL · MON NOV 16 · 30 MIN",
+ "open_day": 2,
+ "steps": {
+  "01": {
+   "name": "KICKOFF READ",
+   "platform": []
+  },
+  "02": {
+   "name": "CONNECTIONS",
+   "platform": [
+    "Self publishing",
+    "HubSpot",
+    "Gong",
+    "Google Search Console"
+   ]
+  },
+  "03": {
+   "name": "APPROVER",
+   "platform": [
+    "Slack"
+   ]
+  },
+  "04": {
+   "name": "CONTEXT",
+   "platform": [
+    "Context Hub",
+    "Recipes",
+    "Reviewer role"
+   ]
+  },
+  "05": {
+   "name": "FIRST AGENT",
+   "platform": [
+    "Sales-Call FAQ Agent"
+   ]
+  },
+  "06": {
+   "name": "REPORT",
+   "platform": [
+    "Custom Reports"
+   ]
+  },
+  "07": {
+   "name": "LIVE",
+   "platform": [
+    "Self publishing"
+   ]
+  }
+ },
+ "read": {
+  "01": "{settled} setup items settled on the call.",
+  "02_custom": "Pages publish to their own site, not the old CMS.",
+  "03_none": "No approver named.",
+  "03_none_after": "No approver named on the call.",
+  "03_named": "{name} approves pages.",
+  "04_stale": "The {kind} is out of date.",
+  "04_current": "The {kind} is current.",
+  "04_signoff": "{name} signs off competitor claims.",
+  "04_legal": "The security claim, line {n}, went to legal.",
+  "05": "First agent: {goal}.",
+  "06_traffic_or_rankings": "They asked for traffic. The report adds leads and deals.",
+  "06_leads_or_pipeline": "The report counts leads and deals, as asked.",
+  "06_other": "The report counts leads and deals.",
+  "07_planned": "Planned for {weekday}.",
+  "01_confirm": "{settled} setup items settled. {confirm} left open."
+ },
+ "goals": {
+  "comparison_answers": "comparison pages",
+  "refresh_old_posts": "refreshing old posts",
+  "industry_trends": "industry news",
+  "earn_mentions": "mentions on other sites",
+  "new_articles": "new articles",
+  "fix_site_errors": "site fixes"
+ },
+ "source_names": {
+  "product_docs": "product docs",
+  "competitor": "battlecard",
+  "style_guide": "style guide"
+ },
+ "week": {
+  "01": {
+   "*": "Read Mon 11:05 am."
+  },
+  "02": {
+   "2026-11-16": "HubSpot, Gong and Search Console connected Mon 4 pm. Listener due Wed from Tomas.",
+   "2026-11-17": "HubSpot, Gong and Search Console connected Mon 4 pm. Listener due Wed.",
+   "*": "Tomas set up and tested the listener Wed 10:30 am."
+  },
+  "03": {
+   "2026-11-16": "Asked Mon for a name by Wed noon.",
+   "2026-11-17": "Asked Mon for a name by Wed noon.",
+   "2026-11-18": "Asked Mon for a name by Wed noon. None yet. First draft ready Wed 3 pm.",
+   "*": "Renee named Thu 9:40 am."
+  },
+  "03_problem_extra": {
+   "2026-11-16": "The last one left in October.",
+   "2026-11-17": "The last one left in October.",
+   "2026-11-18": "The last one left in October."
+  },
+  "04": {
+   "2026-11-16": "Due Wed noon.",
+   "2026-11-17": "Due Wed noon.",
+   "2026-11-18": "Wes signed off fresh facts Wed 11 am, and checked the draft's Roadwise lines at 4:40 pm.",
+   "*": "Legal cleared the security claim Thu 3 pm, for later pages."
+  },
+  "05": {
+   "2026-11-16": "Picked on the call, over new articles and old posts. Open deals checked Tue.",
+   "*": "Picked on the call, over new articles and old posts."
+  },
+  "06": {
+   "2026-11-16": "Due Thu.",
+   "2026-11-17": "Due Thu.",
+   "2026-11-18": "Due Thu.",
+   "*": "Set up Thu 4 pm. Starts Mon Nov 23."
+  },
+  "07": {
+   "2026-11-16": "Needs the listener, the rules and an approver.",
+   "2026-11-17": "Needs the listener, the rules and an approver.",
+   "2026-11-18": "First draft ready Wed 3 pm. Wes checked it. Waiting on an approver.",
+   "2026-11-19": "Live moves to Fri.",
+   "2026-11-20": ""
+  },
+  "07_problem": {
+   "2026-11-19": "In review with Renee, the new approver, since 10 am.",
+   "2026-11-20": "One day lost, waiting for an approver.",
+   "2026-11-18": "Moved to Fri. Planned for Thu."
+  }
+ },
+ "states": {
+  "missed": "The AI read missed this.",
+  "wrong": "The AI read got this wrong: {answer}, line {n}.",
+  "many": "The AI read missed {n} things here.",
+  "confirm": "Open question: {question}",
+  "missed_slot": {
+   "site_custom": "The AI read missed that the site is their own build.",
+   "compare_signoff": "The AI read missed who signs off competitor claims.",
+   "live_date": "The AI read missed the live date.",
+   "first_agent": "The AI read missed the first agent.",
+   "report": "The AI read missed what the report should show.",
+   "source:competitor": "The AI read missed the out-of-date battlecard.",
+   "approver": "The AI read missed this.",
+   "tool": "The AI read missed a tool."
+  },
+  "wrong_plain": "The AI read got this wrong: {answer}",
+  "open_slot": {
+   "site_custom": "The AI read left the site question open.",
+   "compare_signoff": "The AI read left the competitor sign-off open.",
+   "live_date": "The AI read left the live date open.",
+   "first_agent": "The AI read left the first agent open.",
+   "report": "The AI read left the report open.",
+   "source:competitor": "The AI read left the battlecard open.",
+   "approver": "The AI read left this open."
+  }
+ },
+ "score": "The AI read found {found} of {keyed} setup items in {calls} sample calls, and made up {made_up}.",
+ "tested_link": "https://github.com/Duckky153/week-one#how-it-was-tested",
+ "cause_lines": {
+  "approver": "One day lost, waiting for an approver.",
+  "connections": "One day lost, waiting for the listener.",
+  "context": "One day lost, waiting on the rules.",
+  "draft": "One day lost, waiting for the draft.",
+  "review_hours": "One day lost in review.",
+  "send_lag_minutes": "One day lost before review started.",
+  "wes_check": "One day lost, waiting on the competitor check."
+ }
+}

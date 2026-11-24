@@ -1,0 +1,1470 @@
+{
+ "request_fingerprint": "d3396faa933d19dd",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "L23_changed": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "L24_changed": {
+    "type": "noul",
+    "noul": 0.38
+   },
+   "L73_changed": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L74_changed": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_rule_L23_L24": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_rule_L23_L73": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "merge_rule_L23_L74": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_rule_L24_L73": {
+    "type": "noul",
+    "noul": 0.93
+   },
+   "merge_rule_L24_L74": {
+    "type": "noul",
+    "noul": 0.91
+   },
+   "merge_rule_L73_L74": {
+    "type": "noul",
+    "noul": 0.74
+   },
+   "L04_kind": {
+    "type": "choice",
+    "choice": "person_away",
+    "confidence": 0.96,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.0,
+     "person_away": 0.97,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.03
+    }
+   },
+   "L13_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.87,
+    "probabilities": {
+     "access": 0.11,
+     "approval": 0.89,
+     "person_away": 0.0,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L15_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.95,
+    "probabilities": {
+     "access": 0.04,
+     "approval": 0.96,
+     "person_away": 0.0,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L17_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 1.0,
+     "person_away": 0.0,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L18_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.96,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.97,
+     "person_away": 0.03,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L20_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.88,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.9,
+     "person_away": 0.1,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L41_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.99,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.99,
+     "person_away": 0.0,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.01
+    }
+   },
+   "L49_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 1.0,
+     "person_away": 0.0,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L50_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.95,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.96,
+     "person_away": 0.02,
+     "no_owner": 0.0,
+     "deadline": 0.01,
+     "other": 0.01
+    }
+   },
+   "L52_kind": {
+    "type": "choice",
+    "choice": "person_away",
+    "confidence": 0.64,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.0,
+     "person_away": 0.7,
+     "no_owner": 0.0,
+     "deadline": 0.3,
+     "other": 0.0
+    }
+   },
+   "L53_kind": {
+    "type": "choice",
+    "choice": "person_away",
+    "confidence": 1.0,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.0,
+     "person_away": 1.0,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L54_kind": {
+    "type": "choice",
+    "choice": "deadline",
+    "confidence": 0.42,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.39,
+     "person_away": 0.0,
+     "no_owner": 0.0,
+     "deadline": 0.52,
+     "other": 0.09
+    }
+   },
+   "L57_kind": {
+    "type": "choice",
+    "choice": "no_owner",
+    "confidence": 1.0,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.0,
+     "person_away": 0.0,
+     "no_owner": 1.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L58_kind": {
+    "type": "choice",
+    "choice": "no_owner",
+    "confidence": 1.0,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 0.0,
+     "person_away": 0.0,
+     "no_owner": 1.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L70_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 1.0,
+     "person_away": 0.0,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "L71_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "access": 0.0,
+     "approval": 1.0,
+     "person_away": 0.0,
+     "no_owner": 0.0,
+     "deadline": 0.0,
+     "other": 0.0
+    }
+   },
+   "merge_risk_L04_L13": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L04_L15": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L17": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L04_L18": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L04_L20": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "merge_risk_L04_L41": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L04_L49": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "merge_risk_L04_L50": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "merge_risk_L04_L52": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L04_L53": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L54": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_risk_L04_L57": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L04_L58": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L04_L70": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L04_L71": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L13_L15": {
+    "type": "noul",
+    "noul": 0.83
+   },
+   "merge_risk_L13_L17": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L18": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L20": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L41": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L49": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L13_L50": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L52": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "merge_risk_L13_L53": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L13_L54": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L13_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L58": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L13_L70": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L13_L71": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L15_L17": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L15_L18": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L15_L20": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L15_L41": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L15_L49": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L15_L50": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L15_L52": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_risk_L15_L53": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L15_L54": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L15_L57": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L15_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L15_L70": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L15_L71": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L17_L18": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_risk_L17_L20": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L17_L41": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "merge_risk_L17_L49": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "merge_risk_L17_L50": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "merge_risk_L17_L52": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L17_L53": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L17_L54": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_risk_L17_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L17_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L17_L70": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "merge_risk_L17_L71": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L18_L20": {
+    "type": "noul",
+    "noul": 0.74
+   },
+   "merge_risk_L18_L41": {
+    "type": "noul",
+    "noul": 0.42
+   },
+   "merge_risk_L18_L49": {
+    "type": "noul",
+    "noul": 0.18
+   },
+   "merge_risk_L18_L50": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L18_L52": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L18_L53": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L18_L54": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "merge_risk_L18_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L18_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L18_L70": {
+    "type": "noul",
+    "noul": 0.44
+   },
+   "merge_risk_L18_L71": {
+    "type": "noul",
+    "noul": 0.47
+   },
+   "merge_risk_L20_L41": {
+    "type": "noul",
+    "noul": 0.22
+   },
+   "merge_risk_L20_L49": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "merge_risk_L20_L50": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "merge_risk_L20_L52": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L20_L53": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L20_L54": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L20_L57": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L20_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L20_L70": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L20_L71": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "merge_risk_L41_L49": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L41_L50": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L41_L52": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L41_L53": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L41_L54": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "merge_risk_L41_L57": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L41_L58": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L41_L70": {
+    "type": "noul",
+    "noul": 0.61
+   },
+   "merge_risk_L41_L71": {
+    "type": "noul",
+    "noul": 0.61
+   },
+   "merge_risk_L49_L50": {
+    "type": "noul",
+    "noul": 0.79
+   },
+   "merge_risk_L49_L52": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "merge_risk_L49_L53": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L49_L54": {
+    "type": "noul",
+    "noul": 0.35
+   },
+   "merge_risk_L49_L57": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L49_L58": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L49_L70": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "merge_risk_L49_L71": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "merge_risk_L50_L52": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "merge_risk_L50_L53": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L50_L54": {
+    "type": "noul",
+    "noul": 0.31
+   },
+   "merge_risk_L50_L57": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L50_L58": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L50_L70": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "merge_risk_L50_L71": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "merge_risk_L52_L53": {
+    "type": "noul",
+    "noul": 0.31
+   },
+   "merge_risk_L52_L54": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L52_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L52_L58": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L52_L70": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L52_L71": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L53_L54": {
+    "type": "noul",
+    "noul": 0.19
+   },
+   "merge_risk_L53_L57": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L53_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L53_L70": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L53_L71": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L54_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L54_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L54_L70": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L54_L71": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L57_L58": {
+    "type": "noul",
+    "noul": 0.64
+   },
+   "merge_risk_L57_L70": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L57_L71": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L58_L70": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L58_L71": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L70_L71": {
+    "type": "noul",
+    "noul": 0.73
+   }
+  },
+  "input_tokens": 8612
+ },
+ "b": {
+  "answers": {
+   "merge_risk_L70_L71": {
+    "type": "noul",
+    "noul": 0.69
+   },
+   "merge_risk_L58_L71": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L58_L70": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L57_L71": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L57_L70": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L57_L58": {
+    "type": "noul",
+    "noul": 0.67
+   },
+   "merge_risk_L54_L71": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L54_L70": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L54_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L54_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L53_L71": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L53_L70": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L53_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L53_L57": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L53_L54": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "merge_risk_L52_L71": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L52_L70": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L52_L58": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L52_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L52_L54": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "merge_risk_L52_L53": {
+    "type": "noul",
+    "noul": 0.29
+   },
+   "merge_risk_L50_L71": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "merge_risk_L50_L70": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "merge_risk_L50_L58": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L50_L57": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L50_L54": {
+    "type": "noul",
+    "noul": 0.3
+   },
+   "merge_risk_L50_L53": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L50_L52": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "merge_risk_L49_L71": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "merge_risk_L49_L70": {
+    "type": "noul",
+    "noul": 0.15
+   },
+   "merge_risk_L49_L58": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L49_L57": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L49_L54": {
+    "type": "noul",
+    "noul": 0.39
+   },
+   "merge_risk_L49_L53": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_risk_L49_L52": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "merge_risk_L49_L50": {
+    "type": "noul",
+    "noul": 0.76
+   },
+   "merge_risk_L41_L71": {
+    "type": "noul",
+    "noul": 0.65
+   },
+   "merge_risk_L41_L70": {
+    "type": "noul",
+    "noul": 0.59
+   },
+   "merge_risk_L41_L58": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L41_L57": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L41_L54": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "merge_risk_L41_L53": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L41_L52": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L41_L50": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L41_L49": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L20_L71": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "merge_risk_L20_L70": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "merge_risk_L20_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L20_L57": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L20_L54": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L20_L53": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L20_L52": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L20_L50": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "merge_risk_L20_L49": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "merge_risk_L20_L41": {
+    "type": "noul",
+    "noul": 0.21
+   },
+   "merge_risk_L18_L71": {
+    "type": "noul",
+    "noul": 0.49
+   },
+   "merge_risk_L18_L70": {
+    "type": "noul",
+    "noul": 0.45
+   },
+   "merge_risk_L18_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L18_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L18_L54": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_risk_L18_L53": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L18_L52": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L18_L50": {
+    "type": "noul",
+    "noul": 0.18
+   },
+   "merge_risk_L18_L49": {
+    "type": "noul",
+    "noul": 0.17
+   },
+   "merge_risk_L18_L41": {
+    "type": "noul",
+    "noul": 0.42
+   },
+   "merge_risk_L18_L20": {
+    "type": "noul",
+    "noul": 0.76
+   },
+   "merge_risk_L17_L71": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L17_L70": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "merge_risk_L17_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L17_L57": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L17_L54": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L17_L53": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L17_L52": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L17_L50": {
+    "type": "noul",
+    "noul": 0.12
+   },
+   "merge_risk_L17_L49": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "merge_risk_L17_L41": {
+    "type": "noul",
+    "noul": 0.1
+   },
+   "merge_risk_L17_L20": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "merge_risk_L17_L18": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L15_L71": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L15_L70": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L15_L58": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L15_L57": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L15_L54": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L15_L53": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L15_L52": {
+    "type": "noul",
+    "noul": 0.09
+   },
+   "merge_risk_L15_L50": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L15_L49": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L15_L41": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L15_L20": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L15_L18": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L15_L17": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L71": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L70": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L13_L58": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L13_L57": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "merge_risk_L13_L54": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L13_L53": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "merge_risk_L13_L52": {
+    "type": "noul",
+    "noul": 0.11
+   },
+   "merge_risk_L13_L50": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L13_L49": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L13_L41": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L20": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L18": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L17": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "merge_risk_L13_L15": {
+    "type": "noul",
+    "noul": 0.84
+   },
+   "merge_risk_L04_L71": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L70": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L58": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L04_L57": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L54": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_risk_L04_L53": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L52": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L50": {
+    "type": "noul",
+    "noul": 0.16
+   },
+   "merge_risk_L04_L49": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "merge_risk_L04_L41": {
+    "type": "noul",
+    "noul": 0.08
+   },
+   "merge_risk_L04_L20": {
+    "type": "noul",
+    "noul": 0.14
+   },
+   "merge_risk_L04_L18": {
+    "type": "noul",
+    "noul": 0.05
+   },
+   "merge_risk_L04_L17": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L15": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_risk_L04_L13": {
+    "type": "noul",
+    "noul": 0.04
+   },
+   "L71_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.0,
+     "approval": 1.0,
+     "access": 0.0
+    }
+   },
+   "L70_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.0,
+     "approval": 1.0,
+     "access": 0.0
+    }
+   },
+   "L58_kind": {
+    "type": "choice",
+    "choice": "no_owner",
+    "confidence": 1.0,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 1.0,
+     "person_away": 0.0,
+     "approval": 0.0,
+     "access": 0.0
+    }
+   },
+   "L57_kind": {
+    "type": "choice",
+    "choice": "no_owner",
+    "confidence": 1.0,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 1.0,
+     "person_away": 0.0,
+     "approval": 0.0,
+     "access": 0.0
+    }
+   },
+   "L54_kind": {
+    "type": "choice",
+    "choice": "deadline",
+    "confidence": 0.42,
+    "probabilities": {
+     "other": 0.14,
+     "deadline": 0.52,
+     "no_owner": 0.0,
+     "person_away": 0.0,
+     "approval": 0.34,
+     "access": 0.0
+    }
+   },
+   "L53_kind": {
+    "type": "choice",
+    "choice": "person_away",
+    "confidence": 1.0,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 1.0,
+     "approval": 0.0,
+     "access": 0.0
+    }
+   },
+   "L52_kind": {
+    "type": "choice",
+    "choice": "person_away",
+    "confidence": 0.51,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.41,
+     "no_owner": 0.0,
+     "person_away": 0.59,
+     "approval": 0.0,
+     "access": 0.0
+    }
+   },
+   "L50_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.93,
+    "probabilities": {
+     "other": 0.01,
+     "deadline": 0.04,
+     "no_owner": 0.0,
+     "person_away": 0.01,
+     "approval": 0.94,
+     "access": 0.0
+    }
+   },
+   "L49_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.0,
+     "approval": 1.0,
+     "access": 0.0
+    }
+   },
+   "L41_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.0,
+     "approval": 1.0,
+     "access": 0.0
+    }
+   },
+   "L20_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.88,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.1,
+     "approval": 0.9,
+     "access": 0.0
+    }
+   },
+   "L18_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.99,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.01,
+     "approval": 0.99,
+     "access": 0.0
+    }
+   },
+   "L17_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 1.0,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.0,
+     "approval": 1.0,
+     "access": 0.0
+    }
+   },
+   "L15_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.94,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.0,
+     "approval": 0.95,
+     "access": 0.05
+    }
+   },
+   "L13_kind": {
+    "type": "choice",
+    "choice": "approval",
+    "confidence": 0.84,
+    "probabilities": {
+     "other": 0.0,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.0,
+     "approval": 0.87,
+     "access": 0.13
+    }
+   },
+   "L04_kind": {
+    "type": "choice",
+    "choice": "person_away",
+    "confidence": 0.98,
+    "probabilities": {
+     "other": 0.02,
+     "deadline": 0.0,
+     "no_owner": 0.0,
+     "person_away": 0.98,
+     "approval": 0.0,
+     "access": 0.0
+    }
+   },
+   "merge_rule_L73_L74": {
+    "type": "noul",
+    "noul": 0.73
+   },
+   "merge_rule_L24_L74": {
+    "type": "noul",
+    "noul": 0.89
+   },
+   "merge_rule_L24_L73": {
+    "type": "noul",
+    "noul": 0.91
+   },
+   "merge_rule_L23_L74": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "merge_rule_L23_L73": {
+    "type": "noul",
+    "noul": 0.13
+   },
+   "merge_rule_L23_L24": {
+    "type": "noul",
+    "noul": 0.03
+   },
+   "L74_changed": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L73_changed": {
+    "type": "noul",
+    "noul": 0.07
+   },
+   "L24_changed": {
+    "type": "noul",
+    "noul": 0.37
+   },
+   "L23_changed": {
+    "type": "noul",
+    "noul": 0.06
+   }
+  },
+  "input_tokens": 8612
+ }
+}

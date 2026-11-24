@@ -1,0 +1,438 @@
+{
+ "call": "S04",
+ "version": "v4-repeat",
+ "state": "read",
+ "facts": [
+  {
+   "slot": "approver",
+   "state": "not_in_call",
+   "p": 0.47
+  },
+  {
+   "slot": "compare_signoff",
+   "state": "not_in_call",
+   "p": 0.18
+  },
+  {
+   "slot": "first_agent",
+   "state": "not_in_call",
+   "p": 0.05
+  },
+  {
+   "slot": "live_date",
+   "state": "not_in_call",
+   "p": 0.14
+  },
+  {
+   "slot": "report",
+   "state": "confirm",
+   "maybe_line": "L62"
+  },
+  {
+   "slot": "site_custom",
+   "state": "settled",
+   "value": false,
+   "line": null
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "state": "settled",
+   "stale": false,
+   "line": "L37"
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "state": "not_in_call",
+   "p": 0.34
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "state": "settled",
+   "stale": true,
+   "line": "L26"
+  },
+  {
+   "slot": "tool",
+   "tool": "HubSpot",
+   "role": "leads_and_deals",
+   "state": "settled",
+   "line": "L09"
+  },
+  {
+   "slot": "tool",
+   "tool": "HubSpot",
+   "role": "publish",
+   "state": "settled",
+   "line": "L08"
+  },
+  {
+   "slot": "tool",
+   "tool": "Fireflies",
+   "role": "sales_calls",
+   "state": "settled",
+   "line": "L35"
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L23",
+   "evidence": [
+    "L23"
+   ],
+   "draft": {
+    "text": "Avoid using \u201claundromats\u201d \u2014 we don\u2019t sell to them and it sounds small.",
+    "source": "writer",
+    "held": [
+     "a dash"
+    ],
+    "code_held": true,
+    "shown": "Big one. Commercial laundries, or laundry operators. Never laundromats. We don't sell to laundromats, and it makes us sound tiny.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L73",
+   "evidence": [
+    "L24",
+    "L73"
+   ],
+   "draft": {
+    "text": "Avoid using the word certified when describing your services.",
+    "source": "writer",
+    "held": [
+     "the AI read held it (0.25, needs 0.85)"
+    ],
+    "code_held": false,
+    "grounded": 0.25,
+    "shown": "Describing what we do is fine. Just never the word certified, like Harriet said.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "approval",
+   "line": "L13",
+   "evidence": [
+    "L13"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "approval",
+   "line": "L18",
+   "evidence": [
+    "L18"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "approval",
+   "line": "L20",
+   "evidence": [
+    "L20"
+   ]
+  },
+  {
+   "slot": "legal_claim",
+   "state": "settled",
+   "line": "L40"
+  }
+ ],
+ "open": [],
+ "maybes": {
+  "maybe_rules": [],
+  "maybe_legal": [
+   "L70"
+  ]
+ },
+ "per_line": {
+  "L02": {
+   "rule": 0.02,
+   "risk": 0.04,
+   "legal": 0.02
+  },
+  "L03": {
+   "rule": 0.01,
+   "risk": 0.08,
+   "legal": 0.03
+  },
+  "L04": {
+   "rule": 0.01,
+   "risk": 0.47,
+   "legal": 0.02
+  },
+  "L06": {
+   "rule": 0.01,
+   "risk": 0.09,
+   "legal": 0.04
+  },
+  "L08": {
+   "rule": 0.02,
+   "risk": 0.12,
+   "legal": 0.03
+  },
+  "L09": {
+   "rule": 0.01,
+   "risk": 0.12,
+   "legal": 0.03
+  },
+  "L10": {
+   "rule": 0.02,
+   "risk": 0.05,
+   "legal": 0.03
+  },
+  "L11": {
+   "rule": 0.01,
+   "risk": 0.09,
+   "legal": 0.02
+  },
+  "L13": {
+   "rule": 0.01,
+   "risk": 0.93,
+   "legal": 0.02
+  },
+  "L15": {
+   "rule": 0.01,
+   "risk": 0.61,
+   "legal": 0.01
+  },
+  "L17": {
+   "rule": 0.07,
+   "risk": 0.71,
+   "legal": 0.02
+  },
+  "L18": {
+   "rule": 0.28,
+   "risk": 0.83,
+   "legal": 0.14
+  },
+  "L20": {
+   "rule": 0.04,
+   "risk": 0.76,
+   "legal": 0.03
+  },
+  "L21": {
+   "rule": 0.02,
+   "risk": 0.19,
+   "legal": 0.02
+  },
+  "L23": {
+   "rule": 0.98,
+   "risk": 0.05,
+   "legal": 0.03
+  },
+  "L24": {
+   "rule": 0.98,
+   "risk": 0.13,
+   "legal": 0.15
+  },
+  "L26": {
+   "rule": 0.02,
+   "risk": 0.12,
+   "legal": 0.02
+  },
+  "L27": {
+   "rule": 0.02,
+   "risk": 0.1,
+   "legal": 0.02
+  },
+  "L28": {
+   "rule": 0.03,
+   "risk": 0.12,
+   "legal": 0.03
+  },
+  "L30": {
+   "rule": 0.02,
+   "risk": 0.13,
+   "legal": 0.02
+  },
+  "L31": {
+   "rule": 0.01,
+   "risk": 0.06,
+   "legal": 0.02
+  },
+  "L32": {
+   "rule": 0.02,
+   "risk": 0.11,
+   "legal": 0.02
+  },
+  "L33": {
+   "rule": 0.02,
+   "risk": 0.1,
+   "legal": 0.03
+  },
+  "L35": {
+   "rule": 0.02,
+   "risk": 0.06,
+   "legal": 0.04
+  },
+  "L37": {
+   "rule": 0.03,
+   "risk": 0.04,
+   "legal": 0.06
+  },
+  "L39": {
+   "rule": 0.02,
+   "risk": 0.05,
+   "legal": 0.14
+  },
+  "L40": {
+   "rule": 0.03,
+   "risk": 0.42,
+   "legal": 0.97
+  },
+  "L41": {
+   "rule": 0.08,
+   "risk": 0.58,
+   "legal": 0.65
+  },
+  "L42": {
+   "rule": 0.05,
+   "risk": 0.09,
+   "legal": 0.08
+  },
+  "L43": {
+   "rule": 0.02,
+   "risk": 0.05,
+   "legal": 0.03
+  },
+  "L45": {
+   "rule": 0.03,
+   "risk": 0.13,
+   "legal": 0.04
+  },
+  "L46": {
+   "rule": 0.03,
+   "risk": 0.21,
+   "legal": 0.02
+  },
+  "L48": {
+   "rule": 0.02,
+   "risk": 0.04,
+   "legal": 0.12
+  },
+  "L49": {
+   "rule": 0.02,
+   "risk": 0.67,
+   "legal": 0.02
+  },
+  "L50": {
+   "rule": 0.02,
+   "risk": 0.58,
+   "legal": 0.02
+  },
+  "L52": {
+   "rule": 0.01,
+   "risk": 0.53,
+   "legal": 0.02
+  },
+  "L53": {
+   "rule": 0.01,
+   "risk": 0.74,
+   "legal": 0.02
+  },
+  "L54": {
+   "rule": 0.02,
+   "risk": 0.39,
+   "legal": 0.02
+  },
+  "L57": {
+   "rule": 0.01,
+   "risk": 0.72,
+   "legal": 0.02
+  },
+  "L58": {
+   "rule": 0.01,
+   "risk": 0.46,
+   "legal": 0.02
+  },
+  "L60": {
+   "rule": 0.02,
+   "risk": 0.05,
+   "legal": 0.02
+  },
+  "L61": {
+   "rule": 0.03,
+   "risk": 0.15,
+   "legal": 0.02
+  },
+  "L62": {
+   "rule": 0.05,
+   "risk": 0.1,
+   "legal": 0.04
+  },
+  "L64": {
+   "rule": 0.02,
+   "risk": 0.11,
+   "legal": 0.02
+  },
+  "L66": {
+   "rule": 0.03,
+   "risk": 0.1,
+   "legal": 0.03
+  },
+  "L68": {
+   "rule": 0.02,
+   "risk": 0.06,
+   "legal": 0.02
+  },
+  "L70": {
+   "rule": 0.12,
+   "risk": 0.64,
+   "legal": 0.76
+  },
+  "L71": {
+   "rule": 0.25,
+   "risk": 0.59,
+   "legal": 0.61
+  },
+  "L73": {
+   "rule": 0.97,
+   "risk": 0.07,
+   "legal": 0.06
+  },
+  "L74": {
+   "rule": 0.36,
+   "risk": 0.06,
+   "legal": 0.05
+  },
+  "L78": {
+   "rule": 0.01,
+   "risk": 0.09,
+   "legal": 0.01
+  },
+  "L80": {
+   "rule": 0.03,
+   "risk": 0.17,
+   "legal": 0.03
+  },
+  "L81": {
+   "rule": 0.04,
+   "risk": 0.25,
+   "legal": 0.03
+  },
+  "L82": {
+   "rule": 0.02,
+   "risk": 0.04,
+   "legal": 0.02
+  },
+  "L84": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.02
+  }
+ },
+ "fingerprints": [
+  "df456228e5d2c9f8",
+  "125a859e698da2f7"
+ ],
+ "tokens": 67094
+}

@@ -1,0 +1,179 @@
+{
+  "call": "S04",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L08",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L08",
+      "tool": "HubSpot CMS",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L35",
+      "tool": "Fireflies",
+      "role": "sales_calls"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L08",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L20",
+      "person": "Harriet Osei"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L24",
+      "rule": "Don't say we're certified.",
+      "never_say": [],
+      "evidence": [
+        "L24"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L24",
+      "rule": "Just don't use the word.",
+      "never_say": [],
+      "evidence": [
+        "L24"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L23",
+      "evidence": [
+        "L23"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L37",
+      "kind": "product_docs",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "competitor"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L28",
+      "kind": "style_guide",
+      "stale": true
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L45",
+      "goal": "refresh_old_posts"
+    },
+    {
+      "slot": "live_date",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L60",
+      "kind": "traffic_or_rankings"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L18",
+      "kind": "approval",
+      "evidence": [
+        "L18"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L20",
+      "kind": "person_away",
+      "evidence": [
+        "L20"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L28",
+      "kind": "other",
+      "evidence": [
+        "L28"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L41",
+      "kind": "approval",
+      "evidence": [
+        "L41"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L53",
+      "kind": "person_away",
+      "evidence": [
+        "L53"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L58",
+      "kind": "approval",
+      "evidence": [
+        "L58"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L78",
+      "kind": "person_away",
+      "evidence": [
+        "L78"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L80",
+      "kind": "person_away",
+      "evidence": [
+        "L80"
+      ]
+    }
+  ]
+}

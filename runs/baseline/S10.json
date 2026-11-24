@@ -1,0 +1,200 @@
+{
+  "call": "S10",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L06",
+      "tool": "Webflow",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L14",
+      "tool": "Google Search Console",
+      "role": "search_data"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L18",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L20",
+      "tool": "Fathom",
+      "role": "sales_calls"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L06",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L24",
+      "person": "Ilyra Quarn"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L35",
+      "person": "Mirev Oslen"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L39",
+      "rule": "Don't call it a booking engine.",
+      "never_say": [
+        "booking"
+      ],
+      "evidence": [
+        "L39"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L40",
+      "rule": "Spell harbor without a u.",
+      "never_say": [],
+      "evidence": [
+        "L40"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L41",
+      "rule": "Don't promise guaranteed occupancy in public copy.",
+      "never_say": [],
+      "evidence": [
+        "L41"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L50",
+      "evidence": [
+        "L50"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "product_docs"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L32",
+      "kind": "competitor",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "style_guide"
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L57",
+      "goal": "comparison_answers"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L60",
+      "date": "2026-12-03"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L90",
+      "kind": "leads_or_pipeline"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L08",
+      "kind": "other",
+      "evidence": [
+        "L08"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L10",
+      "kind": "access",
+      "evidence": [
+        "L10"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L12",
+      "kind": "access",
+      "evidence": [
+        "L12"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L26",
+      "kind": "person_away",
+      "evidence": [
+        "L26"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L32",
+      "kind": "approval",
+      "evidence": [
+        "L32"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L37",
+      "kind": "person_away",
+      "evidence": [
+        "L37"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L51",
+      "kind": "person_away",
+      "evidence": [
+        "L51"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L60",
+      "kind": "deadline",
+      "evidence": [
+        "L60"
+      ]
+    }
+  ]
+}

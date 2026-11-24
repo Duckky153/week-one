@@ -1,0 +1,16 @@
+{
+ "L77": {
+  "view": "BRAND: Coilbright\nCONTEXT:\nBen: And the Meet transcripts, Marisol, that's a shared folder?\nMarisol: A shared drive folder, yeah. I'll give you that folder. Just that folder, not the whole drive.\nRULE LINE:\nOne more for the writing. When we talk about the techs... technicians. Ugh. It's technicians, never techs. Even I slip.",
+  "text": "Use technician instead of techs when referring to staff in technical roles.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L31": {
+  "view": "BRAND: Coilbright\nCONTEXT:\nBen: Two or three days, noted. Let's talk words. Anything we should always or never say?\nKendra: Technicians. Never techs. Our customers' people hate being called techs, it sounds like we think they're cheap labor.\nRULE LINE:\nAnd never promise same-day service. Our software schedules the job, the contractor shows up. We don't control that part.",
+  "text": "Avoid promising same-day service. Software schedules jobs; contractors show up.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

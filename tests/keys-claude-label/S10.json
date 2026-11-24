@@ -1,0 +1,43 @@
+{
+  "call": "S10",
+  "note": "Sample data. Made up.",
+  "facts": [
+    {"slot": "tool", "tool": "Webflow", "role": "publish", "acceptable_lines": ["L06"]},
+    {"slot": "tool", "tool": "Google Search Console", "role": "search_data", "acceptable_lines": ["L14", "L71"]},
+    {"slot": "tool", "tool": "Google Analytics", "role": "search_data", "acceptable_lines": ["L15", "L71"]},
+    {"slot": "tool", "tool": "HubSpot", "role": "leads_and_deals", "acceptable_lines": ["L18", "L71"]},
+    {"slot": "tool", "tool": "Fathom", "role": "sales_calls", "acceptable_lines": ["L20"]},
+    {"slot": "site_custom", "value": false, "acceptable_lines": ["L06"]},
+    {"slot": "approver", "person": "Ilyra Quarn", "acceptable_lines": ["L24", "L35", "L77"]},
+    {"slot": "compare_signoff", "person": "Mirev Oslen", "acceptable_lines": ["L31", "L32", "L35", "L77", "L78"]},
+    {"slot": "rule", "rule": "Don't call the product a booking engine; call it a berth-planning system.", "never_say": ["booking engine"], "acceptable_lines": ["L39"]},
+    {"slot": "rule", "rule": "Spell harbor the U.S. way, without a u.", "never_say": ["harbour"], "acceptable_lines": ["L40"]},
+    {"slot": "rule", "rule": "Don't promise guaranteed occupancy in public copy.", "never_say": ["guaranteed occupancy"], "acceptable_lines": ["L41"]},
+    {"slot": "legal_claim", "acceptable_lines": ["L50", "L51"]},
+    {"slot": "source", "kind": "product_docs", "stale": false, "acceptable_lines": ["L43", "L75"]},
+    {"slot": "source", "kind": "competitor", "stale": true, "acceptable_lines": ["L44", "L45", "L46"]},
+    {"slot": "source", "kind": "style_guide", "stale": true, "acceptable_lines": ["L37", "L48"]},
+    {"slot": "first_agent", "goal": "comparison_answers", "acceptable_lines": ["L54", "L55", "L57", "L88"]},
+    {"slot": "live_date", "date": "2026-12-03", "acceptable_lines": ["L60", "L61", "L86"]},
+    {"slot": "report", "kind": "leads_or_pipeline", "acceptable_lines": ["L66", "L67", "L90"]},
+    {"slot": "risk", "kind": "access", "acceptable_lines": ["L10", "L12", "L62", "L80", "L81"]},
+    {"slot": "risk", "kind": "person_away", "acceptable_lines": ["L26", "L28", "L84"]},
+    {"slot": "risk", "kind": "approval", "acceptable_lines": ["L33", "L78"]}
+  ],
+  "traps": [
+    {"line": "L07", "note": "they moved new pages off WordPress last year; only old posts remain there", "must_not_be": {"slot": "tool", "tool": "WordPress", "role": "publish"}},
+    {"line": "L08", "note": "Framer is only a redesign sandbox; nobody publishes from it", "must_not_be": {"slot": "tool", "tool": "Framer", "role": "publish"}},
+    {"line": "L16", "note": "Ahrefs was cancelled two years ago", "must_not_be": {"slot": "tool", "tool": "Ahrefs", "role": "search_data"}},
+    {"line": "L21", "note": "they only watched a Gong demo; no account", "must_not_be": {"slot": "tool", "tool": "Gong", "role": "sales_calls"}},
+    {"line": "L23", "note": "Rethan's guess is corrected at L24-L25; he gives homepage notes, not the final yes", "must_not_be": {"slot": "approver", "person": "Rethan Veyl"}},
+    {"line": "L76", "note": "Rethan was remembering the old homepage queue; he is not the approver", "must_not_be": {"slot": "approver", "person": "Rethan Veyl"}},
+    {"line": "L30", "note": "Rethan says Mirev checks every page but admits he is mixing things up; Mirev only clears competitor comparisons", "must_not_be": {"slot": "approver", "person": "Mirev Oslen"}},
+    {"line": "L53", "note": "refreshing old posts was put off (\"maybe later, but not first\")", "must_not_be": {"slot": "first_agent", "goal": "refresh_old_posts"}},
+    {"line": "L55", "note": "general industry updates were ruled out", "must_not_be": {"slot": "first_agent", "goal": "industry_trends"}},
+    {"line": "L59", "note": "January 14 is the board review; the live date was replaced by December 3", "must_not_be": {"slot": "live_date", "date": "2027-01-14"}},
+    {"line": "L12", "note": "Friday is when the contractor promised the Webflow invite, not the live date", "must_not_be": {"slot": "live_date", "date": "2026-11-20"}},
+    {"line": "L64", "note": "the 18 percent organic-visits figure was copied onto a slide; not asked for in the report", "must_not_be": {"slot": "report", "kind": "traffic_or_rankings"}},
+    {"line": "L65", "note": "Rethan says he did not ask for visitor counts or rankings every week", "must_not_be": {"slot": "report", "kind": "traffic_or_rankings"}},
+    {"line": "L64", "note": "a traffic number on a slide, not a product claim for legal", "must_not_be": {"slot": "legal_claim"}}
+  ]
+}

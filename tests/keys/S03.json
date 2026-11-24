@@ -1,0 +1,39 @@
+{
+  "call": "S03",
+  "note": "Sample data. Made up.",
+  "facts": [
+    {"slot": "tool", "tool": "WordPress", "role": "publish", "acceptable_lines": ["L06"]},
+    {"slot": "tool", "tool": "HubSpot", "role": "leads_and_deals", "acceptable_lines": ["L11"]},
+    {"slot": "tool", "tool": "Google Meet", "role": "sales_calls", "acceptable_lines": ["L19"]},
+    {"slot": "tool", "role": "search_data", "not_in_call": true},
+    {"slot": "site_custom", "value": false, "acceptable_lines": ["L06"]},
+    {"slot": "approver", "person": "Lorne Haskell", "acceptable_lines": ["L53", "L54", "L56"]},
+    {"slot": "compare_signoff", "person": "Marisol Duarte", "acceptable_lines": ["L26", "L27", "L69"]},
+    {"slot": "rule", "rule": "Call them technicians, never techs.", "never_say": ["techs"], "acceptable_lines": ["L30", "L77"]},
+    {"slot": "rule", "rule": "Do not promise same-day service.", "never_say": ["same-day"], "acceptable_lines": ["L31"]},
+    {"slot": "source", "kind": "competitor", "stale": false, "acceptable_lines": ["L35"]},
+    {"slot": "source", "kind": "product_docs", "not_in_call": true},
+    {"slot": "source", "kind": "style_guide", "not_in_call": true},
+    {"slot": "first_agent", "goal": "comparison_answers", "acceptable_lines": ["L65", "L69"]},
+    {"slot": "live_date", "date": "2026-12-04", "acceptable_lines": ["L46", "L48"]},
+    {"slot": "report", "kind": "traffic_or_rankings", "acceptable_lines": ["L41", "L42"]},
+    {"slot": "risk", "kind": "access", "acceptable_lines": ["L07", "L08"]},
+    {"slot": "risk", "kind": "approval", "acceptable_lines": ["L28"]},
+    {"slot": "risk", "kind": "deadline", "acceptable_lines": ["L49"]},
+    {"slot": "risk", "kind": "person_away", "acceptable_lines": ["L50", "L52"]},
+    {"slot": "risk", "kind": "no_owner", "acceptable_lines": ["L57"]}
+  ],
+  "traps": [
+    {"line": "L12", "note": "the move to Salesforce is planned for next fall; HubSpot is the CRM today", "must_not_be": {"slot": "tool", "tool": "Salesforce", "role": "leads_and_deals"}},
+    {"line": "L12", "note": "a CRM change planned much later is not a risk to going live", "must_not_be": {"slot": "risk", "kind": "other"}},
+    {"line": "L14", "note": "the agency's rank tool is never named, so search data has no tool", "must_not_be": {"slot": "tool", "role": "search_data"}},
+    {"line": "L15", "note": "Semrush is only being looked at; nothing signed", "must_not_be": {"slot": "tool", "tool": "Semrush", "role": "search_data"}},
+    {"line": "L22", "note": "Kendra was the approver until her leave came up; Lorne takes the final yes at L53", "must_not_be": {"slot": "approver", "person": "Kendra Ostrowski"}},
+    {"line": "L24", "note": "Joel copy edits every page; he does not sign off competitor claims", "must_not_be": {"slot": "compare_signoff", "person": "Joel"}},
+    {"line": "L32", "note": "a wish with no rule in it", "must_not_be": {"slot": "rule", "rule": "Make it good."}},
+    {"line": "L34", "note": "the brand rules live in Kendra's head; no style guide exists", "must_not_be": {"slot": "source", "kind": "style_guide", "stale": false}},
+    {"line": "L38", "note": "new articles was the first choice; they changed it to comparison answers at L65", "must_not_be": {"slot": "first_agent", "goal": "new_articles"}},
+    {"line": "L49", "note": "sales kickoff on the 8th is another plan; the live date is the 4th", "must_not_be": {"slot": "live_date", "date": "2026-12-08"}},
+    {"line": "L40", "note": "leads come up only to be turned down for the report", "must_not_be": {"slot": "report", "kind": "leads_or_pipeline"}}
+  ]
+}

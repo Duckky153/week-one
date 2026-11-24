@@ -1,0 +1,138 @@
+{
+  "call": "S03",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L11",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "site_custom",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L56",
+      "person": "Lorne Haskell"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L56",
+      "person": "Lorne Haskell"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L31",
+      "rule": "Never promise same-day service.",
+      "never_say": [],
+      "evidence": [
+        "L31"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L61",
+      "rule": "Every single sales call, it's \"how are you different from Ductridge?\" I hear it in the Meet transcripts every Friday.",
+      "never_say": [],
+      "evidence": [
+        "L61"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L12",
+      "evidence": [
+        "L12"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "product_docs"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L20",
+      "kind": "competitor",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "style_guide"
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L69",
+      "goal": "comparison_answers"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L48",
+      "date": "2026-12-04"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L40",
+      "kind": "leads_or_pipeline"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L26",
+      "kind": "approval",
+      "evidence": [
+        "L26"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L28",
+      "kind": "approval",
+      "evidence": [
+        "L28"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L50",
+      "kind": "person_away",
+      "evidence": [
+        "L50"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L52",
+      "kind": "person_away",
+      "evidence": [
+        "L52"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L57",
+      "kind": "person_away",
+      "evidence": [
+        "L57"
+      ]
+    }
+  ]
+}

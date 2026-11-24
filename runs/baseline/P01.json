@@ -1,0 +1,156 @@
+{
+  "call": "P01",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L05",
+      "tool": "Webflow",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L13",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L16",
+      "tool": "Google Search Console",
+      "role": "search_data"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L05",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L63",
+      "person": "Corinne Haldane"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L89",
+      "person": "Corinne Haldane"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L37",
+      "rule": "We say growers, never farmers.",
+      "never_say": [],
+      "evidence": [
+        "L37"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L39",
+      "rule": "Don't call the sensors smart.",
+      "never_say": [],
+      "evidence": [
+        "L39"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L72",
+      "rule": "Which is why I'm saying the 18th and not \"sometime in Q1\".",
+      "never_say": [
+        "sometime in Q1"
+      ],
+      "evidence": [
+        "L72"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L32",
+      "evidence": [
+        "L32"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L34",
+      "evidence": [
+        "L34"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L06",
+      "kind": "product_docs",
+      "stale": false
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L47",
+      "kind": "competitor",
+      "stale": true
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "style_guide"
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L91",
+      "goal": "comparison_answers"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L91",
+      "date": "2026-12-18"
+    },
+    {
+      "slot": "report",
+      "state": "not_in_call"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L28",
+      "kind": "person_away",
+      "evidence": [
+        "L28"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L68",
+      "kind": "person_away",
+      "evidence": [
+        "L68"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L77",
+      "kind": "person_away",
+      "evidence": [
+        "L77"
+      ]
+    }
+  ]
+}

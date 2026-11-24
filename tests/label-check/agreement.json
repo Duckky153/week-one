@@ -1,0 +1,19 @@
+{
+ "note": "Sample data. OpenAI's model labelled S03 and S06 from tests/LABELING.md alone, before the scored read, without seeing the keys or any result. Agreement is measured by scoring its labels as if they were a read.",
+ "calls": {
+  "S03": {
+   "keyed_items_both_have": 17,
+   "keyed_items": 17,
+   "labels_not_in_key": 0,
+   "one_per_call_slots_agreeing": "9 of 9",
+   "differences": []
+  },
+  "S06": {
+   "keyed_items_both_have": 19,
+   "keyed_items": 19,
+   "labels_not_in_key": 0,
+   "one_per_call_slots_agreeing": "9 of 9",
+   "differences": []
+  }
+ }
+}

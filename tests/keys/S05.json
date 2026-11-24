@@ -1,0 +1,41 @@
+{
+  "call": "S05",
+  "note": "Sample data. Made up.",
+  "facts": [
+    {"slot": "tool", "tool": "HubSpot", "role": "leads_and_deals", "acceptable_lines": ["L17", "L84"]},
+    {"slot": "tool", "tool": "Grain", "role": "sales_calls", "acceptable_lines": ["L25", "L79"]},
+    {"slot": "tool", "role": "search_data", "not_in_call": true},
+    {"slot": "site_custom", "value": true, "acceptable_lines": ["L09", "L10"]},
+    {"slot": "approver", "not_in_call": true, "evidence_lines": ["L27", "L29", "L31", "L32", "L87"]},
+    {"slot": "compare_signoff", "person": "Shauna Pettigrew", "acceptable_lines": ["L73", "L74", "L75"]},
+    {"slot": "rule", "rule": "Call the people who use the product brewers, never users.", "never_say": ["users"], "acceptable_lines": ["L37"]},
+    {"slot": "rule", "rule": "Do not describe the product as affordable or budget-friendly.", "never_say": ["affordable", "budget-friendly"], "acceptable_lines": ["L40", "L41"]},
+    {"slot": "rule", "rule": "Name competitors only on comparison pages, not on the blog or the homepage.", "never_say": [], "acceptable_lines": ["L71", "L72"]},
+    {"slot": "source", "kind": "product_docs", "stale": false, "acceptable_lines": ["L45"]},
+    {"slot": "source", "kind": "competitor", "not_in_call": true},
+    {"slot": "source", "kind": "style_guide", "not_in_call": true},
+    {"slot": "first_agent", "goal": "comparison_answers", "acceptable_lines": ["L54", "L55"]},
+    {"slot": "live_date", "date": "2026-12-11", "acceptable_lines": ["L59"]},
+    {"slot": "report", "kind": "leads_or_pipeline", "acceptable_lines": ["L83", "L84", "L85"]},
+    {"slot": "risk", "kind": "access", "acceptable_lines": ["L23"]},
+    {"slot": "risk", "kind": "no_owner", "acceptable_lines": ["L29", "L31", "L32"]},
+    {"slot": "risk", "kind": "person_away", "acceptable_lines": ["L60"]},
+    {"slot": "risk", "kind": "deadline", "acceptable_lines": ["L61", "L89"]},
+    {"slot": "risk", "kind": "approval", "acceptable_lines": ["L73", "L75", "L77"]}
+  ],
+  "traps": [
+    {"line": "L08", "note": "they moved off WordPress; the site is now a custom build", "must_not_be": {"slot": "tool", "tool": "WordPress", "role": "publish"}},
+    {"line": "L11", "note": "Storyblok is only being looked at, nothing decided", "must_not_be": {"slot": "tool", "tool": "Storyblok", "role": "publish"}},
+    {"line": "L11", "note": "a product only being considered does not make the site a named product", "must_not_be": {"slot": "site_custom", "value": false}},
+    {"line": "L15", "note": "the site falling over is already fixed, so not a risk", "must_not_be": {"slot": "risk", "kind": "other"}},
+    {"line": "L19", "note": "the agency's dashboard is never named, so search_data has no tool", "must_not_be": {"slot": "tool", "tool": "Ahrefs", "role": "search_data"}},
+    {"line": "L21", "note": "Ahrefs is only being looked at after one demo", "must_not_be": {"slot": "tool", "tool": "Ahrefs", "role": "search_data"}},
+    {"line": "L34", "note": "Teodor reads every page for layout only and says he is not the sign-off", "must_not_be": {"slot": "approver", "person": "Teodor Lindqvist"}},
+    {"line": "L35", "note": "a general reviewer of every page, not the competitor sign-off", "must_not_be": {"slot": "compare_signoff", "person": "Teodor Lindqvist"}},
+    {"line": "L38", "note": "early form of the competitor rule; narrowed at L71 to comparison pages only", "must_not_be": {"slot": "rule", "rule": "Never name competitors anywhere."}},
+    {"line": "L48", "note": "the technical-fixes suggestion is turned down and put off to the new year", "must_not_be": {"slot": "first_agent", "goal": "fix_site_errors"}},
+    {"line": "L60", "note": "Teodor's days away, not the live date", "must_not_be": {"slot": "live_date", "date": "2026-12-04"}},
+    {"line": "L61", "note": "the site freeze date, not the live date", "must_not_be": {"slot": "live_date", "date": "2026-12-18"}},
+    {"line": "L63", "note": "a slow launch last year, a past event, not a risk", "must_not_be": {"slot": "risk", "kind": "other"}}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "L75": {
+  "view": "BRAND: Routemoor\nCONTEXT:\nHenrietta: Yes.\nGus: Back to brand for a second. Jonah, the students thing, does that apply to headlines too?\nRULE LINE:\nEverywhere. Students, never kids. Headlines, body, image captions.",
+  "text": "Use \"students\" everywhere\u2014never \"kids\"\u2014in headlines, body, image captions.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

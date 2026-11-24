@@ -1,0 +1,98 @@
+# Sample data. Made up.
+# call: S02
+# company: Stackwren (catalog software for public libraries)
+# date: 2026-11-16
+# attendees:
+#   Keiko | Strategist |
+#   Renata Vossberg | Stackwren | VP of Marketing
+#   Gwen Adeyemi | Stackwren | Content Lead
+#   Theo Lindqvist | Stackwren | Web Engineer
+#   Wendell Okoro | Stackwren | Head of Sales
+
+L01| Keiko (Strategist): Hi everyone, thanks for jumping on. I'm Keiko, I'll be the one getting you live. Can we do quick names?
+L02| Renata Vossberg (Stackwren, VP of Marketing): Sure. I'm Renata, I run marketing. Gwen and Theo are here. Wendell's joining late, he's stuck on a renewal call.
+L03| Gwen Adeyemi (Stackwren, Content Lead): Hi, Gwen. I do content, so the blog, the newsletter, and the help center when nobody else will.
+L04| Theo Lindqvist (Stackwren, Web Engineer): Theo. I own the website. For better or worse.
+L05| Keiko (Strategist): Okay, let's start there actually. When a new page goes up, where does it go? What's the site built on?
+L06| Theo Lindqvist (Stackwren, Web Engineer): So, um, it was Drupal for years. The old Drupal site. We tore all of that out in the spring.
+L07| Theo Lindqvist (Stackwren, Web Engineer): Now it's our own build. In-house, I wrote most of it. Every new page goes through our repo.
+L08| Renata Vossberg (Stackwren, VP of Marketing): And we've been looking at Webflow for the marketing pages. Just looking, nothing's decided.
+L09| Theo Lindqvist (Stackwren, Web Engineer): Nothing's decided. And I'd like it on the record that I'm not excited about it.
+L10| Keiko (Strategist): On the record. So today it's all the in-house site. Who besides you can push changes to it?
+L11| Theo Lindqvist (Stackwren, Web Engineer): Uh, nobody. Just me. Which, yeah. And to give you access I need IT to set up a service account.
+L12| Theo Lindqvist (Stackwren, Web Engineer): IT takes about a week for anything new. So that's the first ticket I'd file, like, today.
+L13| Keiko (Strategist): Please do. What do you look at for search? How do you know what people type to find you?
+L14| Gwen Adeyemi (Stackwren, Content Lead): Google Search Console. I check it every Monday morning, it's how we see the searches that bring people in.
+L15| Gwen Adeyemi (Stackwren, Content Lead): Theo, didn't the sitemap thing mess that up for a while?
+L16| Theo Lindqvist (Stackwren, Web Engineer): It used to. Every deploy wiped the sitemap. That's fixed now, since August, it hasn't happened once.
+L17| Keiko (Strategist): Good. And leads and deals, where do those sit?
+L18| Renata Vossberg (Stackwren, VP of Marketing): Close. Close is our CRM, every demo request lands in there.
+L19| Renata Vossberg (Stackwren, VP of Marketing): And our sales calls are recorded in Close too. The reps call from it and it records them.
+L20| Gwen Adeyemi (Stackwren, Content Lead): We had Gong for the call recordings before. We moved off Gong last year, it was a lot for four reps.
+L21| Renata Vossberg (Stackwren, VP of Marketing): Five reps now. But yes.
+L22| Keiko (Strategist): Okay, so Close does both. That's handy, the calls are usually where the real buyer questions are.
+L23| Keiko (Strategist): Let's do approvals. When a page is ready, who gives the final yes before it goes live?
+L24| Renata Vossberg (Stackwren, VP of Marketing): That's me. Gwen edits, I approve. Nothing goes live without my sign-off.
+L25| Gwen Adeyemi (Stackwren, Content Lead): Right, Renata's the final yes. But anything touching patron data or privacy also goes to Ingrid, our privacy officer.
+L26| Gwen Adeyemi (Stackwren, Content Lead): And Ingrid is, um, thorough. That can add a week, sometimes more.
+L27| Renata Vossberg (Stackwren, VP of Marketing): She's thorough because the libraries make us be. But yes, it's slow.
+L28| Keiko (Strategist): Fair enough. What about language? Words you use or avoid?
+L29| Gwen Adeyemi (Stackwren, Content Lead): Okay, the big one. We say patrons, never customers, for the people who use the library.
+L30| Gwen Adeyemi (Stackwren, Content Lead): The library staff are our customers. Patrons are theirs. Getting that wrong gets us mocked on the listservs.
+L31| Gwen Adeyemi (Stackwren, Content Lead): Also never say ILS. Always catalog. Librarians roll their eyes at ILS.
+L32| Theo Lindqvist (Stackwren, Web Engineer): Oh, and the last time an agency put "disrupt" on our homepage, three library directors emailed Renata.
+L33| Renata Vossberg (Stackwren, VP of Marketing): Three. One of them called me. On my cell.
+L34| Keiko (Strategist): Understood. Is any of this written down? A style guide, anything like that?
+L35| Gwen Adeyemi (Stackwren, Content Lead): There's a style guide. It's a Google Doc I wrote over a weekend. It's okay. It could be better.
+L36| Keiko (Strategist): That's a start. And product material we can draw from?
+L37| Gwen Adeyemi (Stackwren, Content Lead): The help center docs. But honestly they're out of date. Two releases behind, the screenshots still show the old search screen.
+L38| Theo Lindqvist (Stackwren, Web Engineer): Three releases. The holds screen changed in October too.
+L39| Keiko (Strategist): Got it, so anything about screens gets checked with you first. Any competitor material? Battlecards?
+L40| Renata Vossberg (Stackwren, VP of Marketing): Not really. Wendell has it all in his head. Nothing written down.
+L41| Wendell Okoro (Stackwren, Head of Sales): Sorry, sorry. Renewal ran long. Did I miss the part where I get blamed for something?
+L42| Renata Vossberg (Stackwren, VP of Marketing): Only the battlecards.
+L43| Wendell Okoro (Stackwren, Head of Sales): That's fair.
+L44| Keiko (Strategist): Welcome, Wendell. We're about to pick what the first agent works on. Theo, how many old posts came over from Drupal?
+L45| Theo Lindqvist (Stackwren, Web Engineer): All of them. Two hundred-ish. I moved them as they were, didn't touch the content.
+L46| Gwen Adeyemi (Stackwren, Content Lead): And half of them show the old interface. Some link to pages that don't exist anymore.
+L47| Keiko (Strategist): Then I'd start the first agent on refreshing those old posts. Bring them up to date, fix the dead links. Does that work?
+L48| Renata Vossberg (Stackwren, VP of Marketing): Yes. That's the one. First agent refreshes the old posts.
+L49| Wendell Okoro (Stackwren, Head of Sales): Fine by me. I'd love pages on the comparison questions buyers ask, but that can wait till after.
+L50| Gwen Adeyemi (Stackwren, Content Lead): Wait, if posts get updated, do the URLs change? Because the redirects from the Drupal days are a mess.
+L51| Keiko (Strategist): We'd keep URLs where we can. Who owns redirects today?
+L52| Theo Lindqvist (Stackwren, Web Engineer): Honestly? Nobody. Nobody owns the old redirects. They sort of just exist.
+L53| Renata Vossberg (Stackwren, VP of Marketing): Ugh. Okay. We'll figure that out.
+L54| Keiko (Strategist): Okay. Timing. When would you like the first refreshed post live?
+L55| Renata Vossberg (Stackwren, VP of Marketing): December 10th. I want the first one live by December 10th.
+L56| Gwen Adeyemi (Stackwren, Content Lead): Theo, aren't you off around Thanksgiving?
+L57| Theo Lindqvist (Stackwren, Web Engineer): Yeah, about that. I'm out from the 25th through the 30th. And I'm the only one who can deploy.
+L58| Keiko (Strategist): So we'd want the service account sorted before the 25th, so nothing waits on you.
+L59| Theo Lindqvist (Stackwren, Web Engineer): Right. If IT moves, that works.
+L60| Renata Vossberg (Stackwren, VP of Marketing): And I have the board meeting on December 3rd. I need at least a draft to show them by then.
+L61| Keiko (Strategist): A draft by the 3rd, live by the 10th. Got it.
+L62| Wendell Okoro (Stackwren, Head of Sales): Can I go back to the ILS thing? I caught the end of that.
+L63| Gwen Adeyemi (Stackwren, Content Lead): Go ahead.
+L64| Wendell Okoro (Stackwren, Head of Sales): Buyers search for ILS. Systems librarians literally type "ILS vendor" into Google. If we never say it, we don't show up.
+L65| Gwen Adeyemi (Stackwren, Content Lead): Ugh. Okay. Fine. Not in headlines, then. In the body text ILS is okay.
+L66| Renata Vossberg (Stackwren, VP of Marketing): Headlines say catalog, the body can say ILS. Done.
+L67| Keiko (Strategist): Got it. One more big one, the regular report. What do you want to see from us every couple of weeks?
+L68| Renata Vossberg (Stackwren, VP of Marketing): Demo requests. How many demo requests came in through pages you touched. That's what I report up.
+L69| Wendell Okoro (Stackwren, Head of Sales): And whether those turned into deals. It's all in Close, so it should be easy to pull.
+L70| Keiko (Strategist): We can pull that from Close. Every two weeks okay?
+L71| Renata Vossberg (Stackwren, VP of Marketing): Every two weeks is fine.
+L72| Keiko (Strategist): Back to the posts for a second. Gwen, which ones would you pick first?
+L73| Gwen Adeyemi (Stackwren, Content Lead): The self-checkout ones. And the holds posts, since that screen changed. Those get read and they're the most wrong.
+L74| Gwen Adeyemi (Stackwren, Content Lead): Not the privacy ones first, though. Those would sit with Ingrid for ages.
+L75| Renata Vossberg (Stackwren, VP of Marketing): Agreed. Save those for later.
+L76| Keiko (Strategist): Makes sense. Gwen, can you add us as a user on Search Console?
+L77| Gwen Adeyemi (Stackwren, Content Lead): Yes, today. That one I actually have the login for.
+L78| Keiko (Strategist): And Close, is that you, Wendell, or Renata?
+L79| Wendell Okoro (Stackwren, Head of Sales): Me, I'm the admin. I'll connect it this week, just send me what you need.
+L80| Keiko (Strategist): Will do. Let me play it back quickly so nobody's surprised.
+L81| Keiko (Strategist): First agent refreshes the old Drupal-era posts, self-checkout and holds first. A draft by the 3rd, live by the 10th.
+L82| Keiko (Strategist): Renata signs off, privacy topics also go past Ingrid, and the report shows demo requests and deals from Close.
+L83| Gwen Adeyemi (Stackwren, Content Lead): And patrons, not customers. Put that in bold somewhere.
+L84| Keiko (Strategist): In bold. And the IT service account before Theo's out on the 25th.
+L85| Theo Lindqvist (Stackwren, Web Engineer): I'll file it after this call. If it's stuck by Friday I'll start nagging.
+L86| Renata Vossberg (Stackwren, VP of Marketing): Thanks, Keiko. This was useful.
+L87| Keiko (Strategist): Thanks, everyone. I'll send notes this afternoon.

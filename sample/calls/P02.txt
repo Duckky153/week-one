@@ -1,0 +1,107 @@
+# Sample data. Made up.
+# call: P02
+# company: Crumbroute (ordering software for wholesale bakeries, sold to bakery owners and their sales teams)
+# date: 2026-11-16
+# attendees:
+#   Theo | Strategist |
+#   Raphael Odum | Crumbroute | Head of Marketing
+#   Bettina Lowry | Crumbroute | Content Manager
+#   Felix Brandvold | Crumbroute | Web Engineer
+#   Tobias Wren | Crumbroute | Product Marketing Manager
+#   Ingrid Solvang | Crumbroute | Co-founder
+
+L01| Theo (Strategist): Morning, everyone. Can you all hear me okay?
+L02| Raphael Odum (Crumbroute, Head of Marketing): Yep, we've got you. Bettina, I think you're on mute.
+L03| Bettina Lowry (Crumbroute, Content Manager): Sorry. Yes. Hi. Morning.
+L04| Ingrid Solvang (Crumbroute, Co-founder): Hi Theo. Quick warning, I have a hard stop at half past, so if there's founder stuff, ask me first.
+L05| Theo (Strategist): Will do. Then one for you right away. Who needs to see pages before they go out?
+L06| Ingrid Solvang (Crumbroute, Co-founder): Not everything. God, no. But anything about food safety or allergen tracking, I want to read before it's published.
+L07| Ingrid Solvang (Crumbroute, Co-founder): We had a page two years ago that overpromised, and a customer called me about it. I'm not doing that again.
+L08| Theo (Strategist): Understood. And who gives the final yes on everything else?
+L09| Raphael Odum (Crumbroute, Head of Marketing): That's Bettina. She reads every page anyway.
+L10| Bettina Lowry (Crumbroute, Content Manager): Yeah. I read every single page before it goes up, and I'm the final yes.
+L11| Theo (Strategist): Great. Ingrid, while you're here, how should the company be talked about? Any rules?
+L12| Ingrid Solvang (Crumbroute, Co-founder): It's Crumbroute. One word, lowercase r. People write Crumb Route on trade show badges and it drives me nuts.
+L13| Raphael Odum (Crumbroute, Head of Marketing): And, um, the allergen thing. You should say that one, Ingrid.
+L14| Ingrid Solvang (Crumbroute, Co-founder): Right. Never say we guarantee allergen compliance. We help bakeries track allergens. We don't guarantee anything.
+L15| Theo (Strategist): Got it. Track, never guarantee.
+L16| Ingrid Solvang (Crumbroute, Co-founder): Exactly. Okay, I'm going to drop. Raphael has the rest. Nice to meet you, Theo.
+L17| Theo (Strategist): You too, thanks Ingrid.
+L18| Theo (Strategist): Okay. So, the website. Where do new pages go today?
+L19| Raphael Odum (Crumbroute, Head of Marketing): So we were on Squarespace forever. Like, since the very start.
+L20| Felix Brandvold (Crumbroute, Web Engineer): We moved off it in 2024. The site's a custom build now. I built it, I deploy it.
+L21| Raphael Odum (Crumbroute, Head of Marketing): Right, right. Felix rebuilt the whole thing. It's so much faster.
+L22| Theo (Strategist): Nice. So there's no content system, new pages go straight into the code?
+L23| Felix Brandvold (Crumbroute, Web Engineer): Pages are files in our repo. Blog posts too. I push, it goes live.
+L24| Raphael Odum (Crumbroute, Head of Marketing): We've talked about putting the blog on Sanity, so I don't have to bug Felix for every post. But nobody's decided anything.
+L25| Felix Brandvold (Crumbroute, Web Engineer): I'm not against it. I'm just not doing it before January.
+L26| Theo (Strategist): Okay, so for now we'd publish into your custom site. Who gives us access to that?
+L27| Felix Brandvold (Crumbroute, Web Engineer): Me. You'd need access to the repo, and I'm the only one who can add people. And I'm, uh, pretty buried right now.
+L28| Theo (Strategist): Okay. Let's get that on your list early, then. Leads and deals, where do those live?
+L29| Raphael Odum (Crumbroute, Head of Marketing): HubSpot. All the wholesale leads, every demo request, the whole pipeline. That's our CRM.
+L30| Tobias Wren (Crumbroute, Product Marketing Manager): And sales records their calls in HubSpot too. The built-in recorder. That's where I pull call notes from.
+L31| Raphael Odum (Crumbroute, Head of Marketing): We had Gong for a while. We moved off it last year, nobody was opening it.
+L32| Tobias Wren (Crumbroute, Product Marketing Manager): Yeah, HubSpot does it fine. Not fancy, but fine.
+L33| Theo (Strategist): And for search and site traffic, what do you look at?
+L34| Felix Brandvold (Crumbroute, Web Engineer): Google Analytics is on the site. I check it, and Raphael checks it when he's worried.
+L35| Raphael Odum (Crumbroute, Head of Marketing): Which is every day.
+L36| Theo (Strategist): Ha. Okay. Let me ask about what you already have written. Is there a brand guide or a style guide?
+L37| Bettina Lowry (Crumbroute, Content Manager): There's a brand guide from the rebrand. Forty pages, mostly fonts and logo spacing. Nobody reads it.
+L38| Theo (Strategist): Should we be working from it?
+L39| Bettina Lowry (Crumbroute, Content Manager): Sure. It's not wrong, it's just long. Use it.
+L40| Tobias Wren (Crumbroute, Product Marketing Manager): The voice section's actually decent. Page thirty-something.
+L41| Theo (Strategist): Okay. And product documentation, a help center, anything like that?
+L42| Tobias Wren (Crumbroute, Product Marketing Manager): Not really, honestly. Sales just knows it. There's a FAQ page Felix made, but it's like ten questions.
+L43| Felix Brandvold (Crumbroute, Web Engineer): Eight.
+L44| Theo (Strategist): Got it. And for competitors, do you have anything written down?
+L45| Tobias Wren (Crumbroute, Product Marketing Manager): I keep a comparison doc on Ovenbook and the two smaller ones. It's current, I updated it last month.
+L46| Theo (Strategist): Perfect. So who checks what the content says about competitors?
+L47| Bettina Lowry (Crumbroute, Content Manager): I mean, I read every page, so I'd see it.
+L48| Tobias Wren (Crumbroute, Product Marketing Manager): You'd see it, but anything that names Ovenbook or any competitor comes to me. I sign off on that. Nobody else.
+L49| Bettina Lowry (Crumbroute, Content Manager): Fair. That's fair. Competitor stuff goes to Tobias.
+L50| Theo (Strategist): Okay. So Bettina reads everything, and Tobias signs off anything about competitors.
+L51| Tobias Wren (Crumbroute, Product Marketing Manager): Yep. That's right.
+L52| Theo (Strategist): Let's talk about what the first agent should do. What's hurting most right now?
+L53| Raphael Odum (Crumbroute, Head of Marketing): Honestly, we have nothing on half the stuff bakeries search for. Standing orders, delivery cutoffs, holiday volume.
+L54| Bettina Lowry (Crumbroute, Content Manager): We have like thirty blog posts and they're all product announcements. Every single one.
+L55| Tobias Wren (Crumbroute, Product Marketing Manager): And when sales gets asked about cutoffs, they just send a PDF. Which, I made the PDF, so.
+L56| Theo (Strategist): So one option is an agent that writes new articles on topics the site doesn't cover yet.
+L57| Raphael Odum (Crumbroute, Head of Marketing): Yes. That. New articles on the stuff we don't cover at all. That's the first one.
+L58| Bettina Lowry (Crumbroute, Content Manager): Agreed. I'd rather start there than polish the old announcement posts.
+L59| Theo (Strategist): Any topic you'd want first?
+L60| Raphael Odum (Crumbroute, Head of Marketing): Holiday volume. Every bakery we talk to is panicking about December right now.
+L61| Theo (Strategist): And does a holiday volume article touch allergens at all?
+L62| Bettina Lowry (Crumbroute, Content Manager): Probably, a little. Holiday baking is all nuts and seasonal stuff. So yeah, it'll go to Ingrid.
+L63| Theo (Strategist): How long does Ingrid usually take when something does go to her?
+L64| Bettina Lowry (Crumbroute, Content Manager): Depends on the week. She's out at customer bakeries a lot. Could be a day, could be ten.
+L65| Theo (Strategist): Okay. Good to know. So, timing. When do you want the first article live?
+L66| Raphael Odum (Crumbroute, Head of Marketing): First article live by Friday, December 4th.
+L67| Bettina Lowry (Crumbroute, Content Manager): That's tight but doable. If Felix is around.
+L68| Felix Brandvold (Crumbroute, Web Engineer): About that. I'm out Thanksgiving week, the 23rd through the 27th. Back on the 30th.
+L69| Raphael Odum (Crumbroute, Head of Marketing): Ugh. Okay. So we get that one week to get it up before the 4th.
+L70| Theo (Strategist): Then let's aim to have the draft through review before the 20th, so Felix only has to push it.
+L71| Felix Brandvold (Crumbroute, Web Engineer): That works. Send it to me as a file and I'll push it the day I'm back.
+L72| Raphael Odum (Crumbroute, Head of Marketing): And the reason for the 4th, our holiday ordering email goes out on the 7th, and I want to link the article from it.
+L73| Theo (Strategist): Makes sense. Okay, the regular report. What do you want to see in it?
+L74| Raphael Odum (Crumbroute, Head of Marketing): Okay, this is the thing I actually care about.
+L75| Raphael Odum (Crumbroute, Head of Marketing): When a bakery owner asks an AI assistant what ordering software to use, do we show up?
+L76| Raphael Odum (Crumbroute, Head of Marketing): That's it. Are we in the answer or not. Ovenbook always is, and we never are.
+L77| Theo (Strategist): So mentions in AI answers, tracked over time.
+L78| Raphael Odum (Crumbroute, Head of Marketing): Yes. Traffic's nice, but that's what I want in the report.
+L79| Bettina Lowry (Crumbroute, Content Manager): Can we get a copy too? I'd like to see it without asking Raphael for a screenshot.
+L80| Theo (Strategist): Of course, I'll add you both. Tobias, anything from sales calls we should know for the articles?
+L81| Tobias Wren (Crumbroute, Product Marketing Manager): Mostly, people ask what happens when a cafe changes their order after the cutoff. That comes up constantly.
+L82| Raphael Odum (Crumbroute, Head of Marketing): Oh, that's a good second article, actually.
+L83| Theo (Strategist): I'll note it. Back to the site for a second. Felix, is there a blog template, or does each post look different?
+L84| Felix Brandvold (Crumbroute, Web Engineer): There's a template. Title, hero image, body. I can send you an example file.
+L85| Theo (Strategist): That would help a lot. Bettina, how do you want drafts sent to you?
+L86| Bettina Lowry (Crumbroute, Content Manager): Google Docs is fine. I'll comment there, and when I say yes, it goes to Felix.
+L87| Raphael Odum (Crumbroute, Head of Marketing): And Bettina, don't forget the badge thing. Crumbroute, one word.
+L88| Bettina Lowry (Crumbroute, Content Manager): I know. Lowercase r. I've been fixing it for three years.
+L89| Theo (Strategist): Ha. I'll make sure the agent has it. Okay, let me play this back quickly.
+L90| Theo (Strategist): Custom site, Felix pushes. HubSpot for leads and call recordings. First agent writes new articles, first one live December 4th.
+L91| Raphael Odum (Crumbroute, Head of Marketing): Yep. And the report is whether we show up in AI answers.
+L92| Theo (Strategist): Right. I'll send notes today, and the repo access request to Felix.
+L93| Felix Brandvold (Crumbroute, Web Engineer): Send it today and I'll try to do it before I'm out.
+L94| Bettina Lowry (Crumbroute, Content Manager): Thanks, Theo. This was useful.
+L95| Raphael Odum (Crumbroute, Head of Marketing): Talk soon.

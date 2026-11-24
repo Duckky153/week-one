@@ -1,0 +1,42 @@
+# Sample data. Made up. Northpane's CRM export, 2026-11-17.
+deal,stage,fleet,vehicles,competitor,source,created
+Deal 1001,Negotiation,last-mile delivery,40,none,blog,2026-08-16
+Deal 1002,Closed won,municipal fleet,400,Roadwise,paid search,2026-10-22
+Deal 1003,Negotiation,utility fleet,260,none,direct,2026-10-26
+Deal 1004,Proposal,rental fleet,120,other,blog,2026-07-15
+Deal 1005,Proposal,last-mile delivery,120,Roadwise,blog,2026-06-06
+Deal 1006,Closed won,utility fleet,650,unknown,event,2026-10-12
+Deal 1007,Demo,regional trucking,120,other,event,2026-06-08
+Deal 1008,Demo,rental fleet,40,other,blog,2026-09-25
+Deal 1009,Closed lost,regional trucking,650,none,direct,2026-10-21
+Deal 1010,Closed lost,rental fleet,120,none,blog,2026-09-09
+Deal 1011,Negotiation,rental fleet,75,none,referral,2026-09-22
+Deal 1012,Demo,utility fleet,260,Roadwise,blog,2026-07-02
+Deal 1013,Demo,rental fleet,180,none,event,2026-06-01
+Deal 1014,Discovery,last-mile delivery,400,none,outbound,2026-06-26
+Deal 1015,Closed won,rental fleet,120,Roadwise,paid search,2026-07-09
+Deal 1016,Closed lost,last-mile delivery,650,unknown,blog,2026-08-27
+Deal 1017,Discovery,regional trucking,650,none,referral,2026-09-13
+Deal 1018,Closed lost,rental fleet,120,Roadwise,direct,2026-10-27
+Deal 1019,Closed lost,municipal fleet,400,Roadwise,event,2026-09-18
+Deal 1020,Closed won,municipal fleet,120,other,paid search,2026-09-14
+Deal 1021,Closed won,utility fleet,650,none,direct,2026-10-04
+Deal 1022,Closed lost,utility fleet,260,none,blog,2026-06-22
+Deal 1023,Closed lost,municipal fleet,260,other,referral,2026-10-26
+Deal 1024,Discovery,rental fleet,180,Roadwise,paid search,2026-09-06
+Deal 1025,Proposal,rental fleet,75,Roadwise,referral,2026-08-12
+Deal 1026,Closed won,utility fleet,40,none,direct,2026-09-09
+Deal 1027,Demo,municipal fleet,650,other,event,2026-10-08
+Deal 1028,Discovery,utility fleet,180,Roadwise,direct,2026-09-27
+Deal 1029,Closed won,regional trucking,120,Roadwise,blog,2026-10-26
+Deal 1030,Closed lost,last-mile delivery,40,Roadwise,paid search,2026-08-15
+Deal 1031,Closed won,municipal fleet,400,none,direct,2026-10-09
+Deal 1032,Demo,rental fleet,40,unknown,referral,2026-06-13
+Deal 1033,Closed won,municipal fleet,400,none,outbound,2026-10-10
+Deal 1034,Closed lost,last-mile delivery,260,Roadwise,paid search,2026-08-21
+Deal 1035,Discovery,utility fleet,400,none,direct,2026-08-20
+Deal 1036,Proposal,regional trucking,400,none,referral,2026-08-16
+Deal 1037,Closed lost,municipal fleet,400,other,referral,2026-06-18
+Deal 1038,Closed won,rental fleet,650,none,event,2026-09-23
+Deal 1039,Closed won,last-mile delivery,400,none,referral,2026-09-27
+Deal 1040,Discovery,utility fleet,75,Roadwise,blog,2026-07-08

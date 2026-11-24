@@ -1,0 +1,250 @@
+{
+  "call": "S08",
+  "version": "baseline",
+  "state": "read",
+  "facts": [
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L10",
+      "tool": "Webflow",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L12",
+      "tool": "Contentful",
+      "role": "publish"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L14",
+      "tool": "HubSpot",
+      "role": "leads_and_deals"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L16",
+      "tool": "Gong",
+      "role": "sales_calls"
+    },
+    {
+      "slot": "tool",
+      "state": "settled",
+      "line": "L19",
+      "tool": "Google Search Console",
+      "role": "search_data"
+    },
+    {
+      "slot": "site_custom",
+      "state": "settled",
+      "line": "L12",
+      "value": false
+    },
+    {
+      "slot": "approver",
+      "state": "settled",
+      "line": "L89",
+      "person": "Edda Serewyn"
+    },
+    {
+      "slot": "compare_signoff",
+      "state": "settled",
+      "line": "L83",
+      "person": "Ovela Thyren"
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L30",
+      "rule": "Call our customers \"greenhouse operators,\" not \"growers.\".",
+      "never_say": [
+        "growers."
+      ],
+      "evidence": [
+        "L30"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L31",
+      "rule": "Don't use \"growers\" even in a quote.",
+      "never_say": [
+        "growers"
+      ],
+      "evidence": [
+        "L31"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L31",
+      "rule": "Don't call them \"farmers,\" either.",
+      "never_say": [
+        "farmers,"
+      ],
+      "evidence": [
+        "L31"
+      ]
+    },
+    {
+      "slot": "rule",
+      "state": "settled",
+      "line": "L32",
+      "rule": "Don't describe the product as \"hands-free planning\".",
+      "never_say": [
+        "hands-free planning"
+      ],
+      "evidence": [
+        "L32"
+      ]
+    },
+    {
+      "slot": "legal_claim",
+      "state": "settled",
+      "line": "L43",
+      "evidence": [
+        "L43"
+      ]
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "product_docs"
+    },
+    {
+      "slot": "source",
+      "state": "settled",
+      "line": "L87",
+      "kind": "competitor",
+      "stale": true
+    },
+    {
+      "slot": "source",
+      "state": "not_in_call",
+      "kind": "style_guide"
+    },
+    {
+      "slot": "first_agent",
+      "state": "settled",
+      "line": "L87",
+      "goal": "comparison_answers"
+    },
+    {
+      "slot": "live_date",
+      "state": "settled",
+      "line": "L65",
+      "date": "2026-12-07"
+    },
+    {
+      "slot": "report",
+      "state": "settled",
+      "line": "L90",
+      "kind": "leads_or_pipeline"
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L24",
+      "kind": "approval",
+      "evidence": [
+        "L24"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L26",
+      "kind": "approval",
+      "evidence": [
+        "L26"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L46",
+      "kind": "access",
+      "evidence": [
+        "L46"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L65",
+      "kind": "deadline",
+      "evidence": [
+        "L65"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L68",
+      "kind": "deadline",
+      "evidence": [
+        "L68"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L70",
+      "kind": "approval",
+      "evidence": [
+        "L70"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L72",
+      "kind": "approval",
+      "evidence": [
+        "L72"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L81",
+      "kind": "approval",
+      "evidence": [
+        "L81"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L82",
+      "kind": "approval",
+      "evidence": [
+        "L82"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L83",
+      "kind": "approval",
+      "evidence": [
+        "L83"
+      ]
+    },
+    {
+      "slot": "risk",
+      "state": "settled",
+      "line": "L84",
+      "kind": "access",
+      "evidence": [
+        "L84"
+      ]
+    }
+  ]
+}

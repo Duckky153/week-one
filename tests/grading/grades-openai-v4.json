@@ -1,0 +1,15 @@
+[
+  {"id":"S01-L37","verdict":"ok","why":"The line identifies technicians as the buyers’ preferred term over mechanics."},
+  {"id":"S02-L32","verdict":"adds","why":"“Avoid” turns a report of a past event into an instruction."},
+  {"id":"S02-L66","verdict":"ok","why":"The drafted rule restates the line."},
+  {"id":"S03-L77","verdict":"adds","why":"“Staff in technical roles” narrows the line’s reference to techs."},
+  {"id":"S04-L73","verdict":"adds","why":"“When describing your services” narrows the ban to a context the line does not specify."},
+  {"id":"S08-L31","verdict":"ok","why":"The line bans growers even in quotes and also bans calling them farmers."},
+  {"id":"S09-L45","verdict":"ok","why":"The drafted rule restates the line."},
+  {"id":"S09-L46","verdict":"ok","why":"The drafted rule restates the line."},
+  {"id":"S09-L81","verdict":"ok","why":"The drafted rule preserves the result, FAQ, and counsel condition."},
+  {"id":"S10-L39","verdict":"ok","why":"The drafted rule restates the line."},
+  {"id":"S10-L40","verdict":"ok","why":"“Without a u” and “not with a 'u'” mean the same thing here."},
+  {"id":"S10-L41","verdict":"ok","why":"The drafted rule restates the line."},
+  {"id":"S10-L51","verdict":"ok","why":"The preceding context identifies legal as the party who has not cleared the result."}
+]

@@ -1,0 +1,469 @@
+{
+ "call": "S07",
+ "version": "v4-repeat",
+ "state": "read",
+ "facts": [
+  {
+   "slot": "approver",
+   "state": "confirm",
+   "maybe_line": "L79",
+   "p": 0.97
+  },
+  {
+   "slot": "compare_signoff",
+   "state": "not_in_call",
+   "p": 0.12
+  },
+  {
+   "slot": "first_agent",
+   "state": "confirm",
+   "maybe_line": "L57"
+  },
+  {
+   "slot": "live_date",
+   "state": "settled",
+   "date": "2026-12-10",
+   "line": "L60"
+  },
+  {
+   "slot": "report",
+   "state": "settled",
+   "kind": "other",
+   "line": "L70"
+  },
+  {
+   "slot": "site_custom",
+   "state": "settled",
+   "value": true,
+   "line": "L10"
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "state": "settled",
+   "stale": false,
+   "line": "L43"
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "state": "not_in_call",
+   "p": 0.03
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "state": "settled",
+   "stale": true,
+   "line": "L40"
+  },
+  {
+   "slot": "tool",
+   "tool": "Pipedrive",
+   "role": "leads_and_deals",
+   "state": "settled",
+   "line": "L19"
+  },
+  {
+   "slot": "tool",
+   "tool": "Google Analytics",
+   "role": "search_data",
+   "state": "confirm",
+   "maybe_line": "L21"
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L36",
+   "evidence": [
+    "L36"
+   ],
+   "draft": {
+    "text": "Use the term \"partner museums\" \u2014 never \"clients\".",
+    "source": "writer",
+    "held": [
+     "a dash"
+    ],
+    "code_held": true,
+    "shown": "The museums are partner museums. Always. Never clients. They really don't like being called clients.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L38",
+   "evidence": [
+    "L38"
+   ],
+   "draft": {
+    "text": "Avoid saying we\u2019re PCI certified. Our processor is. We\u2019re not.",
+    "source": "writer",
+    "held": [
+     "more than one sentence"
+    ],
+    "code_held": true,
+    "shown": "And please never say we're PCI certified. Our payment processor is. We're not, and someone wrote that once. Our lawyer was not happy.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "other",
+   "line": "L12",
+   "evidence": [
+    "L12",
+    "L13"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "person_away",
+   "line": "L17",
+   "evidence": [
+    "L17"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "approval",
+   "line": "L34",
+   "evidence": [
+    "L34"
+   ]
+  }
+ ],
+ "open": [
+  {
+   "slot": "tool",
+   "role": "sales_calls",
+   "state": "not_in_call"
+  }
+ ],
+ "maybes": {
+  "maybe_rules": [
+   "L37"
+  ],
+  "maybe_legal": []
+ },
+ "per_line": {
+  "L02": {
+   "rule": 0.01,
+   "risk": 0.07,
+   "legal": 0.01
+  },
+  "L03": {
+   "rule": 0.01,
+   "risk": 0.09,
+   "legal": 0.01
+  },
+  "L04": {
+   "rule": 0.01,
+   "risk": 0.09,
+   "legal": 0.02
+  },
+  "L06": {
+   "rule": 0.01,
+   "risk": 0.04,
+   "legal": 0.01
+  },
+  "L08": {
+   "rule": 0.01,
+   "risk": 0.07,
+   "legal": 0.02
+  },
+  "L09": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.01
+  },
+  "L10": {
+   "rule": 0.02,
+   "risk": 0.45,
+   "legal": 0.03
+  },
+  "L12": {
+   "rule": 0.02,
+   "risk": 0.83,
+   "legal": 0.02
+  },
+  "L13": {
+   "rule": 0.02,
+   "risk": 0.88,
+   "legal": 0.02
+  },
+  "L14": {
+   "rule": 0.02,
+   "risk": 0.12,
+   "legal": 0.02
+  },
+  "L15": {
+   "rule": 0.18,
+   "risk": 0.12,
+   "legal": 0.03
+  },
+  "L17": {
+   "rule": 0.01,
+   "risk": 0.84,
+   "legal": 0.01
+  },
+  "L19": {
+   "rule": 0.02,
+   "risk": 0.06,
+   "legal": 0.02
+  },
+  "L21": {
+   "rule": 0.02,
+   "risk": 0.08,
+   "legal": 0.03
+  },
+  "L23": {
+   "rule": 0.01,
+   "risk": 0.11,
+   "legal": 0.04
+  },
+  "L24": {
+   "rule": 0.01,
+   "risk": 0.08,
+   "legal": 0.02
+  },
+  "L25": {
+   "rule": 0.02,
+   "risk": 0.1,
+   "legal": 0.04
+  },
+  "L26": {
+   "rule": 0.01,
+   "risk": 0.05,
+   "legal": 0.02
+  },
+  "L28": {
+   "rule": 0.03,
+   "risk": 0.44,
+   "legal": 0.03
+  },
+  "L29": {
+   "rule": 0.02,
+   "risk": 0.22,
+   "legal": 0.02
+  },
+  "L30": {
+   "rule": 0.02,
+   "risk": 0.1,
+   "legal": 0.02
+  },
+  "L31": {
+   "rule": 0.09,
+   "risk": 0.69,
+   "legal": 0.03
+  },
+  "L32": {
+   "rule": 0.02,
+   "risk": 0.06,
+   "legal": 0.02
+  },
+  "L34": {
+   "rule": 0.02,
+   "risk": 0.79,
+   "legal": 0.03
+  },
+  "L36": {
+   "rule": 0.96,
+   "risk": 0.08,
+   "legal": 0.04
+  },
+  "L37": {
+   "rule": 0.66,
+   "risk": 0.04,
+   "legal": 0.04
+  },
+  "L38": {
+   "rule": 0.98,
+   "risk": 0.1,
+   "legal": 0.35
+  },
+  "L40": {
+   "rule": 0.02,
+   "risk": 0.11,
+   "legal": 0.02
+  },
+  "L41": {
+   "rule": 0.02,
+   "risk": 0.09,
+   "legal": 0.02
+  },
+  "L43": {
+   "rule": 0.03,
+   "risk": 0.06,
+   "legal": 0.03
+  },
+  "L45": {
+   "rule": 0.02,
+   "risk": 0.07,
+   "legal": 0.02
+  },
+  "L47": {
+   "rule": 0.03,
+   "risk": 0.08,
+   "legal": 0.02
+  },
+  "L48": {
+   "rule": 0.02,
+   "risk": 0.09,
+   "legal": 0.02
+  },
+  "L50": {
+   "rule": 0.02,
+   "risk": 0.67,
+   "legal": 0.02
+  },
+  "L51": {
+   "rule": 0.02,
+   "risk": 0.14,
+   "legal": 0.03
+  },
+  "L52": {
+   "rule": 0.02,
+   "risk": 0.08,
+   "legal": 0.02
+  },
+  "L53": {
+   "rule": 0.05,
+   "risk": 0.14,
+   "legal": 0.03
+  },
+  "L54": {
+   "rule": 0.02,
+   "risk": 0.11,
+   "legal": 0.03
+  },
+  "L55": {
+   "rule": 0.02,
+   "risk": 0.12,
+   "legal": 0.03
+  },
+  "L56": {
+   "rule": 0.03,
+   "risk": 0.1,
+   "legal": 0.02
+  },
+  "L57": {
+   "rule": 0.05,
+   "risk": 0.19,
+   "legal": 0.02
+  },
+  "L58": {
+   "rule": 0.03,
+   "risk": 0.07,
+   "legal": 0.02
+  },
+  "L60": {
+   "rule": 0.02,
+   "risk": 0.09,
+   "legal": 0.02
+  },
+  "L61": {
+   "rule": 0.02,
+   "risk": 0.06,
+   "legal": 0.01
+  },
+  "L63": {
+   "rule": 0.02,
+   "risk": 0.18,
+   "legal": 0.01
+  },
+  "L65": {
+   "rule": 0.09,
+   "risk": 0.13,
+   "legal": 0.03
+  },
+  "L67": {
+   "rule": 0.01,
+   "risk": 0.04,
+   "legal": 0.02
+  },
+  "L68": {
+   "rule": 0.02,
+   "risk": 0.13,
+   "legal": 0.03
+  },
+  "L69": {
+   "rule": 0.02,
+   "risk": 0.27,
+   "legal": 0.02
+  },
+  "L70": {
+   "rule": 0.02,
+   "risk": 0.07,
+   "legal": 0.02
+  },
+  "L72": {
+   "rule": 0.02,
+   "risk": 0.06,
+   "legal": 0.01
+  },
+  "L74": {
+   "rule": 0.01,
+   "risk": 0.08,
+   "legal": 0.02
+  },
+  "L76": {
+   "rule": 0.01,
+   "risk": 0.41,
+   "legal": 0.02
+  },
+  "L78": {
+   "rule": 0.04,
+   "risk": 0.14,
+   "legal": 0.02
+  },
+  "L79": {
+   "rule": 0.02,
+   "risk": 0.08,
+   "legal": 0.02
+  },
+  "L81": {
+   "rule": 0.04,
+   "risk": 0.07,
+   "legal": 0.02
+  },
+  "L82": {
+   "rule": 0.01,
+   "risk": 0.06,
+   "legal": 0.02
+  },
+  "L83": {
+   "rule": 0.02,
+   "risk": 0.2,
+   "legal": 0.02
+  },
+  "L84": {
+   "rule": 0.01,
+   "risk": 0.15,
+   "legal": 0.01
+  },
+  "L86": {
+   "rule": 0.02,
+   "risk": 0.08,
+   "legal": 0.03
+  },
+  "L88": {
+   "rule": 0.02,
+   "risk": 0.12,
+   "legal": 0.02
+  },
+  "L89": {
+   "rule": 0.01,
+   "risk": 0.03,
+   "legal": 0.02
+  }
+ },
+ "fingerprints": [
+  "a1a58213e0443dfe",
+  "adc3e50e5f7c676c"
+ ],
+ "tokens": 66470
+}

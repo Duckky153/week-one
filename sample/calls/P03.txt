@@ -1,0 +1,107 @@
+# Sample data. Made up.
+# call: P03
+# company: Tailwick (appointment scheduling software for veterinary clinics, sold to practice owners and managers)
+# date: 2026-11-17
+# attendees:
+#   Nadia | Strategist |
+#   Lucinda Farrow | Tailwick | Director of Marketing
+#   Ezra Pellicano | Tailwick | Content Marketing Manager
+#   Imani Hartwell | Tailwick | Demand Generation Manager
+#   Callum Ostrowski | Tailwick | Head of Product
+
+L01| Nadia (Strategist): Hi, hi. Thanks for squeezing this in. I know Tuesdays are packed for you.
+L02| Lucinda Farrow (Tailwick, Director of Marketing): Every day is packed. Sorry, I'm eating lunch, I'll mute when I'm chewing.
+L03| Imani Hartwell (Tailwick, Demand Generation Manager): Callum said he'd join at quarter past. He's stuck in a sprint review.
+L04| Nadia (Strategist): Totally fine. Can we start with your site? Where do new pages and posts go?
+L05| Ezra Pellicano (Tailwick, Content Marketing Manager): WordPress. The blog, the feature pages, the whole site. That's where everything gets published.
+L06| Nadia (Strategist): And who can log in and publish on it?
+L07| Ezra Pellicano (Tailwick, Content Marketing Manager): Me and Imani. It used to be a nightmare, the agency had the only admin login. But that's fixed, I'm an admin now.
+L08| Nadia (Strategist): Good. Leads and deals, where do you track those?
+L09| Imani Hartwell (Tailwick, Demand Generation Manager): Salesforce. Every lead, every opportunity. That's our CRM.
+L10| Imani Hartwell (Tailwick, Demand Generation Manager): Getting you a Salesforce login is another story, though. That goes through IT, and IT takes like two weeks for anything.
+L11| Nadia (Strategist): Do we need a full login at first, or could someone pull a report for us?
+L12| Imani Hartwell (Tailwick, Demand Generation Manager): A report's probably fine at first. But I'd rather start the IT request now, it's slow either way.
+L13| Nadia (Strategist): Makes sense. Sales calls, are those recorded?
+L14| Ezra Pellicano (Tailwick, Content Marketing Manager): Yeah, sales uses Fathom. Every demo's recorded in there. I go through the calls when I need customer quotes.
+L15| Nadia (Strategist): And search data. Search Console, rankings, anything you look at?
+L16| Imani Hartwell (Tailwick, Demand Generation Manager): So, rankings come from the SEO agency. They send a PDF every month. I genuinely don't know what tool they use.
+L17| Lucinda Farrow (Tailwick, Director of Marketing): We're looking at Semrush, actually. We had a demo last week. Nobody's bought anything.
+L18| Nadia (Strategist): Okay, good to know. Let's do approvals. Who gives the final yes before a page goes live?
+L19| Imani Hartwell (Tailwick, Demand Generation Manager): Lucinda. Everything goes through Lucinda.
+L20| Lucinda Farrow (Tailwick, Director of Marketing): Yes. For now, I'm the final yes.
+L21| Nadia (Strategist): And anyone else who needs to look at certain pages?
+L22| Ezra Pellicano (Tailwick, Content Marketing Manager): Dr. Lindqvist, our vet advisor. Anything clinical, vaccines, how a procedure works, she reads it first.
+L23| Ezra Pellicano (Tailwick, Content Marketing Manager): She's a practicing vet, so she reads things on Sunday nights. Miss a Sunday and that's another week.
+L24| Nadia (Strategist): Got it. Lucinda, brand rules? Words you love, words you hate?
+L25| Lucinda Farrow (Tailwick, Director of Marketing): Pet owners. Never pet parents. I know everyone says it. We don't.
+L26| Ezra Pellicano (Tailwick, Content Marketing Manager): And no AI anywhere. Not in headlines, not in the copy, nowhere. People are so tired of it.
+L27| Lucinda Farrow (Tailwick, Director of Marketing): Hm. Yes. Mostly.
+L28| Imani Hartwell (Tailwick, Demand Generation Manager): Oh, and the word easy. Every time someone writes easy or simple, practice managers think it's a toy.
+L29| Lucinda Farrow (Tailwick, Director of Marketing): Right. They run a four-vet clinic with a line out the door. Simple sounds like we've never been inside one.
+L30| Nadia (Strategist): Okay. Pet owners, and steer away from easy and simple. And AI, I'll come back to that one.
+L31| Lucinda Farrow (Tailwick, Director of Marketing): Ha. Yes, come back to it.
+L32| Nadia (Strategist): Is there a style guide, or anything written down on voice?
+L33| Ezra Pellicano (Tailwick, Content Marketing Manager): Nope. We keep saying we'll write one.
+L34| Callum Ostrowski (Tailwick, Head of Product): Hi, sorry, sorry. Sprint review. Where are we?
+L35| Nadia (Strategist): Perfect timing, actually. What should the writing draw on for the product itself?
+L36| Callum Ostrowski (Tailwick, Head of Product): The help center. That's the source of truth. It's accurate, we update it every release.
+L37| Nadia (Strategist): Great. Are there numbers you use a lot, in sales or on the site?
+L38| Imani Hartwell (Tailwick, Demand Generation Manager): The big one, clinics on Tailwick see about thirty percent fewer no-shows. That's our own data, across about four hundred clinics.
+L39| Callum Ostrowski (Tailwick, Head of Product): Thirty-one, technically. But yes.
+L40| Ezra Pellicano (Tailwick, Content Marketing Manager): And Kennelwise says they cut no-shows in half, which, I would love to see that math.
+L41| Lucinda Farrow (Tailwick, Director of Marketing): Nobody has seen that math.
+L42| Nadia (Strategist): Ha. I'll flag the thirty percent so it gets checked on your side before anything with it publishes.
+L43| Callum Ostrowski (Tailwick, Head of Product): I can send the backup for it. It's a spreadsheet, but it's real.
+L44| Nadia (Strategist): Okay. Now the first agent. What do you want it doing first?
+L45| Lucinda Farrow (Tailwick, Director of Marketing): Honestly, I want us mentioned. Other sites, vet association blogs, the industry newsletters. Kennelwise is everywhere and we're nowhere.
+L46| Lucinda Farrow (Tailwick, Director of Marketing): So, getting us mentioned and linked. That's my vote for the first one.
+L47| Nadia (Strategist): That's a good one. It does take a while to show results, just so you know.
+L48| Lucinda Farrow (Tailwick, Director of Marketing): That's fine.
+L49| Nadia (Strategist): Imani, anything on the search side I should know before we lock it in?
+L50| Imani Hartwell (Tailwick, Demand Generation Manager): Well, our old posts are tanking. The agency PDF says we lost a bunch of rankings since the summer.
+L51| Ezra Pellicano (Tailwick, Content Marketing Manager): Because half our top posts still talk about the reminder feature we killed in June. People land on them and it's just wrong.
+L52| Callum Ostrowski (Tailwick, Head of Product): And they show the old booking screen. Support gets tickets about it, like, weekly.
+L53| Ezra Pellicano (Tailwick, Content Marketing Manager): And nobody owns those posts. The guy who wrote them left last year, and nobody's touched them since.
+L54| Lucinda Farrow (Tailwick, Director of Marketing): Okay. You know what, scratch the mentions thing. Let's fix the old posts first. Refresh them so they're right.
+L55| Ezra Pellicano (Tailwick, Content Marketing Manager): Yes. Please. Refresh the old ones first.
+L56| Nadia (Strategist): So the first agent refreshes old posts and pages that are out of date, and getting mentioned comes later.
+L57| Lucinda Farrow (Tailwick, Director of Marketing): Right. Old posts first, mentions second.
+L58| Nadia (Strategist): When would you want the first refreshed post live?
+L59| Lucinda Farrow (Tailwick, Director of Marketing): Can we say the 10th? I want at least one fixed post up by the 10th.
+L60| Imani Hartwell (Tailwick, Demand Generation Manager): That's a Thursday, right? Yeah, the 10th works for me.
+L61| Callum Ostrowski (Tailwick, Head of Product): Heads up, I'm off the 30th through December 4th. If you need screenshots or the no-show data, grab it before then.
+L62| Nadia (Strategist): Noted. Lucinda, one more on approvals. As the final yes, how fast do you usually turn things around?
+L63| Lucinda Farrow (Tailwick, Director of Marketing): Honestly? Slowly. I'm the bottleneck on everything right now.
+L64| Lucinda Farrow (Tailwick, Director of Marketing): You know what, Ezra should be the final yes on content, not me. He's closer to it. Ezra, are you okay with that?
+L65| Ezra Pellicano (Tailwick, Content Marketing Manager): Oh. Okay. Yeah, I can own that. I'm the final yes.
+L66| Nadia (Strategist): Okay, so Ezra gives the final yes from here on.
+L67| Lucinda Farrow (Tailwick, Director of Marketing): Yes. Ezra.
+L68| Nadia (Strategist): Back to the AI rule. Does it apply to everything? Some of your product pages talk about predicting no-shows.
+L69| Callum Ostrowski (Tailwick, Head of Product): We do use machine learning for the no-show predictions. It's kind of the whole point of that feature.
+L70| Ezra Pellicano (Tailwick, Content Marketing Manager): Okay, fine. No AI in headlines. In the body it's fine, if we explain what it actually does.
+L71| Lucinda Farrow (Tailwick, Director of Marketing): Yes. That's the version. Headlines, no AI.
+L72| Nadia (Strategist): Got it. Now, the regular report. What do you want to see in it?
+L73| Imani Hartwell (Tailwick, Demand Generation Manager): Demo requests from the blog are, like, four a month. That's not going to move fast, so I don't need it in there.
+L74| Lucinda Farrow (Tailwick, Director of Marketing): What I want is rankings. Are the refreshed posts climbing back up. And organic traffic to them.
+L75| Ezra Pellicano (Tailwick, Content Marketing Manager): Rankings and traffic on the refreshed posts. That's the report.
+L76| Nadia (Strategist): Weekly, or every two weeks?
+L77| Lucinda Farrow (Tailwick, Director of Marketing): Every two weeks. Weekly, I'll just stare at it.
+L78| Nadia (Strategist): Fair. Which posts do you want first?
+L79| Ezra Pellicano (Tailwick, Content Marketing Manager): The no-show reminder posts. There are four of them, and they're the worst.
+L80| Imani Hartwell (Tailwick, Demand Generation Manager): Those are also the ones the agency PDF says dropped the most.
+L81| Nadia (Strategist): Okay, we'll start there. Would those go to Dr. Lindqvist?
+L82| Ezra Pellicano (Tailwick, Content Marketing Manager): One of them, maybe. It mentions vaccine reminders. The rest are just scheduling.
+L83| Nadia (Strategist): Then let's do the three non-clinical ones first, so the 10th doesn't depend on a Sunday.
+L84| Ezra Pellicano (Tailwick, Content Marketing Manager): Yeah, good call. Let's do that.
+L85| Callum Ostrowski (Tailwick, Head of Product): I'll send current screenshots of the booking flow. The old ones are all over those posts.
+L86| Nadia (Strategist): Perfect, that saves a lot of time.
+L87| Imani Hartwell (Tailwick, Demand Generation Manager): Oh, the Salesforce request. Should I just send it to IT today?
+L88| Nadia (Strategist): Yes, please, today. Even if we start with a report.
+L89| Imani Hartwell (Tailwick, Demand Generation Manager): Okay. I'll copy you on it.
+L90| Nadia (Strategist): Quick recap. WordPress for the site, Salesforce for leads, Fathom for calls, and rankings come from the agency for now.
+L91| Nadia (Strategist): Ezra's the final yes, Dr. Lindqvist reads anything clinical. First agent refreshes old posts, first one live the 10th.
+L92| Lucinda Farrow (Tailwick, Director of Marketing): That's it. And pet owners, never pet parents. Put that one in bold.
+L93| Ezra Pellicano (Tailwick, Content Marketing Manager): And no AI in headlines.
+L94| Nadia (Strategist): Got both. I'll send notes this afternoon.
+L95| Lucinda Farrow (Tailwick, Director of Marketing): Thanks Nadia. Sorry about the chewing.
+L96| Nadia (Strategist): Ha, no problem at all. Talk soon.

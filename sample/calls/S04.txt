@@ -1,0 +1,95 @@
+# Sample data. Made up.
+# call: S04
+# company: Lintfield (monitoring software for commercial laundries)
+# date: 2026-11-18
+# attendees:
+#   Ruth | Strategist |
+#   Harriet Osei | Lintfield | VP of Marketing
+#   Ezra Kowalczyk | Lintfield | Content Marketing Manager
+#   Bettina Sorensen | Lintfield | Marketing Operations Manager
+#   Nadim Farrow | Lintfield | Solutions Engineer
+
+L01| Ruth (Strategist): Morning, everyone. I'm Ruth, I'll be working with you on the rollout. Shall we go around quickly?
+L02| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Sure, I'll start. Ezra, content marketing. Blog, case studies, the newsletter, most of the words on the site.
+L03| Bettina Sorensen (Lintfield, Marketing Operations Manager): Bettina, marketing ops. If it has a login, it's probably mine.
+L04| Harriet Osei (Lintfield, VP of Marketing): Harriet. I run marketing. Sorry, I'm at a customer's plant today, so if I cut out, blame the dryers.
+L05| Ruth (Strategist): No problem. Is anyone else joining?
+L06| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Nadim, our solutions engineer, should pop in. He knows the product better than any of us.
+L07| Ruth (Strategist): Great. Let's start with the site. Where do new pages get published?
+L08| Bettina Sorensen (Lintfield, Marketing Operations Manager): Everything's on HubSpot. The website and the blog are both on the HubSpot CMS, so every new page gets published there.
+L09| Bettina Sorensen (Lintfield, Marketing Operations Manager): And HubSpot is our CRM too. Leads, deals, the whole pipeline lives in there.
+L10| Ezra Kowalczyk (Lintfield, Content Marketing Manager): We moved off WordPress last year. Took the blog over in, like, March. Best decision we made.
+L11| Bettina Sorensen (Lintfield, Marketing Operations Manager): Mostly. The redirects took me a month.
+L12| Ruth (Strategist): One system for pages and leads, that helps. So we'd need a HubSpot user to publish?
+L13| Bettina Sorensen (Lintfield, Marketing Operations Manager): Right, and here's the snag. We're at our seat limit. A new user needs finance to sign off, and that's usually two weeks.
+L14| Ruth (Strategist): Okay. Can we start that request this week?
+L15| Bettina Sorensen (Lintfield, Marketing Operations Manager): I'll put it in today. No promises on finance.
+L16| Ruth (Strategist): Thanks. Who gives the final yes before a page goes live?
+L17| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Our VP of Marketing signs off on everything. Nothing publishes without that.
+L18| Ezra Kowalczyk (Lintfield, Content Marketing Manager): But, um, Gerald, our founder, wants to see anything with a number in it. Water savings, uptime, anything like that.
+L19| Ruth (Strategist): Does Gerald approve those pages, or review them?
+L20| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Reviews. The VP of Marketing still gives the final yes. But Gerald can sit on a page for a week if he's traveling.
+L21| Harriet Osei (Lintfield, VP of Marketing): He does sit on things. Sorry, can you hear me? I'm getting an echo.
+L22| Ruth (Strategist): We can hear you. Okay, words. What should we always or never say?
+L23| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Big one. Commercial laundries, or laundry operators. Never laundromats. We don't sell to laundromats, and it makes us sound tiny.
+L24| Harriet Osei (Lintfield, VP of Marketing): And don't say we're certified. For anything. We're not ISO certified, we're not anything certified. Just don't use the word.
+L25| Ruth (Strategist): Clear. Is there a brand guide or style guide we should follow?
+L26| Ezra Kowalczyk (Lintfield, Content Marketing Manager): There's a brand guide. Nobody reads it.
+L27| Bettina Sorensen (Lintfield, Marketing Operations Manager): Nobody's opened it in a year. I checked the file history once.
+L28| Ezra Kowalczyk (Lintfield, Content Marketing Manager): And it's out of date anyway. It's from before the rebrand. Old colors, old tagline, the old product name.
+L29| Ruth (Strategist): Okay, so we lean on what you tell us over that guide. What about competitor material?
+L30| Ezra Kowalczyk (Lintfield, Content Marketing Manager): We have Rinsegrid's sales deck. Someone grabbed it at a trade show. That's about it.
+L31| Nadim Farrow (Lintfield, Solutions Engineer): Hey, sorry, sorry. Customer call ran over. What did I miss?
+L32| Ezra Kowalczyk (Lintfield, Content Marketing Manager): We were just admitting we don't have battlecards.
+L33| Nadim Farrow (Lintfield, Solutions Engineer): We don't. I just answer that stuff live on every demo.
+L34| Ruth (Strategist): Welcome, Nadim. Quick one for you. Where are sales calls recorded?
+L35| Nadim Farrow (Lintfield, Solutions Engineer): Fireflies. Every demo and every sales call gets recorded in Fireflies. I go back through them a lot.
+L36| Ruth (Strategist): Great. And product material, docs we can draw from?
+L37| Nadim Farrow (Lintfield, Solutions Engineer): Our product docs are on GitBook. They're current, we update them every release. Could be better written, honestly, but they're current.
+L38| Ruth (Strategist): Good. What do buyers usually ask you on those demos?
+L39| Nadim Farrow (Lintfield, Solutions Engineer): Mostly water. Laundries spend a fortune on water, so it's always "how much will this save us."
+L40| Nadim Farrow (Lintfield, Solutions Engineer): And our customers cut water use about eighteen percent in the first six months. That's from our own pilot data.
+L41| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Which is exactly the kind of number Gerald wants to see. And legal, probably.
+L42| Nadim Farrow (Lintfield, Solutions Engineer): Then they ask about Rinsegrid. Rinsegrid claims thirty percent energy savings. Nobody's ever seen where that comes from.
+L43| Harriet Osei (Lintfield, VP of Marketing): Every buyer brings that number up. It's exhausting.
+L44| Ruth (Strategist): Okay. So for the first agent, a couple of directions could work here. What's top of mind for you?
+L45| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Honestly, I'd want old posts refreshed. Half the blog still talks about our first sensor, the one we stopped selling.
+L46| Harriet Osei (Lintfield, VP of Marketing): Or the regulation side. Water rules keep changing, and nobody in our space writes about it well. That could be ours.
+L47| Ruth (Strategist): Either could work. Refreshing old posts is quicker to show. Following the regulation news builds over time.
+L48| Nadim Farrow (Lintfield, Solutions Engineer): From the demo side, the water savings questions come up every single time. For what it's worth.
+L49| Harriet Osei (Lintfield, VP of Marketing): Let's not lock it today. Gerald will have opinions, and I'd rather have him on board than fight it later.
+L50| Harriet Osei (Lintfield, VP of Marketing): I'll talk to him Monday and email you which one.
+L51| Ruth (Strategist): That works. And on timing, do you have a date in mind for the first page?
+L52| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Before Bettina's out would be nice.
+L53| Bettina Sorensen (Lintfield, Marketing Operations Manager): Which is December 14th, by the way. I'm out the 14th through New Year's. And I'm the only HubSpot admin.
+L54| Harriet Osei (Lintfield, VP of Marketing): Let's not promise a date yet. Once we know what the first agent does, we'll pick one.
+L55| Ruth (Strategist): Fair. We'll set it once the first agent is chosen.
+L56| Ruth (Strategist): Who looks after search today? Rankings, the technical side of the site?
+L57| Harriet Osei (Lintfield, VP of Marketing): Nobody, really. It was our product marketer's thing, and she left in the summer. So nobody owns it right now.
+L58| Ezra Kowalczyk (Lintfield, Content Marketing Manager): I look at it sometimes. But it's not anyone's job.
+L59| Ruth (Strategist): Okay. That's where we can help. What do you want the regular report to show?
+L60| Bettina Sorensen (Lintfield, Marketing Operations Manager): Traffic, maybe? That's what the last agency used to report.
+L61| Harriet Osei (Lintfield, VP of Marketing): No. Traffic never told me much. What I want to know is whether we show up in AI answers.
+L62| Harriet Osei (Lintfield, VP of Marketing): When a laundry operator asks one of those assistants who does laundry monitoring, are we in the answer? That's the report.
+L63| Ruth (Strategist): AI answers it is. Every two weeks?
+L64| Harriet Osei (Lintfield, VP of Marketing): Every two weeks is fine. I'll pass it to Gerald monthly.
+L65| Ruth (Strategist): Okay. Bettina, besides the seat, anything else on HubSpot access?
+L66| Bettina Sorensen (Lintfield, Marketing Operations Manager): No, once you have the seat I can set permissions in ten minutes. Blog and landing pages only.
+L67| Ruth (Strategist): Great. And Fireflies, Nadim, can you connect that?
+L68| Nadim Farrow (Lintfield, Solutions Engineer): Yeah, I'm the admin on Fireflies. Send me the steps.
+L69| Ruth (Strategist): Will do. Back to the water number for a second. Who would need to clear that before it's published?
+L70| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Gerald, since it's a number. And legal, I'd assume, because it's a claim about results.
+L71| Harriet Osei (Lintfield, VP of Marketing): Legal for sure. Anything about savings goes to legal and to Gerald before it goes out.
+L72| Ruth (Strategist): Okay. And the certified point, does that cover security too? Could we describe how you handle data?
+L73| Nadim Farrow (Lintfield, Solutions Engineer): Describing what we do is fine. Just never the word certified, like Harriet said.
+L74| Harriet Osei (Lintfield, VP of Marketing): Right.
+L75| Ruth (Strategist): Let me play back what I have. HubSpot for the site, the blog and leads. Fireflies for sales calls.
+L76| Ruth (Strategist): Operators, never laundromats, and never certified. The report shows whether AI answers mention you.
+L77| Ruth (Strategist): Open items are the first agent, once Harriet talks to Gerald, then a date. And the HubSpot seat.
+L78| Bettina Sorensen (Lintfield, Marketing Operations Manager): And me being out from the 14th. Don't forget that one.
+L79| Ruth (Strategist): Not forgetting it.
+L80| Ezra Kowalczyk (Lintfield, Content Marketing Manager): Can I add, the old sensor posts? Even if we don't pick refresh, someone should know they're out there.
+L81| Harriet Osei (Lintfield, VP of Marketing): Noted, Ezra. Gerald first.
+L82| Nadim Farrow (Lintfield, Solutions Engineer): I have to jump to another demo. Ruth, send me the Fireflies stuff.
+L83| Ruth (Strategist): Will do. Thanks, everyone.
+L84| Harriet Osei (Lintfield, VP of Marketing): Thanks, Ruth. Sorry about the dryers.

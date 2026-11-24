@@ -1,0 +1,114 @@
+# Sample data. Made up.
+# call: S01
+# company: Northpane (maintenance software for truck and delivery fleets)
+# date: 2026-11-16
+# attendees:
+#   Theo | Strategist |
+#   Maren Kessling | Northpane | CMO
+#   Wes Pellham | Northpane | Product Marketing Lead
+#   Lee Castellano | Northpane | Marketing Operations
+#   Tomas Rydell | Northpane | Web Engineer
+
+L01| Theo (Strategist): Hi everyone, thanks for making the time. I've got Maren, Wes and Lee so far?
+L02| Maren Kessling (Northpane, CMO): That's us for now. Tomas from web is joining late, he's in the middle of a release.
+L03| Theo (Strategist): No problem. Today's really about getting you live. Tools, sign-off, rules, and what the first agent does.
+L04| Maren Kessling (Northpane, CMO): Sounds good. Um, I've got a hard stop at the half hour, so.
+L05| Theo (Strategist): Got it, I'll keep us moving. Let's start with the website. Where does the blog live today?
+L06| Lee Castellano (Northpane, Marketing Operations): The blog's on WordPress. Has been since before I got here.
+L07| Maren Kessling (Northpane, CMO): I think that's right? Tomas would know for sure. He's been doing a lot on the site.
+L08| Theo (Strategist): Okay, we'll check with him when he's on. Where do your leads and deals live?
+L09| Lee Castellano (Northpane, Marketing Operations): HubSpot. Leads, deals, pretty much everything sales touches.
+L10| Lee Castellano (Northpane, Marketing Operations): And marketing email goes out of HubSpot too. The newsletter, webinar invites, that kind of thing.
+L11| Theo (Strategist): Great. And sales calls, are those recorded anywhere?
+L12| Wes Pellham (Northpane, Product Marketing Lead): Yeah, Gong. Sales records basically every demo in Gong.
+L13| Theo (Strategist): Good, that's usually where the best buyer questions are. What do you use for search data?
+L14| Wes Pellham (Northpane, Product Marketing Lead): Oh, and the reps tag Roadwise in Gong now. If that helps.
+L15| Lee Castellano (Northpane, Marketing Operations): For search it's Google Search Console. I look at it most Mondays. I mean, when I remember.
+L16| Lee Castellano (Northpane, Marketing Operations): We had a Semrush seat for a while. Let it lapse in the spring, budget thing.
+L17| Theo (Strategist): Okay. And Wes, you mentioned Roadwise. Is that who comes up most in deals?
+L18| Maren Kessling (Northpane, CMO): Roadwise. It's always Roadwise.
+L19| Maren Kessling (Northpane, CMO): About a third of our deals mention Roadwise at some point. Sometimes they're the ones we're replacing.
+L20| Wes Pellham (Northpane, Product Marketing Lead): And they're louder than us. They've got a comparison page against, like, everyone.
+L21| Theo (Strategist): Is there a battlecard or anything like that we could load?
+L22| Wes Pellham (Northpane, Product Marketing Lead): There's a battlecard. It's about two years old, though.
+L23| Wes Pellham (Northpane, Product Marketing Lead): Roadwise has shipped a ton since then. Half of it's probably wrong now.
+L24| Theo (Strategist): Okay, so we'd use it carefully and flag it as out of date.
+L25| Wes Pellham (Northpane, Product Marketing Lead): Right. And, um, anything we say about competitors goes through me. Every line.
+L26| Wes Pellham (Northpane, Product Marketing Lead): Sales got us in hot water last year, saying stuff about Roadwise we couldn't back up.
+L27| Theo (Strategist): Makes sense. So Wes signs off on competitor claims.
+L28| Maren Kessling (Northpane, CMO): Yes. Wes on anything competitive.
+L29| Wes Pellham (Northpane, Product Marketing Lead): Oh, and Roadwise says "bank-grade security" all over their site. No idea what it means.
+L30| Maren Kessling (Northpane, CMO): Buyers do ask about it, though. Every time.
+L31| Theo (Strategist): Noted. What about your own product material? Docs, help articles?
+L32| Lee Castellano (Northpane, Marketing Operations): The help center's on Intercom. Those docs are current, support updates them every release.
+L33| Theo (Strategist): Great, that's a good source. Any style guide or brand guide?
+L34| Lee Castellano (Northpane, Marketing Operations): There's a brand deck from the rebrand, somewhere. I don't think anyone's opened it since.
+L35| Maren Kessling (Northpane, CMO): Nobody reads it. I wouldn't load it, it's mostly logos and colors.
+L36| Theo (Strategist): Fair enough. Then let's get the rules straight from you. What do we have to get right?
+L37| Wes Pellham (Northpane, Product Marketing Lead): Okay, so, our buyers run shops. It's technicians. "Mechanics" reads like a corner garage to them.
+L38| Maren Kessling (Northpane, CMO): And it's Northpane, one word, small p. People write NorthPane all the time. Never that.
+L39| Lee Castellano (Northpane, Marketing Operations): Totally different thing, but we're SOC 2 certified. I'd want that on every page.
+L40| Theo (Strategist): Good to know. Anything like that, we'll mark as a claim to check before it publishes.
+L41| Wes Pellham (Northpane, Product Marketing Lead): Related, um. Don't say we're DOT approved. That's not a thing for software.
+L42| Maren Kessling (Northpane, CMO): Right, please. That one's a hard no.
+L43| Theo (Strategist): Clear. Anything on tone or voice?
+L44| Maren Kessling (Northpane, CMO): Honestly, just make it good. I'll know it when I see it.
+L45| Tomas Rydell (Northpane, Web Engineer): Hey, sorry, sorry. The release went sideways. What'd I miss?
+L46| Maren Kessling (Northpane, CMO): Perfect timing. Lee said the blog's on WordPress, is that right?
+L47| Tomas Rydell (Northpane, Web Engineer): Oh, no. We moved off WordPress in August. The site's our own build now.
+L48| Tomas Rydell (Northpane, Web Engineer): Engineering owns it. Blog, product pages, all of it.
+L49| Lee Castellano (Northpane, Marketing Operations): Huh. Okay, I still have the old login bookmarked.
+L50| Maren Kessling (Northpane, CMO): Wait, August? I thought that was next year.
+L51| Tomas Rydell (Northpane, Web Engineer): No, it went out in August. There was an email. Lee, I'll send you the new one.
+L52| Theo (Strategist): Good to know. So, for us to publish pages, what would we need from you?
+L53| Tomas Rydell (Northpane, Web Engineer): Access to the publishing side of our build. That's me, or someone on my team.
+L54| Tomas Rydell (Northpane, Web Engineer): But not before Wednesday. This release is eating my whole week.
+L55| Theo (Strategist): Okay. Let's come back to that when we get to dates.
+L56| Theo (Strategist): So, the first agent. My suggestion would be new articles, on topics your site doesn't cover yet.
+L57| Maren Kessling (Northpane, CMO): Hm. I'd almost rather fix what we have. There's years of old posts that are just stale.
+L58| Lee Castellano (Northpane, Marketing Operations): Some of them still say we integrate with stuff we dropped.
+L59| Theo (Strategist): Refreshing old posts is a solid first job. Want to start there?
+L60| Maren Kessling (Northpane, CMO): Maybe. Actually, no, wait.
+L61| Maren Kessling (Northpane, CMO): What really costs us is the comparison stuff. Buyers keep asking how we stack up against Roadwise.
+L62| Maren Kessling (Northpane, CMO): So comparison pages. Let's start there. The old posts can wait.
+L63| Wes Pellham (Northpane, Product Marketing Lead): Yes, please. Sales gets that question on almost every call.
+L64| Theo (Strategist): Great. So comparison pages that answer what buyers ask on calls. What comes up most?
+L65| Wes Pellham (Northpane, Product Marketing Lead): Um, how long setup takes. Whether it works with their telematics. Security, because of the Roadwise thing.
+L66| Maren Kessling (Northpane, CMO): And parts inventory. Roadwise pushes their parts module hard.
+L67| Theo (Strategist): That's a good first list. I'll pull the rest from Gong.
+L68| Lee Castellano (Northpane, Marketing Operations): I can get you into Gong today, by the way. That one's easy.
+L69| Wes Pellham (Northpane, Product Marketing Lead): And again, anything with Roadwise in it comes to me before it goes anywhere.
+L70| Theo (Strategist): Got it. So, sign-off more generally. Who gives the final yes before a page goes live on the site?
+L71| Maren Kessling (Northpane, CMO): That was Ellis. He ran content, but he left in October.
+L72| Lee Castellano (Northpane, Marketing Operations): Yeah, and since then stuff mostly just sits in drafts.
+L73| Maren Kessling (Northpane, CMO): I can't read every page, honestly. I'll find someone.
+L74| Theo (Strategist): Okay. I'll flag that as open for now.
+L75| Wes Pellham (Northpane, Product Marketing Lead): Competitor stuff is still me, whoever ends up with the rest.
+L76| Theo (Strategist): Good. Let's talk about the report. What do you want to see in it every couple of weeks?
+L77| Maren Kessling (Northpane, CMO): Traffic going up. I want to see traffic to the site climbing.
+L78| Maren Kessling (Northpane, CMO): Our CEO asks me every month why Roadwise shows up in search and we don't.
+L79| Theo (Strategist): Makes sense. Want leads and deals in there too? We can pull those from HubSpot.
+L80| Maren Kessling (Northpane, CMO): Sure, put leads and deals in. But traffic's the number I'll actually look at.
+L81| Theo (Strategist): Okay. Dates. When do you want the first page live? I was thinking end of next week.
+L82| Maren Kessling (Northpane, CMO): Sooner. Can we do this Thursday?
+L83| Theo (Strategist): This Thursday, the 19th? It depends on Tomas getting us in on Wednesday.
+L84| Tomas Rydell (Northpane, Web Engineer): I'll try. If the release slips again, though, that slips too.
+L85| Maren Kessling (Northpane, CMO): Let's aim for Thursday anyway. First comparison page live Thursday.
+L86| Wes Pellham (Northpane, Product Marketing Lead): Good, because I'm out the whole week after. Thanksgiving week, I'm gone.
+L87| Wes Pellham (Northpane, Product Marketing Lead): So anything about Roadwise after Thursday waits till I'm back on the 30th.
+L88| Theo (Strategist): Got it. Then we'll get you the first draft early.
+L89| Wes Pellham (Northpane, Product Marketing Lead): Wednesday, ideally. Send it the minute there is one.
+L90| Theo (Strategist): Noted. Any other dates I should know about?
+L91| Maren Kessling (Northpane, CMO): The trade show in March is our big push. But I'm not waiting till March for this.
+L92| Theo (Strategist): Okay, quick play-back so we're aligned.
+L93| Theo (Strategist): First agent does comparison pages, first one live Thursday. Wes signs off anything about Roadwise.
+L94| Theo (Strategist): Report shows traffic first, with leads and deals underneath. And final sign-off is still open.
+L95| Maren Kessling (Northpane, CMO): Yep. I'll try to have a name for you on sign-off by, um, Wednesday?
+L96| Lee Castellano (Northpane, Marketing Operations): What do you need from me before Thursday?
+L97| Theo (Strategist): HubSpot, Search Console and Gong access, and a link to the Intercom help center.
+L98| Lee Castellano (Northpane, Marketing Operations): I can do all that today.
+L99| Tomas Rydell (Northpane, Web Engineer): And the site login comes from me. Wednesday. Just don't hold me to the morning.
+L100| Wes Pellham (Northpane, Product Marketing Lead): I'll send the battlecard anyway. Take it with a grain of salt.
+L101| Maren Kessling (Northpane, CMO): And Theo, can you send that play-back in writing? I'll lose track otherwise.
+L102| Theo (Strategist): Will do, today. Thanks, everyone, this was really helpful.
+L103| Maren Kessling (Northpane, CMO): Thanks, Theo. Okay, I'm jumping to my next thing.

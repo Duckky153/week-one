@@ -1,0 +1,107 @@
+# Sample data. Made up.
+# call: P01
+# company: Rillstead (soil moisture sensor software for farm irrigation, sold to growers and farm managers)
+# date: 2026-11-30
+# attendees:
+#   Keira | Strategist |
+#   Corinne Haldane | Rillstead | VP of Marketing
+#   Wes Abernethy | Rillstead | Content Lead
+#   Paloma Strand | Rillstead | Marketing Operations Manager
+#   Deshawn Kettering | Rillstead | Product Marketing Manager
+
+L01| Keira (Strategist): Hi all, thanks for doing this the Monday after Thanksgiving. I know everyone's inbox is a crime scene today.
+L02| Corinne Haldane (Rillstead, VP of Marketing): Ha, mine's at three hundred something. Um, Deshawn might be late, he's on a grower call that ran over.
+L03| Keira (Strategist): No problem. So today's mostly about getting you live. I've got a bunch of questions, we'll see how far we get.
+L04| Keira (Strategist): Can we start with the website? Where do new pages go today?
+L05| Paloma Strand (Rillstead, Marketing Operations Manager): It's on Webflow. Blog, product pages, landing pages, all of it. That's where we publish.
+L06| Wes Abernethy (Rillstead, Content Lead): Well, the help center's separate, that's its own thing. But yeah, the blog and the marketing pages are Webflow.
+L07| Keira (Strategist): Okay. And who has the keys to Webflow right now?
+L08| Paloma Strand (Rillstead, Marketing Operations Manager): So, that's kind of a problem. The login's still under the agency's account. The people who built the site.
+L09| Paloma Strand (Rillstead, Marketing Operations Manager): We'd need them to add you, and they take like a week to answer anything. I've been chasing them since October.
+L10| Keira (Strategist): Okay. I'll send you the exact access we need, so it's one ask and not three.
+L11| Corinne Haldane (Rillstead, VP of Marketing): Please. That would help a lot.
+L12| Keira (Strategist): And leads and deals, where do those live?
+L13| Paloma Strand (Rillstead, Marketing Operations Manager): HubSpot. Every demo request lands in HubSpot, and sales works their deals in there.
+L14| Corinne Haldane (Rillstead, VP of Marketing): For now, anyway. We'll probably move to Salesforce at some point, but that's, like, second half of next year. Not soon.
+L15| Keira (Strategist): Okay, so HubSpot for everything we're doing now. And for search, what do you actually look at?
+L16| Wes Abernethy (Rillstead, Content Lead): I'm in Google Search Console every Monday morning. Clicks, queries, which posts are sliding.
+L17| Keira (Strategist): Nice. And sales calls, are those recorded anywhere?
+L18| Wes Abernethy (Rillstead, Content Lead): Um. Yes? Sales uses whatever the agency set up for them. I honestly don't know what it's called.
+L19| Corinne Haldane (Rillstead, VP of Marketing): Some recorder bot that joins the calls. We're looking at Gong for next year, but nothing's signed.
+L20| Keira (Strategist): Okay, we'll ask Deshawn when he's on. Next one, who approves a page before it goes live?
+L21| Corinne Haldane (Rillstead, VP of Marketing): Yeah, so. That's a sore spot.
+L22| Wes Abernethy (Rillstead, Content Lead): Renata used to give the final yes on everything. She left end of October, and nobody's really picked that up.
+L23| Corinne Haldane (Rillstead, VP of Marketing): I mean, I guess it'd be me or Wes? We haven't decided. Right now drafts just sit in a doc until someone feels brave.
+L24| Keira (Strategist): That happens a lot after someone leaves. Do you want to settle it today, or take it offline?
+L25| Corinne Haldane (Rillstead, VP of Marketing): Offline. I want to talk to our CEO first. He has opinions.
+L26| Keira (Strategist): Fair enough. Is there anyone outside marketing who reviews certain pages?
+L27| Wes Abernethy (Rillstead, Content Lead): Yeah. Anything with a water savings number goes past Dr. Okafor, our head agronomist.
+L28| Wes Abernethy (Rillstead, Content Lead): And she's slow. Not on purpose, she's out in the field half the week. Two weeks for a review is normal.
+L29| Keira (Strategist): Good to know now and not in week three. What kind of numbers are we talking about?
+L30| Corinne Haldane (Rillstead, VP of Marketing): The big one is, growers on Rillstead cut water use twenty-two percent on average. That's from our 2025 customer study.
+L31| Corinne Haldane (Rillstead, VP of Marketing): We use it everywhere. Sales loves it.
+L32| Wes Abernethy (Rillstead, Content Lead): And we're SOC 2 Type II, which the big farm groups ask about. The auditors are back January 12th for the renewal.
+L33| Keira (Strategist): Okay. I'll flag both of those, so whoever clears claims on your side sees them before anything publishes.
+L34| Wes Abernethy (Rillstead, Content Lead): Oh, and Wellsprig, our main competitor, says they save thirty percent. Which, come on. Nobody's ever checked that.
+L35| Corinne Haldane (Rillstead, VP of Marketing): That number drives sales crazy.
+L36| Keira (Strategist): I bet. Okay, brand. Are there rules the writing has to follow?
+L37| Wes Abernethy (Rillstead, Content Lead): The big one. We say growers, never farmers.
+L38| Wes Abernethy (Rillstead, Content Lead): These are operations with fifty people on payroll. They don't love being called farmers by a software company.
+L39| Corinne Haldane (Rillstead, VP of Marketing): And don't call the sensors smart. Everybody says smart. It doesn't mean anything.
+L40| Keira (Strategist): Growers, not farmers, and no "smart". Anything on tone?
+L41| Corinne Haldane (Rillstead, VP of Marketing): Honestly, I just want it to be good. Better than what we have now. Something I'd actually forward to someone.
+L42| Keira (Strategist): Is there a style guide or a brand guide we should be working from?
+L43| Wes Abernethy (Rillstead, Content Lead): Not really, no. It's mostly in my head, which I know is bad.
+L44| Keira (Strategist): Totally normal at your size. What should the content draw on for the product itself?
+L45| Paloma Strand (Rillstead, Marketing Operations Manager): The help center articles. They could be better, but they're current. Support updates them every release.
+L46| Keira (Strategist): And competitor material? A battlecard, anything like that?
+L47| Wes Abernethy (Rillstead, Content Lead): There's a battlecard. It's from early 2024 though. Really out of date, two of the companies on it got bought.
+L48| Corinne Haldane (Rillstead, VP of Marketing): Yeah, half of what it says about Wellsprig isn't true anymore.
+L49| Keira (Strategist): Okay. We'll use it, but carefully, and flag anything that looks old.
+L50| Deshawn Kettering (Rillstead, Product Marketing Manager): Hey, sorry, sorry. Grower call went long. What'd I miss?
+L51| Corinne Haldane (Rillstead, VP of Marketing): Tools, approvals, brand stuff. Quick one for you, what does sales use to record calls?
+L52| Deshawn Kettering (Rillstead, Product Marketing Manager): Oh, it's whatever the agency set up. A bot joins and emails a link after. I've never known the name, honestly.
+L53| Keira (Strategist): That's fine, we'll track it down. Okay, the first agent. Wes, you mentioned posts sliding in Search Console.
+L54| Keira (Strategist): One option is to start by refreshing the old posts that are out of date. You've got a lot from 2022 and 2023.
+L55| Wes Abernethy (Rillstead, Content Lead): Yeah, that's real. But not first. The old posts can wait till spring, honestly.
+L56| Corinne Haldane (Rillstead, VP of Marketing): What I keep hearing from sales is the same five questions on every call.
+L57| Corinne Haldane (Rillstead, VP of Marketing): How are you different from Wellsprig. Does it work with my pivots.
+L58| Deshawn Kettering (Rillstead, Product Marketing Manager): Every single call. Do I need a new controller. What happens when the cell signal drops out in the back field.
+L59| Keira (Strategist): So the first agent could answer those, the questions buyers ask on sales calls, as comparison and FAQ pages.
+L60| Corinne Haldane (Rillstead, VP of Marketing): Yes. Let's do that. Comparison and FAQ pages that answer what growers ask on sales calls. That's the first one.
+L61| Deshawn Kettering (Rillstead, Product Marketing Manager): Agreed. That's exactly where our deals stall.
+L62| Keira (Strategist): Then who should check what those pages say about Wellsprig and the others?
+L63| Corinne Haldane (Rillstead, VP of Marketing): Ugh. Same as before. Put it with the approver question, I'll come back to you on both.
+L64| Deshawn Kettering (Rillstead, Product Marketing Manager): I can draft that stuff, but I don't want to be the one who signs off on it. Not yet, anyway.
+L65| Keira (Strategist): Understood. Let's talk timing. When do you want the first page live?
+L66| Corinne Haldane (Rillstead, VP of Marketing): By December 18th. That's the Friday before everyone disappears for the holidays.
+L67| Wes Abernethy (Rillstead, Content Lead): And it really is the 18th. After that nobody's around to review anything until January. Miss it and it slips a month.
+L68| Paloma Strand (Rillstead, Marketing Operations Manager): Heads up, I'm out December 7th through the 11th. If the agency hasn't added you to Webflow by then, it waits for me.
+L69| Keira (Strategist): Then let's get that Webflow ask out today, so it lands well before the 7th.
+L70| Paloma Strand (Rillstead, Marketing Operations Manager): Yeah, I'll send it right after this.
+L71| Deshawn Kettering (Rillstead, Product Marketing Manager): For what it's worth, the last big push was the v3 probe launch, March of last year. The pages took four months.
+L72| Corinne Haldane (Rillstead, VP of Marketing): Which is why I'm saying the 18th and not "sometime in Q1".
+L73| Keira (Strategist): Makes sense. On the FAQ pages, is there wording sales uses that we should avoid?
+L74| Deshawn Kettering (Rillstead, Product Marketing Manager): Just, it's growers. Not farmers. Sales slips on that constantly and Wes yells at them.
+L75| Wes Abernethy (Rillstead, Content Lead): I don't yell. I comment. In capitals.
+L76| Keira (Strategist): Ha. Okay, the regular report. What do you want it to show?
+L77| Corinne Haldane (Rillstead, VP of Marketing): Can we figure that out next call? I want to see what our CEO actually looks at before I pick.
+L78| Keira (Strategist): Sure. I'll bring a couple of example reports so you have something to react to.
+L79| Corinne Haldane (Rillstead, VP of Marketing): That'd be great.
+L80| Keira (Strategist): Back to Dr. Okafor for a second. If a comparison page mentions the twenty-two percent, that goes to her?
+L81| Wes Abernethy (Rillstead, Content Lead): Yeah, anything with that number. If it's just how the probes talk to the controller, she doesn't need to see it.
+L82| Keira (Strategist): So one option is the first page leaves the number out, so it isn't stuck with her for two weeks.
+L83| Corinne Haldane (Rillstead, VP of Marketing): Hm. I'd rather keep the number, it's the best thing we have. Let's just get it to her early.
+L84| Keira (Strategist): Works. I'll send drafts her way the same day they're ready.
+L85| Paloma Strand (Rillstead, Marketing Operations Manager): I'll add her to the shared folder. She probably has no idea what we bought.
+L86| Corinne Haldane (Rillstead, VP of Marketing): She does not. I'll walk her through it Thursday.
+L87| Keira (Strategist): Okay, quick playback, and correct me. Webflow for pages, HubSpot for leads, Search Console for search.
+L88| Keira (Strategist): Call recordings, tool unknown, we'll find it. Approver and competitor sign-off, Corinne comes back on both.
+L89| Corinne Haldane (Rillstead, VP of Marketing): Yep. After I talk to our CEO.
+L90| Keira (Strategist): First agent answers the sales-call questions on comparison and FAQ pages. First page live by December 18th.
+L91| Wes Abernethy (Rillstead, Content Lead): Right. And Paloma's chasing the agency today.
+L92| Paloma Strand (Rillstead, Marketing Operations Manager): Today. Before lunch, ideally.
+L93| Keira (Strategist): Great. I'll send notes and the access ask this afternoon. Anything else before we drop?
+L94| Deshawn Kettering (Rillstead, Product Marketing Manager): Just, can I see the drafts too? I'll know if the answers sound like sales or not.
+L95| Keira (Strategist): Of course, I'll add you.
+L96| Corinne Haldane (Rillstead, VP of Marketing): Thanks Keira. Talk soon.

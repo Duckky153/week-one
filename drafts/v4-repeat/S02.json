@@ -1,0 +1,23 @@
+{
+ "L32": {
+  "view": "BRAND: Stackwren\nCONTEXT:\nGwen: The library staff are our customers. Patrons are theirs. Getting that wrong gets us mocked on the listservs.\nGwen: Also never say ILS. Always catalog. Librarians roll their eyes at ILS.\nRULE LINE:\nOh, and the last time an agency put \"disrupt\" on our homepage, three library directors emailed Renata.",
+  "text": "Avoid using \u201cdisrupt\u201d on our homepage.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L66": {
+  "view": "BRAND: Stackwren\nCONTEXT:\nWendell: Buyers search for ILS. Systems librarians literally type \"ILS vendor\" into Google. If we never say it, we don't show up.\nGwen: Ugh. Okay. Fine. Not in headlines, then. In the body text ILS is okay.\nRULE LINE:\nHeadlines say catalog, the body can say ILS. Done.",
+  "text": "Headlines say catalog, the body can say ILS.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L83": {
+  "view": "BRAND: Stackwren\nCONTEXT:\nKeiko: First agent refreshes the old Drupal-era posts, self-checkout and holds first. A draft by the 3rd, live by the 10th.\nKeiko: Renata signs off, privacy topics also go past Ingrid, and the report shows demo requests and deals from Close.\nRULE LINE:\nAnd patrons, not customers. Put that in bold somewhere.",
+  "text": "Use bold for \"patrons, not customers\" on all posts.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

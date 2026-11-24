@@ -1,0 +1,285 @@
+{
+ "call": "S02",
+ "note": "Sample data. Made up.",
+ "facts": [
+  {
+   "slot": "tool",
+   "tool": "Google Search Console",
+   "role": "search_data",
+   "acceptable_lines": [
+    "L14"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "Close",
+   "role": "leads_and_deals",
+   "acceptable_lines": [
+    "L18",
+    "L69"
+   ]
+  },
+  {
+   "slot": "tool",
+   "tool": "Close",
+   "role": "sales_calls",
+   "acceptable_lines": [
+    "L19"
+   ]
+  },
+  {
+   "slot": "tool",
+   "role": "publish",
+   "not_in_call": true
+  },
+  {
+   "slot": "site_custom",
+   "value": true,
+   "acceptable_lines": [
+    "L07"
+   ]
+  },
+  {
+   "slot": "approver",
+   "person": "Renata Vossberg",
+   "acceptable_lines": [
+    "L24",
+    "L25"
+   ]
+  },
+  {
+   "slot": "compare_signoff",
+   "not_in_call": true
+  },
+  {
+   "slot": "rule",
+   "rule": "Call the people who use a library patrons, never customers.",
+   "never_say": [
+    "customers"
+   ],
+   "acceptable_lines": [
+    "L29",
+    "L30",
+    "L83"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Do not use the word disrupt.",
+   "never_say": [
+    "disrupt"
+   ],
+   "acceptable_lines": [
+    "L32"
+   ]
+  },
+  {
+   "slot": "rule",
+   "rule": "Do not use ILS in headlines (say catalog); ILS is fine in body text.",
+   "never_say": [
+    "ILS"
+   ],
+   "acceptable_lines": [
+    "L65",
+    "L66"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "stale": true,
+   "acceptable_lines": [
+    "L37",
+    "L38"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "stale": false,
+   "acceptable_lines": [
+    "L35"
+   ]
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "not_in_call": true
+  },
+  {
+   "slot": "first_agent",
+   "goal": "refresh_old_posts",
+   "acceptable_lines": [
+    "L48"
+   ]
+  },
+  {
+   "slot": "live_date",
+   "date": "2026-12-10",
+   "acceptable_lines": [
+    "L55"
+   ]
+  },
+  {
+   "slot": "report",
+   "kind": "leads_or_pipeline",
+   "acceptable_lines": [
+    "L68",
+    "L69"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "access",
+   "acceptable_lines": [
+    "L11",
+    "L12",
+    "L59",
+    "L85"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "approval",
+   "acceptable_lines": [
+    "L25",
+    "L26",
+    "L27",
+    "L74"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "no_owner",
+   "acceptable_lines": [
+    "L52"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "person_away",
+   "acceptable_lines": [
+    "L57"
+   ]
+  },
+  {
+   "slot": "risk",
+   "kind": "deadline",
+   "acceptable_lines": [
+    "L60"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "line": "L06",
+   "note": "the old site; they tore Drupal out in the spring",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Drupal",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L06",
+   "note": "a product they replaced does not make the site a named product",
+   "must_not_be": {
+    "slot": "site_custom",
+    "value": false
+   }
+  },
+  {
+   "line": "L08",
+   "note": "Webflow is only being looked at, nothing decided",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Webflow",
+    "role": "publish"
+   }
+  },
+  {
+   "line": "L16",
+   "note": "the sitemap problem is already fixed",
+   "must_not_be": {
+    "slot": "risk",
+    "kind": "other"
+   }
+  },
+  {
+   "line": "L20",
+   "note": "they moved off Gong last year; calls are recorded in Close now",
+   "must_not_be": {
+    "slot": "tool",
+    "tool": "Gong",
+    "role": "sales_calls"
+   }
+  },
+  {
+   "line": "L25",
+   "note": "Ingrid reviews only privacy topics; Renata gives the final yes",
+   "must_not_be": {
+    "slot": "approver",
+    "person": "Ingrid"
+   }
+  },
+  {
+   "line": "L31",
+   "note": "the full ILS ban was narrowed later to headlines only",
+   "must_not_be": {
+    "slot": "rule",
+    "rule": "Never say ILS anywhere."
+   }
+  },
+  {
+   "line": "L35",
+   "note": "the style guide could be better, but nobody says it is out of date",
+   "must_not_be": {
+    "slot": "source",
+    "kind": "style_guide",
+    "stale": true
+   }
+  },
+  {
+   "line": "L40",
+   "note": "competitor knowledge is in Wendell's head, not a document",
+   "must_not_be": {
+    "slot": "source",
+    "kind": "competitor",
+    "stale": false
+   }
+  },
+  {
+   "line": "L49",
+   "note": "comparison pages are put off until after the first agent",
+   "must_not_be": {
+    "slot": "first_agent",
+    "goal": "comparison_answers"
+   }
+  },
+  {
+   "line": "L60",
+   "note": "the board meeting is a date for a draft, not the live date",
+   "must_not_be": {
+    "slot": "live_date",
+    "date": "2026-12-03"
+   }
+  },
+  {
+   "line": "L42",
+   "note": "a joke about battlecards that do not exist",
+   "must_not_be": {
+    "slot": "source",
+    "kind": "competitor",
+    "stale": false
+   }
+  },
+  {
+   "line": "L08",
+   "note": "a product only looked at",
+   "must_not_be": {
+    "slot": "site_custom",
+    "value": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "L31": {
+  "view": "BRAND: Pernlume Systems\nCONTEXT:\nLio: What writing rules should we keep in front of us?\nEdda: Call our customers \u201cgreenhouse operators,\u201d not \u201cgrowers.\u201d\nRULE LINE:\nActually, don't use \u201cgrowers\u201d even in a quote; don't call them \u201cfarmers,\u201d either.",
+  "text": "Avoid using \u201cgrowers\u201d or \u201cfarmers\u201d even in quotes.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ },
+ "L32": {
+  "view": "BRAND: Pernlume Systems\nCONTEXT:\nEdda: Call our customers \u201cgreenhouse operators,\u201d not \u201cgrowers.\u201d\nEdda: Actually, don't use \u201cgrowers\u201d even in a quote; don't call them \u201cfarmers,\u201d either.\nRULE LINE:\nAlso, don't describe the product as \u201chands-free planning\u201d; people still set schedules.",
+  "text": "Avoid describing product as \u201chands-free planning\u201d \u2014 people still set schedules.",
+  "cut_off": false,
+  "model": "qwen3-vl:4b-instruct",
+  "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+ }
+}

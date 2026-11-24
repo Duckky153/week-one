@@ -1,0 +1,542 @@
+{
+ "call": "S01",
+ "version": "v4",
+ "state": "read",
+ "facts": [
+  {
+   "slot": "approver",
+   "state": "not_in_call",
+   "p": 0.14
+  },
+  {
+   "slot": "compare_signoff",
+   "state": "confirm",
+   "maybe_line": "L28",
+   "p": 0.95
+  },
+  {
+   "slot": "first_agent",
+   "state": "settled",
+   "goal": "comparison_answers",
+   "line": "L62"
+  },
+  {
+   "slot": "live_date",
+   "state": "confirm"
+  },
+  {
+   "slot": "report",
+   "state": "settled",
+   "kind": "traffic_or_rankings",
+   "line": "L80"
+  },
+  {
+   "slot": "site_custom",
+   "state": "confirm"
+  },
+  {
+   "slot": "source",
+   "kind": "product_docs",
+   "state": "settled",
+   "stale": false,
+   "line": "L32"
+  },
+  {
+   "slot": "source",
+   "kind": "competitor",
+   "state": "settled",
+   "stale": true,
+   "line": "L22"
+  },
+  {
+   "slot": "source",
+   "kind": "style_guide",
+   "state": "not_in_call",
+   "p": 0.65
+  },
+  {
+   "slot": "tool",
+   "tool": "HubSpot",
+   "role": "leads_and_deals",
+   "state": "settled",
+   "line": "L09"
+  },
+  {
+   "slot": "tool",
+   "tool": "Gong",
+   "role": "sales_calls",
+   "state": "settled",
+   "line": "L12"
+  },
+  {
+   "slot": "tool",
+   "tool": "Google Search Console",
+   "role": "search_data",
+   "state": "settled",
+   "line": "L15"
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L37",
+   "evidence": [
+    "L37"
+   ],
+   "draft": {
+    "text": "Use the term \u201ctechnicians\u201d not \u201cmechanics\u201d for buyer audiences.",
+    "source": "writer",
+    "held": [
+     "the AI read held it (0.40, needs 0.85)"
+    ],
+    "code_held": false,
+    "grounded": 0.4,
+    "shown": "Okay, so, our buyers run shops. It's technicians. \"Mechanics\" reads like a corner garage to them.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L38",
+   "evidence": [
+    "L38"
+   ],
+   "draft": {
+    "text": "Use Northpane, one word, small p. Avoid NorthPane at all times.",
+    "source": "writer",
+    "held": [
+     "more than one sentence"
+    ],
+    "code_held": true,
+    "shown": "And it's Northpane, one word, small p. People write NorthPane all the time. Never that.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "rule",
+   "state": "settled",
+   "line": "L41",
+   "evidence": [
+    "L41"
+   ],
+   "draft": {
+    "text": "Avoid saying we\u2019re DOT approved. That\u2019s not a thing for software.",
+    "source": "writer",
+    "held": [
+     "more than one sentence"
+    ],
+    "code_held": true,
+    "shown": "Related, um. Don't say we're DOT approved. That's not a thing for software.",
+    "shown_source": "their words"
+   }
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "access",
+   "line": "L54",
+   "evidence": [
+    "L54"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "no_owner",
+   "line": "L71",
+   "evidence": [
+    "L71"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "person_away",
+   "line": "L86",
+   "evidence": [
+    "L86"
+   ]
+  },
+  {
+   "slot": "risk",
+   "state": "settled",
+   "kind": "person_away",
+   "line": "L87",
+   "evidence": [
+    "L87"
+   ]
+  },
+  {
+   "slot": "legal_claim",
+   "state": "settled",
+   "line": "L39"
+  }
+ ],
+ "open": [
+  {
+   "slot": "tool",
+   "role": "publish",
+   "state": "not_in_call"
+  }
+ ],
+ "maybes": {
+  "maybe_rules": [
+   "L25",
+   "L39",
+   "L42"
+  ],
+  "maybe_legal": []
+ },
+ "per_line": {
+  "L02": {
+   "rule": 0.02,
+   "risk": 0.17,
+   "legal": 0.02
+  },
+  "L04": {
+   "rule": 0.01,
+   "risk": 0.08,
+   "legal": 0.01
+  },
+  "L06": {
+   "rule": 0.02,
+   "risk": 0.11,
+   "legal": 0.02
+  },
+  "L07": {
+   "rule": 0.02,
+   "risk": 0.14,
+   "legal": 0.02
+  },
+  "L09": {
+   "rule": 0.02,
+   "risk": 0.06,
+   "legal": 0.03
+  },
+  "L10": {
+   "rule": 0.02,
+   "risk": 0.05,
+   "legal": 0.02
+  },
+  "L12": {
+   "rule": 0.02,
+   "risk": 0.07,
+   "legal": 0.03
+  },
+  "L14": {
+   "rule": 0.05,
+   "risk": 0.1,
+   "legal": 0.03
+  },
+  "L15": {
+   "rule": 0.02,
+   "risk": 0.12,
+   "legal": 0.03
+  },
+  "L16": {
+   "rule": 0.02,
+   "risk": 0.12,
+   "legal": 0.02
+  },
+  "L18": {
+   "rule": 0.05,
+   "risk": 0.09,
+   "legal": 0.04
+  },
+  "L19": {
+   "rule": 0.03,
+   "risk": 0.09,
+   "legal": 0.32
+  },
+  "L20": {
+   "rule": 0.03,
+   "risk": 0.07,
+   "legal": 0.04
+  },
+  "L22": {
+   "rule": 0.03,
+   "risk": 0.21,
+   "legal": 0.03
+  },
+  "L23": {
+   "rule": 0.04,
+   "risk": 0.17,
+   "legal": 0.03
+  },
+  "L25": {
+   "rule": 0.45,
+   "risk": 0.74,
+   "legal": 0.03
+  },
+  "L26": {
+   "rule": 0.35,
+   "risk": 0.53,
+   "legal": 0.04
+  },
+  "L28": {
+   "rule": 0.21,
+   "risk": 0.3,
+   "legal": 0.03
+  },
+  "L29": {
+   "rule": 0.1,
+   "risk": 0.12,
+   "legal": 0.04
+  },
+  "L30": {
+   "rule": 0.05,
+   "risk": 0.1,
+   "legal": 0.08
+  },
+  "L32": {
+   "rule": 0.03,
+   "risk": 0.05,
+   "legal": 0.05
+  },
+  "L34": {
+   "rule": 0.03,
+   "risk": 0.1,
+   "legal": 0.02
+  },
+  "L35": {
+   "rule": 0.03,
+   "risk": 0.09,
+   "legal": 0.02
+  },
+  "L37": {
+   "rule": 0.91,
+   "risk": 0.05,
+   "legal": 0.03
+  },
+  "L38": {
+   "rule": 0.97,
+   "risk": 0.07,
+   "legal": 0.03
+  },
+  "L39": {
+   "rule": 0.72,
+   "risk": 0.11,
+   "legal": 0.93
+  },
+  "L41": {
+   "rule": 0.97,
+   "risk": 0.12,
+   "legal": 0.14
+  },
+  "L42": {
+   "rule": 0.78,
+   "risk": 0.1,
+   "legal": 0.08
+  },
+  "L44": {
+   "rule": 0.21,
+   "risk": 0.2,
+   "legal": 0.02
+  },
+  "L45": {
+   "rule": 0.01,
+   "risk": 0.27,
+   "legal": 0.01
+  },
+  "L46": {
+   "rule": 0.02,
+   "risk": 0.13,
+   "legal": 0.02
+  },
+  "L47": {
+   "rule": 0.02,
+   "risk": 0.57,
+   "legal": 0.02
+  },
+  "L48": {
+   "rule": 0.02,
+   "risk": 0.49,
+   "legal": 0.02
+  },
+  "L49": {
+   "rule": 0.02,
+   "risk": 0.3,
+   "legal": 0.02
+  },
+  "L50": {
+   "rule": 0.02,
+   "risk": 0.12,
+   "legal": 0.02
+  },
+  "L51": {
+   "rule": 0.02,
+   "risk": 0.2,
+   "legal": 0.02
+  },
+  "L53": {
+   "rule": 0.02,
+   "risk": 0.62,
+   "legal": 0.02
+  },
+  "L54": {
+   "rule": 0.02,
+   "risk": 0.76,
+   "legal": 0.02
+  },
+  "L57": {
+   "rule": 0.03,
+   "risk": 0.13,
+   "legal": 0.02
+  },
+  "L58": {
+   "rule": 0.04,
+   "risk": 0.15,
+   "legal": 0.07
+  },
+  "L60": {
+   "rule": 0.02,
+   "risk": 0.1,
+   "legal": 0.02
+  },
+  "L61": {
+   "rule": 0.03,
+   "risk": 0.13,
+   "legal": 0.03
+  },
+  "L62": {
+   "rule": 0.03,
+   "risk": 0.15,
+   "legal": 0.02
+  },
+  "L63": {
+   "rule": 0.03,
+   "risk": 0.11,
+   "legal": 0.04
+  },
+  "L65": {
+   "rule": 0.02,
+   "risk": 0.08,
+   "legal": 0.08
+  },
+  "L66": {
+   "rule": 0.03,
+   "risk": 0.07,
+   "legal": 0.03
+  },
+  "L68": {
+   "rule": 0.02,
+   "risk": 0.05,
+   "legal": 0.02
+  },
+  "L69": {
+   "rule": 0.3,
+   "risk": 0.21,
+   "legal": 0.02
+  },
+  "L71": {
+   "rule": 0.02,
+   "risk": 0.87,
+   "legal": 0.02
+  },
+  "L72": {
+   "rule": 0.02,
+   "risk": 0.62,
+   "legal": 0.02
+  },
+  "L73": {
+   "rule": 0.02,
+   "risk": 0.73,
+   "legal": 0.02
+  },
+  "L75": {
+   "rule": 0.14,
+   "risk": 0.39,
+   "legal": 0.02
+  },
+  "L77": {
+   "rule": 0.03,
+   "risk": 0.06,
+   "legal": 0.07
+  },
+  "L78": {
+   "rule": 0.03,
+   "risk": 0.1,
+   "legal": 0.04
+  },
+  "L80": {
+   "rule": 0.03,
+   "risk": 0.05,
+   "legal": 0.05
+  },
+  "L82": {
+   "rule": 0.02,
+   "risk": 0.13,
+   "legal": 0.02
+  },
+  "L84": {
+   "rule": 0.02,
+   "risk": 0.54,
+   "legal": 0.02
+  },
+  "L85": {
+   "rule": 0.02,
+   "risk": 0.2,
+   "legal": 0.03
+  },
+  "L86": {
+   "rule": 0.03,
+   "risk": 0.87,
+   "legal": 0.02
+  },
+  "L87": {
+   "rule": 0.11,
+   "risk": 0.8,
+   "legal": 0.02
+  },
+  "L89": {
+   "rule": 0.03,
+   "risk": 0.16,
+   "legal": 0.02
+  },
+  "L91": {
+   "rule": 0.02,
+   "risk": 0.09,
+   "legal": 0.03
+  },
+  "L95": {
+   "rule": 0.02,
+   "risk": 0.47,
+   "legal": 0.02
+  },
+  "L96": {
+   "rule": 0.02,
+   "risk": 0.08,
+   "legal": 0.01
+  },
+  "L98": {
+   "rule": 0.02,
+   "risk": 0.05,
+   "legal": 0.02
+  },
+  "L99": {
+   "rule": 0.02,
+   "risk": 0.44,
+   "legal": 0.02
+  },
+  "L100": {
+   "rule": 0.04,
+   "risk": 0.12,
+   "legal": 0.02
+  },
+  "L101": {
+   "rule": 0.02,
+   "risk": 0.09,
+   "legal": 0.02
+  },
+  "L103": {
+   "rule": 0.02,
+   "risk": 0.04,
+   "legal": 0.01
+  }
+ },
+ "fingerprints": [
+  "c090d87ea3687ec0",
+  "120d7081537d81f9"
+ ],
+ "tokens": 78130
+}
