@@ -276,7 +276,7 @@ def listener_proof(act):
     payload = (HERE / "sample" / "release" / "event.json").read_text()
     hm = lambda x: f"{x.hour % 12 or 12}:{x.minute:02d}"
     rows = [{"text": "page.approved, signature and time checked", "tag": "ACCEPTED " + hm(act["approved"])},
-            {"text": "/compare/northpane-vs-roadwise", "tag": "LIVE " + hm(act["live"]), "code": True},
+            {"text": "/compare/northpane-vs-roadwise", "tag": "LIVE", "code": True},
             {"payload": payload}]
     return rows
 
