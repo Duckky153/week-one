@@ -43,6 +43,7 @@
   function render() {
     $("customer").textContent = D.customer;
     $("standin").hidden = !D.standin;
+    $("band-what").textContent = D.what || "";
     $("band-line").textContent = day().band;
     $("week-label").textContent = D.week_label;
     $("days").innerHTML = D.days.map(function (d, i) {
@@ -53,7 +54,7 @@
       var v = s.by_day[day().date];
       var cls = ["step", v.done ? "done" : "", s.n === attn ? "attn" : "", s.n === stepN && s.n !== attn ? "selected" : ""].join(" ");
       return '<li class="' + cls + '" data-n="' + s.n + '" tabindex="0"><span class="num">' + s.n + '</span><span class="name">' + esc(s.name) +
-        '</span><span class="state">' + esc(s.n === attn ? "" : v.status) + "</span></li>";
+        '</span><span class="state">' + esc(s.n === attn ? "NEEDS ATTENTION" : v.status) + "</span></li>";
     }).join("");
     $("score").textContent = D.score.line;
     $("tested").href = D.score.link;
@@ -84,10 +85,10 @@
   function scrollToLine(id, smooth) {
     var box = $("lines"), el = document.getElementById(id);
     if (!el) return;
-    var want = el.offsetTop - box.offsetTop - box.clientHeight * 0.28, top = 0;
+    var want = el.offsetTop - box.offsetTop - box.clientHeight * 0.28, top = 0;   // the view starts at a row's top edge
     var rows = box.children;
     for (var i = 0; i < rows.length; i++) {            // start the view at a whole line, never half of one
-      var t = rows[i].offsetTop - box.offsetTop - 8;
+      var t = rows[i].offsetTop - box.offsetTop;
       if (t > want) break;
       top = t;
     }
@@ -99,7 +100,7 @@
     var h = '<div class="d-head' + (attn ? " attn" : "") + '"><span class="num">' + s.n + '</span><span class="name">' + esc(s.name) +
       '</span><span class="flag">' + esc(attn ? "NEEDS ATTENTION" : v.status) + "</span></div>";
     h += '<p class="problem">' + esc(v.problem) + "</p>";
-    if (v.ref) h += '<button class="ref" data-line="' + esc(v.ref_line) + '">' + esc(v.ref) + "</button>";
+    if (v.ref) h += '<button class="ref" data-line="' + esc(v.ref_line) + '"><span class="ref-k">Said on the call</span>' + esc(v.ref) + "</button>";
     if (v.read_state) h += '<p class="readstate">' + esc(v.read_state) + "</p>";
     if (v.day_line) h += '<p class="dayline">' + esc(v.day_line) + "</p>";
     if (phone() && v.lines && v.lines.length) {
@@ -112,17 +113,16 @@
     }
     if (v.proof && v.proof.length) {
       h += '<div class="proof">' + v.proof.map(function (p) {
-        if (p.payload) return '<details><summary>PAYLOAD</summary><pre>' + esc(p.payload) + "</pre></details>";
+        if (p.payload) return '<details><summary>RAW DATA</summary><pre>' + esc(p.payload) + "</pre></details>";
         if (p.head) return '<div class="row head"><span class="label">' + esc(p.head) + "</span></div>";
         if (p.quote) return '<div class="row quote' + (p.miss ? " miss" : "") + '"><span class="tag">' + esc(p.n) + "</span><span>" + esc(p.quote) + (p.miss ? ' <em class="missed">Missed</em>' : "") + "</span></div>";
-        return '<div class="row' + (p.miss ? " miss" : "") + '"><span' + (p.code ? ' class="code"' : "") + ">" + esc(p.text) + '</span><span class="tag">' + esc(p.tag || "") + "</span></div>";
+        return '<div class="row' + (p.miss ? " miss" : "") + '"><span' + (p.code ? ' class="code"' : "") + ">" + esc(p.text) + '</span><span class="tag">' + (p.tag || "").split(" · ").map(function (t) { return '<span class="nb">' + esc(t) + "</span>"; }).join(" · ") + "</span></div>";
       }).join("") + "</div>";
     }
     if (v.notes && v.notes.length) h += '<div class="notes"><span class="label">Playbook for the next customer</span><ol>' + v.notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ol></div>";
     if (phone()) h += '<button class="show-inline label" id="show-inline">' + (document.querySelector(".call.open") ? "HIDE THE CALL" : "SHOW THE CALL") + "</button>";
-    if (s.platform && s.platform.length) h += '<div class="platform"><span class="label">On the platform</span><span class="names">' + esc(s.platform.join(" · ")) + "</span></div>";
+    if (s.platform && s.platform.length) h += '<div class="platform"><span class="label">Uses</span><span class="names">' + esc(s.platform.join(" · ")) + "</span></div>";
     $("detail").innerHTML = h;
-    $("show-call").hidden = !phone();
   }
 
   function openCall(lineId) {
@@ -130,7 +130,8 @@
     c.classList.add("open");
     var el = lineId && document.getElementById(lineId);
     var box = $("lines");
-    if (el) box.scrollTop = el.offsetTop - box.offsetTop - 40;
+    // open on a whole line: the line before the chosen one, never a cut one
+    if (el) box.scrollTop = (el.previousElementSibling || el).offsetTop - box.offsetTop;
     c.scrollIntoView({ block: "start" });
   }
 

@@ -129,7 +129,7 @@ def band(tl, day):
         return {"day": n, "line": f"Live {a['live'].strftime('%A')}. Planned for {p['live'].strftime('%A')}."}
     proj = projection(tl, day)
     left = proj["live_day"] - n
-    line = f"{left} day{'s' if left != 1 else ''} to live."
+    line = f"Page live in {left} day{'s' if left != 1 else ''}."
     if proj["live_day"] > p["live_day"]:
         moved_on = None
         for d in tl["days"]:
@@ -139,7 +139,7 @@ def band(tl, day):
                 moved_on = d
                 break
         if moved_on == day:
-            line += f" Moved to {proj['live'].strftime('%A')}."
+            line = f"Moved to {proj['live'].strftime('%A')}. " + line
     return {"day": n, "line": line, "projected_live_day": proj["live_day"]}
 
 

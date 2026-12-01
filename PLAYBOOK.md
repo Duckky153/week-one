@@ -3,7 +3,7 @@
 Sample data. Picked by code from a fixed list (`lessons.json`), by what happened in Northpane's sample week.
 Each note says the step it came from and the customer's own line.
 
-1. **If no approver is named, ask the person who signed to approve the first draft.** (step 03)
+1. **If no approver is named, ask the person who signed the contract to approve the first draft.** (step 03)
    - 71, Maren Kessling: "That was Ellis. He ran content, but he left in October."
    - 73, Maren Kessling: "I can't read every page, honestly. I'll find someone."
 

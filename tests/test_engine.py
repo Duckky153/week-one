@@ -41,11 +41,11 @@ class Page(unittest.TestCase):
     def test_shape(self):
         self.assertEqual([s["n"] for s in self.data["steps"]], ["01", "02", "03", "04", "05", "06", "07"])
         self.assertEqual([d["label"] for d in self.data["days"]], ["MON", "TUE", "WED", "THU", "FRI"])
-        self.assertEqual(self.data["days"][2]["band"], "2 days to live. Moved to Friday.")
+        self.assertEqual(self.data["days"][2]["band"], "Moved to Friday. Page live in 2 days.")
 
     def test_opening_frame(self):
         v = step(self.data, "03")
-        self.assertEqual(v["problem"], "No approver named. The last one left in October.")
+        self.assertEqual(v["problem"], "No one named to approve pages. The last approver left in October.")
         self.assertEqual(v["lines"], ["L71", "L72", "L73"])
         self.assertIsNone(v.get("read_state"))
         self.assertEqual(self.data["days"][2]["attention"], "03")
@@ -54,7 +54,7 @@ class Page(unittest.TestCase):
         v = step(self.data, "07", "2026-11-20")
         self.assertEqual(v["problem"], "One day lost, waiting for an approver.")
         self.assertEqual(len(v["notes"]), 4)
-        self.assertEqual(step(self.data, "03", "2026-11-20")["problem"], "No approver named on the call.")
+        self.assertEqual(step(self.data, "03", "2026-11-20")["problem"], "No one named on the call to approve pages.")
 
     def test_friday_follows_the_computed_cause(self):
         import week
@@ -73,7 +73,7 @@ class Page(unittest.TestCase):
                     it.update(verdict="made up", read="Maren Kessling", line="L73")
             return items
         v = step(build(patch), "03")
-        self.assertEqual(v["read_state"], "The AI read got this wrong: Maren Kessling, line 73.")
+        self.assertEqual(v["read_state"], "The AI's notes got this wrong: Maren Kessling, line 73.")
         self.assertEqual(v["lines"], ["L71", "L72", "L73"])
 
     def test_state_confirm(self):
@@ -88,7 +88,7 @@ class Page(unittest.TestCase):
         def patch(read, items):
             read["facts"] = [f for f in read["facts"] if f["slot"] != "risk"]
             return items
-        self.assertEqual(step(build(patch), "03")["read_state"], "The AI read missed this.")
+        self.assertEqual(step(build(patch), "03")["read_state"], "The AI's notes missed this.")
 
     def test_state_missed_live_date(self):
         def patch(read, items):
@@ -96,7 +96,7 @@ class Page(unittest.TestCase):
                 if it["slot"] == "live_date":
                     it.update(verdict="missed")
             return items
-        self.assertIn(step(build(patch), "07")["read_state"], ("The AI read missed the live date.", "The AI read left the live date open."))
+        self.assertIn(step(build(patch), "07")["read_state"], ("The AI's notes missed the live date.", "The AI's notes left the live date open."))
 
     def test_many_misses(self):
         def patch(read, items):
@@ -119,7 +119,7 @@ class Page(unittest.TestCase):
             self.assertNotRegex(t, r"[–—]")
             for bad in ("built with", "powered by", "made by", "unofficial", "not affiliated", "in production", "deployed"):
                 self.assertNotIn(bad, t.lower())
-        code_lines = [t for t in visible if t and not t.startswith("page.approved") and "approved" not in t]
+        code_lines = [t for t in visible if t and not t.startswith("Approval received") and "approved" not in t]
         for t in code_lines:
             hits = [h for h in check.public_hits(t, check.never_say_part(t)) if h[0] != "status words"]
             self.assertEqual(hits, [], t)
@@ -142,7 +142,7 @@ class ShippedPage(unittest.TestCase):
         lock = json.loads((ROOT / "lock.json").read_text())
         t = json.loads((ROOT / "runs" / lock["scored_version"] / "scores-10-calls.json").read_text())["total"]
         self.assertIn(f"{t['found']} of {t['keyed']}", self.d["score"]["line"])
-        self.assertIn(f"made up {t['made_up']}", self.d["score"]["line"])
+        self.assertIn(f"It invented {t['made_up']}", self.d["score"]["line"])
 
     def test_no_raw_values_in_state_lines(self):
         for s in self.d["steps"]:

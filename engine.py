@@ -172,7 +172,7 @@ def export(out_path=HERE / "site" / "data" / "run.json", quiet=False):
                 cs = one("compare_signoff")
                 who = (cs.get("value") or "").split()[0] if cs.get("value") else "Wes"
                 cs_line = cs.get("line") if cs.get("verdict") == "found" else (cs.get("key_lines") or [None])[0]
-                rows.append({"text": W["read"]["04_signoff"].format(name=who), "tag": (("LEFT OPEN" if cs.get("state") == "confirm" else "MISSED") + (" · LINE " + cs_line[1:] if cs_line else "")) if cs.get("verdict") != "found" else "LINE " + cs_line[1:],
+                rows.append({"text": W["read"]["04_signoff"].format(name=who), "tag": (("AI LEFT THIS OPEN" if cs.get("state") == "confirm" else "MISSED") + (" · LINE " + cs_line[1:] if cs_line else "")) if cs.get("verdict") != "found" else "LINE " + cs_line[1:],
                              "miss": cs.get("verdict") != "found"})
                 rule_facts = [f for f in read["facts"] if f["slot"] == "rule" and f.get("state") == "settled"]
                 theirs = all((f.get("draft") or {}).get("shown_source", "their words") == "their words" for f in rule_facts)
@@ -202,7 +202,7 @@ def export(out_path=HERE / "site" / "data" / "run.json", quiet=False):
                 v["lines"] = [it.get("line")] if it.get("verdict") == "found" else it.get("key_lines", [])[:1]
                 v["read_state"] = read_state(it, L) if it.get("verdict") != "found" else None
                 if week.ts(tl["inputs"]["crm_read"]["actual"]).date().isoformat() <= date:
-                    v["proof"] = [{"text": f"{listing} of {open_deals} open deals list Roadwise.", "tag": "CRM"}]
+                    v["proof"] = [{"text": f"{listing} of {open_deals} open deals list Roadwise.", "tag": "FROM CRM"}]
             elif n == "06":
                 it = one("report")
                 kind = it.get("value") or "traffic_or_rankings"
@@ -235,7 +235,7 @@ def export(out_path=HERE / "site" / "data" / "run.json", quiet=False):
     sc = scored_totals(version)
     data = {
         "note": "Sample data. Built by engine.py from saved runs; no model is called by the page.",
-        "customer": W["customer"], "week_label": W["week_label"], "open_day": W["open_day"], "standin": standin,
+        "customer": W["customer"], "what": W["what"], "week_label": W["week_label"], "open_day": W["open_day"], "standin": standin,
         "call": {"head": W["call_head"], "lines": [{"id": l["id"], "speaker": "Strategist" if l["who"] == "Strategist" else l["speaker"].split()[0], "words": l["words"]} for l in call["lines"]]},
         "days": days, "steps": steps,
         "score": {"line": W["score"].format(**sc) if sc else "Scored after the lock.", "link": W["tested_link"]},
@@ -275,7 +275,7 @@ def playbook(causes):
 def listener_proof(act):
     payload = (HERE / "sample" / "release" / "event.json").read_text()
     hm = lambda x: f"{x.hour % 12 or 12}:{x.minute:02d}"
-    rows = [{"text": "page.approved, signature and time checked", "tag": "ACCEPTED " + hm(act["approved"])},
+    rows = [{"text": "Approval received. Signature and time checked.", "tag": hm(act["approved"])},
             {"text": "/compare/northpane-vs-roadwise", "tag": "LIVE", "code": True},
             {"payload": payload}]
     return rows

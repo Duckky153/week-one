@@ -4,7 +4,7 @@
  "kinds": {
   "no_approver": {
    "step": "03",
-   "note": "If no approver is named, ask the person who signed to approve the first draft.",
+   "note": "If no approver is named, ask the person who signed the contract to approve the first draft.",
    "gate": true
   },
   "site_named_wrong": {

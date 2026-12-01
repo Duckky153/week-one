@@ -1,7 +1,8 @@
 {
  "note": "Sample data. Built by engine.py from saved runs; no model is called by the page.",
  "customer": "Northpane",
- "week_label": "WEEK OF NOV 16",
+ "what": "Northpane (sample customer): first week, from kickoff call to first live page.",
+ "week_label": "PICK A DAY \u00b7 WEEK OF NOV 16",
  "open_day": 2,
  "standin": false,
  "call": {
@@ -528,25 +529,25 @@
   {
    "date": "2026-11-16",
    "label": "MON",
-   "band": "3 days to live.",
+   "band": "Page live in 3 days.",
    "attention": "02"
   },
   {
    "date": "2026-11-17",
    "label": "TUE",
-   "band": "2 days to live.",
+   "band": "Page live in 2 days.",
    "attention": "03"
   },
   {
    "date": "2026-11-18",
    "label": "WED",
-   "band": "2 days to live. Moved to Friday.",
+   "band": "Moved to Friday. Page live in 2 days.",
    "attention": "03"
   },
   {
    "date": "2026-11-19",
    "label": "THU",
-   "band": "1 day to live.",
+   "band": "Page live in 1 day.",
    "attention": "07"
   },
   {
@@ -559,7 +560,7 @@
  "steps": [
   {
    "n": "01",
-   "name": "KICKOFF READ",
+   "name": "CALL NOTES",
    "platform": [],
    "by_day": {
     "2026-11-16": {
@@ -567,7 +568,7 @@
      "done": true,
      "lines": [],
      "proof": [],
-     "day_line": "Read Mon 11:05\u00a0am.",
+     "day_line": "AI notes done Mon 11:05\u00a0am.",
      "problem": "15 setup items settled. 3 left open.",
      "maybe_lines": [],
      "ref_line": null,
@@ -578,7 +579,7 @@
      "done": true,
      "lines": [],
      "proof": [],
-     "day_line": "Read Mon 11:05\u00a0am.",
+     "day_line": "AI notes done Mon 11:05\u00a0am.",
      "problem": "15 setup items settled. 3 left open.",
      "maybe_lines": [],
      "ref_line": null,
@@ -589,7 +590,7 @@
      "done": true,
      "lines": [],
      "proof": [],
-     "day_line": "Read Mon 11:05\u00a0am.",
+     "day_line": "AI notes done Mon 11:05\u00a0am.",
      "problem": "15 setup items settled. 3 left open.",
      "maybe_lines": [],
      "ref_line": null,
@@ -600,7 +601,7 @@
      "done": true,
      "lines": [],
      "proof": [],
-     "day_line": "Read Mon 11:05\u00a0am.",
+     "day_line": "AI notes done Mon 11:05\u00a0am.",
      "problem": "15 setup items settled. 3 left open.",
      "maybe_lines": [],
      "ref_line": null,
@@ -611,7 +612,7 @@
      "done": true,
      "lines": [],
      "proof": [],
-     "day_line": "Read Mon 11:05\u00a0am.",
+     "day_line": "AI notes done Mon 11:05\u00a0am.",
      "problem": "15 setup items settled. 3 left open.",
      "maybe_lines": [],
      "ref_line": null,
@@ -637,9 +638,9 @@
       "L48"
      ],
      "proof": [],
-     "day_line": "HubSpot, Gong and Search Console connected Mon 4\u00a0pm. Listener due Wed from Tomas.",
-     "problem": "Pages publish to their own site, not the old CMS.",
-     "read_state": "The AI read left the site question open.",
+     "day_line": "HubSpot, Gong and Search Console connected Mon 4\u00a0pm. Site listener due Wed from Tomas.",
+     "problem": "Pages publish to their own site, not WordPress.",
+     "read_state": "The AI's notes left the site question open.",
      "maybe_lines": [],
      "ref_line": "L47",
      "ref": "Line 47 \u00b7 Tomas, Web Engineer"
@@ -652,9 +653,9 @@
       "L48"
      ],
      "proof": [],
-     "day_line": "HubSpot, Gong and Search Console connected Mon 4\u00a0pm. Listener due Wed.",
-     "problem": "Pages publish to their own site, not the old CMS.",
-     "read_state": "The AI read left the site question open.",
+     "day_line": "HubSpot, Gong and Search Console connected Mon 4\u00a0pm. Site listener due Wed.",
+     "problem": "Pages publish to their own site, not WordPress.",
+     "read_state": "The AI's notes left the site question open.",
      "maybe_lines": [],
      "ref_line": "L47",
      "ref": "Line 47 \u00b7 Tomas, Web Engineer"
@@ -667,9 +668,9 @@
       "L48"
      ],
      "proof": [],
-     "day_line": "Tomas set up and tested the listener Wed 10:30\u00a0am.",
-     "problem": "Pages publish to their own site, not the old CMS.",
-     "read_state": "The AI read left the site question open.",
+     "day_line": "Tomas set up and tested the site listener Wed 10:30\u00a0am.",
+     "problem": "Pages publish to their own site, not WordPress.",
+     "read_state": "The AI's notes left the site question open.",
      "maybe_lines": [],
      "ref_line": "L47",
      "ref": "Line 47 \u00b7 Tomas, Web Engineer"
@@ -682,9 +683,9 @@
       "L48"
      ],
      "proof": [],
-     "day_line": "Tomas set up and tested the listener Wed 10:30\u00a0am.",
-     "problem": "Pages publish to their own site, not the old CMS.",
-     "read_state": "The AI read left the site question open.",
+     "day_line": "Tomas set up and tested the site listener Wed 10:30\u00a0am.",
+     "problem": "Pages publish to their own site, not WordPress.",
+     "read_state": "The AI's notes left the site question open.",
      "maybe_lines": [],
      "ref_line": "L47",
      "ref": "Line 47 \u00b7 Tomas, Web Engineer"
@@ -697,9 +698,9 @@
       "L48"
      ],
      "proof": [],
-     "day_line": "Tomas set up and tested the listener Wed 10:30\u00a0am.",
-     "problem": "Pages publish to their own site, not the old CMS.",
-     "read_state": "The AI read left the site question open.",
+     "day_line": "Tomas set up and tested the site listener Wed 10:30\u00a0am.",
+     "problem": "Pages publish to their own site, not WordPress.",
+     "read_state": "The AI's notes left the site question open.",
      "maybe_lines": [],
      "ref_line": "L47",
      "ref": "Line 47 \u00b7 Tomas, Web Engineer"
@@ -721,7 +722,7 @@
      ],
      "proof": [],
      "day_line": "Asked Mon for a name by Wed noon.",
-     "problem": "No approver named. The last one left in October.",
+     "problem": "No one named to approve pages. The last approver left in October.",
      "maybe_lines": [],
      "ref_line": "L71",
      "ref": "Line 71 \u00b7 Maren, CMO"
@@ -734,7 +735,7 @@
      ],
      "proof": [],
      "day_line": "Asked Mon for a name by Wed noon.",
-     "problem": "No approver named. The last one left in October.",
+     "problem": "No one named to approve pages. The last approver left in October.",
      "maybe_lines": [],
      "ref_line": "L71",
      "ref": "Line 71 \u00b7 Maren, CMO"
@@ -747,7 +748,7 @@
      ],
      "proof": [],
      "day_line": "Asked Mon for a name by Wed noon. None yet. First draft ready Wed 3\u00a0pm.",
-     "problem": "No approver named. The last one left in October.",
+     "problem": "No one named to approve pages. The last approver left in October.",
      "maybe_lines": [],
      "ref_line": "L71",
      "ref": "Line 71 \u00b7 Maren, CMO"
@@ -760,7 +761,7 @@
      ],
      "proof": [],
      "day_line": "Renee named Thu 9:40\u00a0am.",
-     "problem": "No approver named on the call.",
+     "problem": "No one named on the call to approve pages.",
      "maybe_lines": [],
      "ref_line": "L71",
      "ref": "Line 71 \u00b7 Maren, CMO"
@@ -773,7 +774,7 @@
      ],
      "proof": [],
      "day_line": "Renee named Thu 9:40\u00a0am.",
-     "problem": "No approver named on the call.",
+     "problem": "No one named on the call to approve pages.",
      "maybe_lines": [],
      "ref_line": "L71",
      "ref": "Line 71 \u00b7 Maren, CMO"
@@ -798,7 +799,7 @@
      "proof": [
       {
        "text": "Wes signs off competitor claims.",
-       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "tag": "AI LEFT THIS OPEN \u00b7 LINE 25",
        "miss": true
       },
       {
@@ -821,7 +822,7 @@
        "tag": ""
       }
      ],
-     "day_line": "Due Wed noon.",
+     "day_line": "Fresh facts due Wed noon.",
      "problem": "The battlecard is out of date.",
      "read_state": null,
      "maybe_lines": [],
@@ -837,7 +838,7 @@
      "proof": [
       {
        "text": "Wes signs off competitor claims.",
-       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "tag": "AI LEFT THIS OPEN \u00b7 LINE 25",
        "miss": true
       },
       {
@@ -860,7 +861,7 @@
        "tag": ""
       }
      ],
-     "day_line": "Due Wed noon.",
+     "day_line": "Fresh facts due Wed noon.",
      "problem": "The battlecard is out of date.",
      "read_state": null,
      "maybe_lines": [],
@@ -876,7 +877,7 @@
      "proof": [
       {
        "text": "Wes signs off competitor claims.",
-       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "tag": "AI LEFT THIS OPEN \u00b7 LINE 25",
        "miss": true
       },
       {
@@ -915,7 +916,7 @@
      "proof": [
       {
        "text": "Wes signs off competitor claims.",
-       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "tag": "AI LEFT THIS OPEN \u00b7 LINE 25",
        "miss": true
       },
       {
@@ -954,7 +955,7 @@
      "proof": [
       {
        "text": "Wes signs off competitor claims.",
-       "tag": "LEFT OPEN \u00b7 LINE 25",
+       "tag": "AI LEFT THIS OPEN \u00b7 LINE 25",
        "miss": true
       },
       {
@@ -1016,7 +1017,7 @@
      "proof": [
       {
        "text": "6 of 19 open deals list Roadwise.",
-       "tag": "CRM"
+       "tag": "FROM CRM"
       }
      ],
      "day_line": "Picked on the call, over new articles and old posts.",
@@ -1035,7 +1036,7 @@
      "proof": [
       {
        "text": "6 of 19 open deals list Roadwise.",
-       "tag": "CRM"
+       "tag": "FROM CRM"
       }
      ],
      "day_line": "Picked on the call, over new articles and old posts.",
@@ -1054,7 +1055,7 @@
      "proof": [
       {
        "text": "6 of 19 open deals list Roadwise.",
-       "tag": "CRM"
+       "tag": "FROM CRM"
       }
      ],
      "day_line": "Picked on the call, over new articles and old posts.",
@@ -1073,7 +1074,7 @@
      "proof": [
       {
        "text": "6 of 19 open deals list Roadwise.",
-       "tag": "CRM"
+       "tag": "FROM CRM"
       }
      ],
      "day_line": "Picked on the call, over new articles and old posts.",
@@ -1178,8 +1179,8 @@
       "L82"
      ],
      "proof": [],
-     "day_line": "Needs the listener, the rules and an approver.",
-     "read_state": "The AI read left the live date open.",
+     "day_line": "Needs the site listener, the rules and an approver.",
+     "read_state": "The AI's notes left the live date open.",
      "problem": "Planned for Thu.",
      "maybe_lines": [],
      "ref_line": "L82",
@@ -1192,8 +1193,8 @@
       "L82"
      ],
      "proof": [],
-     "day_line": "Needs the listener, the rules and an approver.",
-     "read_state": "The AI read left the live date open.",
+     "day_line": "Needs the site listener, the rules and an approver.",
+     "read_state": "The AI's notes left the live date open.",
      "problem": "Planned for Thu.",
      "maybe_lines": [],
      "ref_line": "L82",
@@ -1207,8 +1208,8 @@
      ],
      "proof": [],
      "day_line": "First draft ready Wed 3\u00a0pm. Wes checked it. Waiting on an approver.",
-     "read_state": "The AI read left the live date open.",
-     "problem": "Moved to Fri. Planned for Thu.",
+     "read_state": "The AI's notes left the live date open.",
+     "problem": "Moved to Friday. Planned for Thursday.",
      "maybe_lines": [],
      "ref_line": "L82",
      "ref": "Line 82 \u00b7 Maren, CMO"
@@ -1220,8 +1221,8 @@
       "L82"
      ],
      "proof": [],
-     "day_line": "Live moves to Fri.",
-     "read_state": "The AI read left the live date open.",
+     "day_line": "Live set for Fri.",
+     "read_state": "The AI's notes left the live date open.",
      "problem": "In review with Renee, the new approver, since 10\u00a0am.",
      "maybe_lines": [],
      "ref_line": "L82",
@@ -1235,8 +1236,8 @@
      ],
      "proof": [
       {
-       "text": "page.approved, signature and time checked",
-       "tag": "ACCEPTED 11:20"
+       "text": "Approval received. Signature and time checked.",
+       "tag": "11:20"
       },
       {
        "text": "/compare/northpane-vs-roadwise",
@@ -1248,10 +1249,10 @@
       }
      ],
      "day_line": "",
-     "read_state": "The AI read left the live date open.",
+     "read_state": "The AI's notes left the live date open.",
      "problem": "One day lost, waiting for an approver.",
      "notes": [
-      "If no approver is named, ask the person who signed to approve the first draft.",
+      "If no approver is named, ask the person who signed the contract to approve the first draft.",
       "Get competitor sign-off before the reviewer's time off.",
       "Ask the engineer who owns the site where it is built.",
       "Ask when each source was last updated."
@@ -1264,7 +1265,7 @@
   }
  ],
  "score": {
-  "line": "The AI read found 147 of 177 setup items in 10 sample calls, and made up 12.",
+  "line": "On 10 sample calls, the AI found 147 of 177 setup items. It invented 12.",
   "link": "https://github.com/Duckky153/week-one#how-it-was-tested"
  },
  "week": {

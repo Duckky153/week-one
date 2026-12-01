@@ -48,8 +48,8 @@ class Week(unittest.TestCase):
 
     def test_bands(self):
         lines = [week.band(self.tl, d)["line"] for d in self.tl["days"]]
-        self.assertEqual(lines, ["3 days to live.", "2 days to live.", "2 days to live. Moved to Friday.",
-                                 "1 day to live.", "Live Friday. Planned for Thursday."])
+        self.assertEqual(lines, ["Page live in 3 days.", "Page live in 2 days.", "Moved to Friday. Page live in 2 days.",
+                                 "Page live in 1 day.", "Live Friday. Planned for Thursday."])
 
     def test_wednesday_band_follows_marens_promise(self):
         proj = week.projection(self.tl, "2026-11-18")
