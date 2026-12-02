@@ -41,7 +41,7 @@ class Page(unittest.TestCase):
     def test_shape(self):
         self.assertEqual([s["n"] for s in self.data["steps"]], ["01", "02", "03", "04", "05", "06", "07"])
         self.assertEqual([d["label"] for d in self.data["days"]], ["MON", "TUE", "WED", "THU", "FRI"])
-        self.assertEqual(self.data["days"][2]["band"], "Moved to Friday. Page live in 2 days.")
+        self.assertEqual(self.data["days"][2]["band"], "Moved to Friday: no approver yet.")
 
     def test_opening_frame(self):
         v = step(self.data, "03")
@@ -142,7 +142,7 @@ class ShippedPage(unittest.TestCase):
         lock = json.loads((ROOT / "lock.json").read_text())
         t = json.loads((ROOT / "runs" / lock["scored_version"] / "scores-10-calls.json").read_text())["total"]
         self.assertIn(f"{t['found']} of {t['keyed']}", self.d["score"]["line"])
-        self.assertIn(f"It invented {t['made_up']}", self.d["score"]["line"])
+        self.assertIn(f"and invented {t['made_up']}", self.d["score"]["line"])
 
     def test_no_raw_values_in_state_lines(self):
         for s in self.d["steps"]:

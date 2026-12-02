@@ -126,11 +126,15 @@ def band(tl, day):
     p = planned(tl)
     a = actual(tl)
     if a["live"].date().isoformat() <= day:
-        return {"day": n, "line": f"Live {a['live'].strftime('%A')}. Planned for {p['live'].strftime('%A')}."}
+        return {"day": n, "line": f"Live {a['live'].strftime('%A')}. Planned for {p['live'].strftime('%A')}.",
+                "kind": "live", "actual": a['live'].strftime('%A'), "planned": p['live'].strftime('%A'),
+                "late": a["live_day"] - p["live_day"]}
     proj = projection(tl, day)
     left = proj["live_day"] - n
     line = f"Page live in {left} day{'s' if left != 1 else ''}."
+    kind = "on_plan"
     if proj["live_day"] > p["live_day"]:
+        kind = "late"
         moved_on = None
         for d in tl["days"]:
             if d > day:
@@ -140,7 +144,9 @@ def band(tl, day):
                 break
         if moved_on == day:
             line = f"Moved to {proj['live'].strftime('%A')}. " + line
-    return {"day": n, "line": line, "projected_live_day": proj["live_day"]}
+            kind = "moved"
+    return {"day": n, "line": line, "projected_live_day": proj["live_day"], "kind": kind,
+            "projected": proj['live'].strftime('%A'), "planned": p['live'].strftime('%A'), "late": proj["live_day"] - p["live_day"]}
 
 
 def summary(tl=None):

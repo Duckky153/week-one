@@ -1,9 +1,9 @@
 {
  "note": "Sample data. Built by engine.py from saved runs; no model is called by the page.",
  "customer": "Northpane",
- "what": "Northpane (sample customer): first week, from kickoff call to first live page.",
- "week_label": "PICK A DAY \u00b7 WEEK OF NOV 16",
- "open_day": 2,
+ "what": "Sample customer Northpane: its first week, from kickoff call to live page",
+ "week_label": "PICK A DAY",
+ "open_day": 4,
  "standin": false,
  "call": {
   "head": "KICKOFF CALL \u00b7 MON NOV 16 \u00b7 30 MIN",
@@ -529,31 +529,31 @@
   {
    "date": "2026-11-16",
    "label": "MON",
-   "band": "Page live in 3 days.",
+   "band": "Page live Thursday, as planned.",
    "attention": "02"
   },
   {
    "date": "2026-11-17",
    "label": "TUE",
-   "band": "Page live in 2 days.",
+   "band": "Page live Thursday, as planned.",
    "attention": "03"
   },
   {
    "date": "2026-11-18",
    "label": "WED",
-   "band": "Moved to Friday. Page live in 2 days.",
+   "band": "Moved to Friday: no approver yet.",
    "attention": "03"
   },
   {
    "date": "2026-11-19",
    "label": "THU",
-   "band": "Page live in 1 day.",
+   "band": "Page live Friday, a day late.",
    "attention": "07"
   },
   {
    "date": "2026-11-20",
    "label": "FRI",
-   "band": "Live Friday. Planned for Thursday.",
+   "band": "Live Friday, a day late, held up by a missing approver.",
    "attention": null
   }
  ],
@@ -1265,7 +1265,7 @@
   }
  ],
  "score": {
-  "line": "On 10 sample calls, the AI found 147 of 177 setup items. It invented 12.",
+  "line": "On the sample calls, the AI found 147 of 177 setup items and invented 12.",
   "link": "https://github.com/Duckky153/week-one#how-it-was-tested"
  },
  "week": {

@@ -1,9 +1,9 @@
 {
  "note": "Every visible word on the page that is not a transcript line. Sentences marked 'read' are filled from the AI read when it agrees with the key; 'week' sentences are sample wording written to the sample week.",
  "customer": "Northpane",
- "week_label": "PICK A DAY · WEEK OF NOV 16",
+ "week_label": "PICK A DAY",
  "call_head": "KICKOFF CALL · MON NOV 16 · 30 MIN",
- "open_day": 2,
+ "open_day": 4,
  "steps": {
   "01": {
    "name": "CALL NOTES",
@@ -156,7 +156,7 @@
    "approver": "The AI's notes left this open."
   }
  },
- "score": "On {calls} sample calls, the AI found {found} of {keyed} setup items. It invented {made_up}.",
+ "score": "On the sample calls, the AI found {found} of {keyed} setup items and invented {made_up}.",
  "tested_link": "https://github.com/Duckky153/week-one#how-it-was-tested",
  "cause_lines": {
   "approver": "One day lost, waiting for an approver.",
@@ -167,5 +167,29 @@
   "send_lag_minutes": "One day lost before review started.",
   "wes_check": "One day lost, waiting on the competitor check."
  },
- "what": "Northpane (sample customer): first week, from kickoff call to first live page."
+ "what": "Sample customer Northpane: its first week, from kickoff call to live page",
+ "band": {
+  "live_on_plan": "Live {actual}, as planned.",
+  "live_late": "Live {actual}, a day late, held up by {cause}.",
+  "on_plan": "Page live {projected}, as planned.",
+  "moved": "Moved to {projected}: {why}.",
+  "late": "Page live {projected}, a day late."
+ },
+ "band_cause": {
+  "approver": "a missing approver",
+  "connections": "the site listener",
+  "context": "the rules",
+  "draft": "the draft",
+  "review_hours": "a slow review",
+  "send_lag_minutes": "a late start to review",
+  "wes_check": "the competitor check"
+ },
+ "band_why": {
+  "02": "the site listener isn't ready",
+  "03": "no approver yet",
+  "04": "the rules aren't in",
+  "05": "no first agent yet",
+  "06": "the report isn't set up",
+  "07": "the page isn't approved"
+ }
 }

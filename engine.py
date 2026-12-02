@@ -115,9 +115,24 @@ def export(out_path=HERE / "site" / "data" / "run.json", quiet=False):
 
     steps = []
     days = []
+    causes_all = week.causes(tl)
+
+    def band_line(b, date):
+        # the headline for a day, worded without numbers; a lateness of more than one day keeps week.py's own line
+        B = W["band"]
+        if b.get("late", 0) > 1:
+            return b["line"]
+        if b["kind"] == "live":
+            cause = next((W["band_cause"][c] for c in causes_all if c in W["band_cause"]), None)
+            return B["live_late"].format(actual=b["actual"], cause=cause) if b["late"] == 1 and cause else B["live_on_plan"].format(actual=b["actual"])
+        if b["kind"] == "moved":
+            why = W["band_why"].get(tl["attention"].get(date) or "")
+            return B["moved"].format(projected=b["projected"], why=why) if why else b["line"]
+        return B["late" if b["kind"] == "late" else "on_plan"].format(projected=b["projected"])
+
     for date in tl["days"]:
         b = week.band(tl, date)
-        days.append({"date": date, "label": dt.date.fromisoformat(date).strftime("%a").upper(), "band": b["line"],
+        days.append({"date": date, "label": dt.date.fromisoformat(date).strftime("%a").upper(), "band": band_line(b, date),
                      "attention": tl["attention"].get(date)})
 
     def done_at(n):

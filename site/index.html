@@ -19,7 +19,7 @@
 <div class="page">
   <header class="top">
     <div class="brand"><span class="mark">WEEK ONE</span><span class="cust" id="customer"></span></div>
-    <div class="right"><span class="sample">SAMPLE DATA</span><a class="btn" id="code" href="https://github.com/Duckky153/week-one">CODE ON GITHUB</a></div>
+    <div class="right"><span class="sample">SAMPLE DATA</span><a class="btn" id="tested" href="#">HOW IT WAS TESTED</a><a class="btn" id="code" href="https://github.com/Duckky153/week-one">CODE ON GITHUB</a></div>
   </header>
   <div class="standin" id="standin" hidden>The answer key stands in for the AI read until the scored run.</div>
 
@@ -27,7 +27,7 @@
     <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
 
     <section class="band">
-      <div class="band-left"><p class="band-what" id="band-what"></p><h1 class="band-line" id="band-line"></h1></div>
+      <div class="band-left"><p class="band-what label" id="band-what"></p><h1 class="band-line" id="band-line"></h1><p class="band-sub" id="band-sub"></p></div>
       <div class="week">
         <span class="label" id="week-label"></span>
         <div class="days" id="days" role="tablist" aria-label="Days of the week"></div>
@@ -35,18 +35,14 @@
     </section>
 
     <section class="work">
-      <nav class="steps" aria-label="Setup steps">
-        <ol id="steps"></ol>
-        <p class="score"><span id="score"></span> <a id="tested" href="#">How it was tested (GitHub)</a></p>
-      </nav>
-
-      <section class="call" aria-label="Kickoff call">
-        <div class="head label" id="call-head"></div>
-        <ol class="lines" id="lines"></ol>
-      </section>
-
-      <aside class="detail" id="detail" aria-live="polite"></aside>
-      <svg class="wire" id="wire" aria-hidden="true"></svg>
+      <ol class="steps" id="steps" aria-label="Setup steps"></ol>
+      <div class="more">
+        <button class="show-call label" id="show-call" aria-expanded="false"></button>
+        <section class="call" id="call" aria-label="Kickoff call" hidden>
+          <div class="head label" id="call-head"></div>
+          <ol class="lines" id="lines"></ol>
+        </section>
+      </div>
     </section>
   </main>
 </div>

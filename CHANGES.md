@@ -24,3 +24,10 @@ Nothing the score depends on changed after `lock.json` was written; `python3 wee
   - On the phone, the second "Show the call" bar is removed and the live address wraps.
   - The playbook's first note says who signed: the person who signed the contract.
   - No number changed.
+- The page, less crowded, after a fresh AI reader's density review (2026-12-02):
+  - It opens on Friday with one headline, one sentence (the AI's score) and one main view: the seven setup steps.
+  - The day headlines carry no numbers and say why the date moved ("Moved to Friday: no approver yet", "Live Friday, a day late, held up by a missing approver"). `week.py` returns what each line is built from, and `engine.py` words them from `wording.json`.
+  - A step opens in place to show what was said on the call. The whole call is one click away below.
+  - The three side-by-side columns and the dashed connector are gone.
+  - There is 96 px under the orange band and 96 px band padding, as on the platform's own pages.
+  - No number changed.
