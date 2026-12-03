@@ -1,8 +1,6 @@
 # Week One
 
-Week One is a sample customer's first week on an AI marketing platform like Maintouch, from a messy kickoff call to the first page live. Northpane, a made-up company that sells maintenance software to truck and delivery fleets, has just signed. Its kickoff call becomes seven setup steps, each tied to the line it came from. The week slips a day, and code works out why.
-
-Maintouch's Deployment Strategist posting describes the job as getting customers "live in days: connectors, context, content published". This is that first week, on one sample customer.
+Week One replays, day by day, a sample customer's first week on an AI marketing platform like Maintouch, from a messy kickoff call to the first page live. Northpane, a made-up company that sells maintenance software to truck and delivery fleets, has just signed. Its kickoff call becomes seven setup steps, each tied to the line it came from. The week slips a day, and code works out why.
 
 **The page:** https://duckky153.github.io/week-one/
 
