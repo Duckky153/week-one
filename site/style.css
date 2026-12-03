@@ -161,3 +161,19 @@ a { color: inherit; }
 }
 html.film .lines { scrollbar-width: none; }
 html.film .lines::-webkit-scrollbar { display: none; }
+
+/* film-remake fixes: step 01's open items open their step; a done step's note is plain; a shorter phone top */
+.proof .row.go { width: 100%; background: none; border: 0; border-bottom: 1px solid var(--line); text-align: left; font: inherit; color: var(--ink); cursor: pointer; }
+.proof .row.go:last-child { border-bottom: 0; }
+.proof .row.go:hover span:first-child { text-decoration: underline; text-underline-offset: 3px; }
+.proof .row.go:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.readstate.past { color: var(--ink-72); }
+@media (max-width: 760px) {
+  .long { display: none; }
+  .top { gap: 6px 10px; padding: 8px 0; }
+  .band { padding: 24px 18px 22px; gap: 18px; }
+  .band-what { margin-bottom: 12px; }
+  .band-line { font-size: 34px; }
+  .band-sub { font-size: 16px; margin-top: 12px; }
+}
+.proof .row.go .tag { max-width: none; white-space: nowrap; }

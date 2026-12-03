@@ -31,3 +31,10 @@ Nothing the score depends on changed after `lock.json` was written; `python3 wee
   - The three side-by-side columns and the dashed connector are gone.
   - There is 96 px under the orange band and 96 px band padding, as on the platform's own pages.
   - No number changed.
+- The page, after the film remake's page review (2026-12-02):
+  - Step 01 counts the scored items: "14 setup items found. 3 left open, 1 missed." It used to count the read's raw notes, which hold a repeated line. Each open or missed item names the step that shows it, and opens it.
+  - The score line says what its 12 are: "added 12 that the answer key does not have".
+  - Once a step is done, the line on what the AI's notes left open is a plain note, not orange.
+  - The phone's top bar and band are shorter.
+  - The link preview and the README picture show the current page, and the README's step table uses the page's words.
+  - No number changed.

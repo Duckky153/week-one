@@ -142,7 +142,7 @@ class ShippedPage(unittest.TestCase):
         lock = json.loads((ROOT / "lock.json").read_text())
         t = json.loads((ROOT / "runs" / lock["scored_version"] / "scores-10-calls.json").read_text())["total"]
         self.assertIn(f"{t['found']} of {t['keyed']}", self.d["score"]["line"])
-        self.assertIn(f"and invented {t['made_up']}", self.d["score"]["line"])
+        self.assertIn(f"and added {t['made_up']}", self.d["score"]["line"])
 
     def test_no_raw_values_in_state_lines(self):
         for s in self.d["steps"]:

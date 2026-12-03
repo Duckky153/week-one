@@ -567,9 +567,34 @@
      "status": "DONE MON",
      "done": true,
      "lines": [],
-     "proof": [],
+     "proof": [
+      {
+       "text": "Whether the site is their own build",
+       "tag": "LEFT OPEN \u00b7 STEP 02",
+       "miss": false,
+       "goto": "02"
+      },
+      {
+       "text": "Who signs off competitor claims",
+       "tag": "LEFT OPEN \u00b7 STEP 04",
+       "miss": false,
+       "goto": "04"
+      },
+      {
+       "text": "The live date",
+       "tag": "LEFT OPEN \u00b7 STEP 07",
+       "miss": false,
+       "goto": "07"
+      },
+      {
+       "text": "A risk said on the call, line 73",
+       "tag": "MISSED \u00b7 STEP 03",
+       "miss": true,
+       "goto": "03"
+      }
+     ],
      "day_line": "AI notes done Mon 11:05\u00a0am.",
-     "problem": "15 setup items settled. 3 left open.",
+     "problem": "14 setup items found. 3 left open, 1 missed.",
      "maybe_lines": [],
      "ref_line": null,
      "ref": null
@@ -578,9 +603,34 @@
      "status": "DONE MON",
      "done": true,
      "lines": [],
-     "proof": [],
+     "proof": [
+      {
+       "text": "Whether the site is their own build",
+       "tag": "LEFT OPEN \u00b7 STEP 02",
+       "miss": false,
+       "goto": "02"
+      },
+      {
+       "text": "Who signs off competitor claims",
+       "tag": "LEFT OPEN \u00b7 STEP 04",
+       "miss": false,
+       "goto": "04"
+      },
+      {
+       "text": "The live date",
+       "tag": "LEFT OPEN \u00b7 STEP 07",
+       "miss": false,
+       "goto": "07"
+      },
+      {
+       "text": "A risk said on the call, line 73",
+       "tag": "MISSED \u00b7 STEP 03",
+       "miss": true,
+       "goto": "03"
+      }
+     ],
      "day_line": "AI notes done Mon 11:05\u00a0am.",
-     "problem": "15 setup items settled. 3 left open.",
+     "problem": "14 setup items found. 3 left open, 1 missed.",
      "maybe_lines": [],
      "ref_line": null,
      "ref": null
@@ -589,9 +639,34 @@
      "status": "DONE MON",
      "done": true,
      "lines": [],
-     "proof": [],
+     "proof": [
+      {
+       "text": "Whether the site is their own build",
+       "tag": "LEFT OPEN \u00b7 STEP 02",
+       "miss": false,
+       "goto": "02"
+      },
+      {
+       "text": "Who signs off competitor claims",
+       "tag": "LEFT OPEN \u00b7 STEP 04",
+       "miss": false,
+       "goto": "04"
+      },
+      {
+       "text": "The live date",
+       "tag": "LEFT OPEN \u00b7 STEP 07",
+       "miss": false,
+       "goto": "07"
+      },
+      {
+       "text": "A risk said on the call, line 73",
+       "tag": "MISSED \u00b7 STEP 03",
+       "miss": true,
+       "goto": "03"
+      }
+     ],
      "day_line": "AI notes done Mon 11:05\u00a0am.",
-     "problem": "15 setup items settled. 3 left open.",
+     "problem": "14 setup items found. 3 left open, 1 missed.",
      "maybe_lines": [],
      "ref_line": null,
      "ref": null
@@ -600,9 +675,34 @@
      "status": "DONE MON",
      "done": true,
      "lines": [],
-     "proof": [],
+     "proof": [
+      {
+       "text": "Whether the site is their own build",
+       "tag": "LEFT OPEN \u00b7 STEP 02",
+       "miss": false,
+       "goto": "02"
+      },
+      {
+       "text": "Who signs off competitor claims",
+       "tag": "LEFT OPEN \u00b7 STEP 04",
+       "miss": false,
+       "goto": "04"
+      },
+      {
+       "text": "The live date",
+       "tag": "LEFT OPEN \u00b7 STEP 07",
+       "miss": false,
+       "goto": "07"
+      },
+      {
+       "text": "A risk said on the call, line 73",
+       "tag": "MISSED \u00b7 STEP 03",
+       "miss": true,
+       "goto": "03"
+      }
+     ],
      "day_line": "AI notes done Mon 11:05\u00a0am.",
-     "problem": "15 setup items settled. 3 left open.",
+     "problem": "14 setup items found. 3 left open, 1 missed.",
      "maybe_lines": [],
      "ref_line": null,
      "ref": null
@@ -611,9 +711,34 @@
      "status": "DONE MON",
      "done": true,
      "lines": [],
-     "proof": [],
+     "proof": [
+      {
+       "text": "Whether the site is their own build",
+       "tag": "LEFT OPEN \u00b7 STEP 02",
+       "miss": false,
+       "goto": "02"
+      },
+      {
+       "text": "Who signs off competitor claims",
+       "tag": "LEFT OPEN \u00b7 STEP 04",
+       "miss": false,
+       "goto": "04"
+      },
+      {
+       "text": "The live date",
+       "tag": "LEFT OPEN \u00b7 STEP 07",
+       "miss": false,
+       "goto": "07"
+      },
+      {
+       "text": "A risk said on the call, line 73",
+       "tag": "MISSED \u00b7 STEP 03",
+       "miss": true,
+       "goto": "03"
+      }
+     ],
      "day_line": "AI notes done Mon 11:05\u00a0am.",
-     "problem": "15 setup items settled. 3 left open.",
+     "problem": "14 setup items found. 3 left open, 1 missed.",
      "maybe_lines": [],
      "ref_line": null,
      "ref": null
@@ -1265,7 +1390,7 @@
   }
  ],
  "score": {
-  "line": "On the sample calls, the AI found 147 of 177 setup items and invented 12.",
+  "line": "On the sample calls, the AI found 147 of 177 setup items and added 12 that the answer key does not have.",
   "link": "https://github.com/Duckky153/week-one#how-it-was-tested"
  },
  "week": {

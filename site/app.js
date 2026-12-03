@@ -76,13 +76,14 @@
   function detail(s, v, attn) {
     var h = '<p class="problem">' + esc(v.problem) + "</p>";
     if (v.ref && v.lines && v.lines.length) h += '<div class="said"><span class="label">Said on the call · ' + esc(v.ref) + "</span>" + callLines(v.lines.slice(0, 2), attn) + "</div>";
-    if (v.read_state) h += '<p class="readstate">' + esc(v.read_state) + "</p>";
+    if (v.read_state) h += '<p class="readstate' + (v.done ? " past" : "") + '">' + esc(v.read_state) + "</p>";
     if (v.day_line) h += '<p class="dayline">' + esc(v.day_line) + "</p>";
     if (v.proof && v.proof.length) {
       h += '<div class="proof">' + v.proof.map(function (p) {
         if (p.payload) return '<details><summary>RAW DATA</summary><pre>' + esc(p.payload) + "</pre></details>";
         if (p.head) return '<div class="row head"><span class="label">' + esc(p.head) + "</span></div>";
         if (p.quote) return '<div class="row quote' + (p.miss ? " miss" : "") + '"><span class="tag">' + esc(p.n) + "</span><span>" + esc(p.quote) + (p.miss ? ' <em class="missed">Missed</em>' : "") + "</span></div>";
+        if (p.goto) return '<button class="row go' + (p.miss ? " miss" : "") + '" data-goto="' + esc(p.goto) + '"><span>' + esc(p.text) + '</span><span class="tag">' + esc(p.tag) + "</span></button>";
         return '<div class="row' + (p.miss ? " miss" : "") + '"><span' + (p.code ? ' class="code"' : "") + ">" + esc(p.text) + '</span><span class="tag">' +
           (p.tag || "").split(" · ").map(function (t) { return '<span class="nb">' + esc(t) + "</span>"; }).join(" · ") + "</span></div>";
       }).join("") + "</div>";
@@ -104,6 +105,8 @@
   document.addEventListener("click", function (e) {
     var d = e.target.closest(".day");
     if (d) { dayIx = +d.dataset.i; stepN = day().attention || null; render(); return; }
+    var g = e.target.closest(".row.go");
+    if (g) { stepN = g.dataset.goto; render(); var li = document.querySelector('.step.open'); if (li) li.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
     var r = e.target.closest(".step .row");
     if (r) { stepN = stepN === r.dataset.n ? null : r.dataset.n; render(); return; }
     if (e.target.id === "show-call") {

@@ -66,7 +66,10 @@
   "06_leads_or_pipeline": "The report counts leads and deals, as asked.",
   "06_other": "The report counts leads and deals.",
   "07_planned": "Planned for {weekday}.",
-  "01_confirm": "{settled} setup items settled. {confirm} left open."
+  "01_confirm": "{settled} setup items settled. {confirm} left open.",
+  "01_scored": "{found} setup items found. {open} left open, {missed} missed.",
+  "01_scored_open": "{found} setup items found. {open} left open.",
+  "01_scored_all": "{found} setup items found."
  },
  "goals": {
   "comparison_answers": "comparison pages",
@@ -156,7 +159,7 @@
    "approver": "The AI's notes left this open."
   }
  },
- "score": "On the sample calls, the AI found {found} of {keyed} setup items and invented {made_up}.",
+ "score": "On the sample calls, the AI found {found} of {keyed} setup items and added {made_up} that the answer key does not have.",
  "tested_link": "https://github.com/Duckky153/week-one#how-it-was-tested",
  "cause_lines": {
   "approver": "One day lost, waiting for an approver.",
@@ -191,5 +194,32 @@
   "05": "no first agent yet",
   "06": "the report isn't set up",
   "07": "the page isn't approved"
- }
+ },
+ "slot_name": {
+  "site_custom": "Whether the site is their own build",
+  "compare_signoff": "Who signs off competitor claims",
+  "live_date": "The live date",
+  "approver": "Who approves pages",
+  "first_agent": "The first agent",
+  "report": "What the report shows",
+  "tool": "A tool",
+  "source:competitor": "The battlecard",
+  "source:product_docs": "The product docs",
+  "source:style_guide": "The style guide",
+  "risk": "A risk said on the call"
+ },
+ "slot_step": {
+  "site_custom": "02",
+  "tool": "02",
+  "approver": "03",
+  "compare_signoff": "04",
+  "source:competitor": "04",
+  "source:product_docs": "04",
+  "source:style_guide": "04",
+  "first_agent": "05",
+  "report": "06",
+  "live_date": "07"
+ },
+ "open_tag": "LEFT OPEN · STEP {n}",
+ "missed_tag": "MISSED · STEP {n}"
 }

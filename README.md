@@ -28,13 +28,13 @@ Python 3.9 or later, standard library only. No key and no model needed: every AI
 
 | Step | What it shows | The platform's piece |
 |---|---|---|
-| 01 Kickoff read | how many setup items the call settled | |
+| 01 Call notes | how many setup items the AI found, the ones it left open or missed, and the step that shows each | |
 | 02 Connections | where pages get published, and the tools that hold leads, calls and search data | Self publishing, HubSpot, Gong, Google Search Console |
 | 03 Approver | who gives the final yes before a page goes live | Slack (each approver needs a platform account for the Slack buttons) |
 | 04 Context | which of the customer's sources are out of date, who signs off competitor claims, the brand rules, and claims for legal | Context Hub, Recipes, Reviewer role |
 | 05 First agent | what the customer settled on, and how many open deals already list the competitor | Sales-Call FAQ Agent |
 | 06 Report | what the customer asked to see | Custom Reports |
-| 07 Live | the first page published, and the day count | Self publishing |
+| 07 Live | the first page published, and why it went live a day late | Self publishing |
 
 The setup plans the platform's own pieces by name; it does not rebuild or run them.
 

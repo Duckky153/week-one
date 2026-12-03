@@ -149,9 +149,30 @@ def export(out_path=HERE / "site" / "data" / "run.json", quiet=False):
             v = {"status": status_label(done_at(n), date), "done": bool(status_label(done_at(n), date)), "lines": [], "proof": []}
             v["day_line"] = week_text(n, date)
             if n == "01":
-                settled = sum(1 for f in read["facts"] if f.get("state") == "settled")  # includes repeats of an item
-                confirm = sum(1 for f in read["facts"] if f.get("state") == "confirm")
-                v["problem"] = (W["read"]["01_confirm"] if confirm else W["read"]["01"]).format(settled=settled, confirm=confirm)
+                # counted from the scored items: a repeated line is not a second item, and a miss is said
+                found = sum(1 for it in items if it["verdict"] == "found")
+                open_slots = {f["slot"] for f in read["facts"] if f.get("state") == "confirm"}
+                missed = [it for it in items if it["verdict"] == "missed"]
+                left_open = [it for it in missed if it["slot"] in open_slots]
+                missed_out = [it for it in missed if it["slot"] not in open_slots]
+                key = "01_scored" if missed_out else ("01_scored_open" if left_open else "01_scored_all")
+                v["problem"] = W["read"][key].format(found=found, open=len(left_open), missed=len(missed_out))
+
+                def step_of(it):
+                    if it["slot"] in W["slot_step"]:
+                        return W["slot_step"][it["slot"]]
+                    for other in items:   # a risk line belongs to the step whose answer holds that line
+                        if other is not it and set(other.get("key_lines") or []) & set(it.get("key_lines") or []) and other["slot"] in W["slot_step"]:
+                            return W["slot_step"][other["slot"]]
+                    return None
+
+                def item_name(it):
+                    nm = W["slot_name"].get(it["slot"], it["slot"])
+                    return nm + (", line " + it["key_lines"][0][1:] if it["slot"] == "risk" and it.get("key_lines") else "")
+                for it in left_open + missed_out:
+                    st = step_of(it)
+                    tag = (W["open_tag"] if it in left_open else W["missed_tag"]).format(n=st) if st else ""
+                    v["proof"].append({"text": item_name(it), "tag": tag, "miss": it in missed_out, "goto": st})
             elif n == "02":
                 it = one("site_custom")
                 v["problem"] = W["read"]["02_custom"]
