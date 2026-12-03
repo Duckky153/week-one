@@ -70,7 +70,7 @@ On the page, the week is sample data written first. Each step highlights the cal
 - **Three bars missed.** The bar for made-up items was 0; the read made up 12. Six were risk lines the keys don't list (a line saying the last approver left, a deadline line), two were real risks given the wrong kind, two were "keep the number out until legal clears it" read as a brand rule, and two called a product guide out of date where the call says it is current. On the repeat read, 9 of the 174 items settled in either read differed between the two, against a bar of 1 in 20. And the bar for drafted rules a grader flags was 0; graders flagged 5 (below). Nothing was tuned after the scored read.
 - **The yardstick** (`baseline.py`) settles the same items with keyword rules, written by a fresh AI from the labeling rules and the tool list without seeing any call, and given the same two practice rounds from counts alone.
 - **The drafted rules.** Thirteen drafts passed code's checks, and the read blocked all thirteen. Two graders from two AI families, with the same instructions (`tests/GRADING.md`), flagged 5 between them as adding something (both flagged 2), and both found 8 fine. So the read blocked 8 good drafts along with the 5 flagged ones, and on the page every rule shows in the customer's own words.
-- **Open questions.** The read left 14 items as open questions: 11 of the one-per-call items and 3 tools. For each of the 11 it can point at a line where the answer might be; none of those pointed at a wrong line. On the page's call, all three misses are the same thing: the read was sure of the answer, but split its line pick between two lines that both say it, so code left the item open.
+- **Open questions.** The read left 14 items as open questions: 11 of the one-per-call items and 3 tools. For each of the 11 it can point at a line where the answer might be; none of those pointed at a wrong line. On the page's call, the three items left open are the same thing: the read was sure of the answer, but split its line pick between two lines that both say it, so code left the item open.
 - **Lines.** Six of the found items are "not their own site" answers, which carry no line; where a line is given, it was right on 140 of 141.
 - **Not counted.** Ten settled items repeat an item already found from another line; they count as neither found nor made up. Three legal-claim lines read between the bars and were set aside, not shown.
 - **Where the numbers come from.** `python3 tests/summaries.py` prints the scores, the yardstick, the other family's calls, practice, the repeat read, the graders and the label check from the saved files.
@@ -82,7 +82,7 @@ On the page, the week is sample data written first. Each step highlights the cal
 
 ## What I'd change next
 
-- Settle an item when the read is sure of the answer and every line it leans to says it. That alone would have settled all three misses on the page's call.
+- Settle an item when the read is sure of the answer and every line it leans to says it. That alone would have settled the three items left open on the page's call.
 - Set the drafted-rule check's bar from practice. At 0.85 it blocked every draft, good ones included.
 - Read risk lines in context. Three made-up risks sat next to a real risk, and three were lines the keys hold as a live date or a claim for legal.
 - Ask every tool about every role. The read asks only the roles the platform's integrations list gives a tool, so a CRM that also records calls is missed.
